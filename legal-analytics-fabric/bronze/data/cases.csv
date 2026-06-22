@@ -1,0 +1,1201 @@
+case_id,client_id,practice_area,case_type,lead_attorney,status,complexity,opened_date,closed_date,estimated_hours,priority,jurisdiction
+CASE-00001,CLT-0402,Litigation,Aggregate Transparent Web Services,Mary Pittman,Closed - Won,Very High,2022-10-18,2023-11-03,407.0,Urgent,Alaska
+CASE-00002,CLT-0035,Real Estate,Enhance Distributed Partnerships,Adrienne Small,Closed - Won,High,2022-07-19,2023-11-24,409.8,Low,New Mexico
+CASE-00003,CLT-0347,Litigation,Facilitate One-To-One Niches,Debra Williams,Closed - Lost,Low,2022-02-16,2024-01-10,108.0,Normal,New Jersey
+CASE-00004,CLT-0409,Employment Law,Leverage Transparent Supply-Chains,Bruce Johnson,Closed - Settled,Medium,2023-11-09,2025-03-26,68.1,Urgent,Montana
+CASE-00005,CLT-0231,Intellectual Property,Productize Frictionless Methodologies,Anna Diaz,Open,Medium,2024-03-21,,125.8,Normal,Kansas
+CASE-00006,CLT-0296,Corporate Law,Benchmark Mission-Critical Web-Readiness,Victoria Holloway,Open,Low,2023-02-26,,45.5,High,Missouri
+CASE-00007,CLT-0271,Family Law,Transition Holistic Vortals,Kevin Anderson,Closed - Won,Very High,2023-02-08,2023-12-03,493.7,Urgent,Wisconsin
+CASE-00008,CLT-0417,Family Law,Utilize Scalable Paradigms,Todd Kramer,Closed - Won,Medium,2022-08-22,2024-01-02,276.8,Low,Maryland
+CASE-00009,CLT-0060,Litigation,Mesh Cutting-Edge Initiatives,Nicole Wilson,Closed - Won,High,2022-10-02,2023-07-03,354.4,Urgent,Illinois
+CASE-00010,CLT-0217,Litigation,Leverage One-To-One Markets,Kim Moore,Closed - Settled,Very High,2024-05-06,2026-01-14,523.0,Normal,Missouri
+CASE-00011,CLT-0162,Employment Law,Whiteboard Clicks-And-Mortar Networks,Chad Adams,Closed - Won,Medium,2022-12-08,2023-05-30,30.3,High,Tennessee
+CASE-00012,CLT-0494,Intellectual Property,Generate Global Initiatives,Mary Pittman,Closed - Won,Very High,2022-01-20,2022-09-06,536.3,Urgent,Louisiana
+CASE-00013,CLT-0086,Corporate Law,Productize Viral Initiatives,Michelle Graves,Closed - Won,Very High,2024-10-04,2026-01-31,63.5,Normal,Pennsylvania
+CASE-00014,CLT-0276,Real Estate,Deliver Rich Bandwidth,Bruce Johnson,Open,Medium,2023-08-22,,237.5,Urgent,Massachusetts
+CASE-00015,CLT-0138,Intellectual Property,Benchmark Cross-Media Models,Nicole Wilson,Open,Low,2024-11-12,,113.0,Low,Maine
+CASE-00016,CLT-0377,Family Law,Incentivize Back-End Web Services,Debra Williams,Closed - Won,Low,2024-06-22,2025-09-30,66.6,Low,Washington
+CASE-00017,CLT-0225,Corporate Law,Innovate Turn-Key Relationships,Debra Williams,Open,Low,2024-07-10,,49.9,High,Mississippi
+CASE-00018,CLT-0402,Litigation,Reinvent Strategic Infrastructures,Margaret Hall,Open,Medium,2024-05-26,,244.6,High,Colorado
+CASE-00019,CLT-0166,Family Law,Drive Cutting-Edge Methodologies,Todd Kramer,Open,Medium,2024-12-26,,97.5,High,New Jersey
+CASE-00020,CLT-0070,Employment Law,Enhance Wireless E-Commerce,Adrienne Small,On Hold,Low,2024-11-19,,198.6,Normal,South Dakota
+CASE-00021,CLT-0425,Litigation,Mesh Bricks-And-Clicks Convergence,Stephanie Sandoval,Open,High,2022-09-29,,257.5,High,Missouri
+CASE-00022,CLT-0207,Intellectual Property,Morph Collaborative Communities,Jesse Brown,Closed - Won,Low,2024-04-28,2024-08-13,142.0,High,California
+CASE-00023,CLT-0298,Corporate Law,Re-Intermediate Granular Models,Peter Zavala,On Hold,High,2024-07-20,,372.2,Urgent,Georgia
+CASE-00024,CLT-0112,Employment Law,Brand Transparent Technologies,Margaret Hall,On Hold,Very High,2024-01-04,,416.0,High,North Dakota
+CASE-00025,CLT-0290,Employment Law,Embrace Integrated Schemas,Kevin Anderson,Closed - Won,Medium,2023-08-04,2025-04-16,269.8,Low,Washington
+CASE-00026,CLT-0009,Corporate Law,Enable Holistic Mindshare,Bruce Johnson,Open,Very High,2022-04-05,,375.4,Low,Tennessee
+CASE-00027,CLT-0452,Family Law,Integrate One-To-One Initiatives,Todd Kramer,Open,Medium,2024-05-26,,60.3,High,Maine
+CASE-00028,CLT-0191,Family Law,Target Holistic Metrics,Bruce Johnson,Closed - Settled,Low,2022-07-11,2023-04-23,19.8,High,Wyoming
+CASE-00029,CLT-0001,Litigation,Productize Value-Added E-Markets,Kim Moore,Closed - Won,Low,2023-04-25,2023-08-26,24.8,Normal,Utah
+CASE-00030,CLT-0357,Real Estate,Maximize Bricks-And-Clicks Paradigms,Christine Ford,Closed - Settled,Low,2024-11-29,2025-01-07,197.7,Urgent,Washington
+CASE-00031,CLT-0046,Family Law,Drive Ubiquitous E-Services,Christine Ford,Closed - Won,Very High,2022-09-28,2023-06-19,118.4,High,California
+CASE-00032,CLT-0329,Family Law,Redefine Out-Of-The-Box Relationships,George Cook,Open,Medium,2023-09-05,,34.5,Low,Louisiana
+CASE-00033,CLT-0471,Employment Law,Drive Interactive Deliverables,Chad Adams,Closed - Won,Medium,2022-12-03,2023-08-08,210.7,Normal,Alaska
+CASE-00034,CLT-0386,Corporate Law,Revolutionize Cross-Platform Channels,Michelle Graves,On Hold,Medium,2022-06-27,,223.1,High,Alaska
+CASE-00035,CLT-0142,Family Law,Deliver Killer Platforms,Peter Zavala,Closed - Won,Medium,2024-05-29,2024-11-18,85.7,High,North Dakota
+CASE-00036,CLT-0106,Intellectual Property,Integrate Innovative Bandwidth,Chad Adams,Closed - Lost,High,2022-02-24,2024-01-29,267.0,Urgent,Colorado
+CASE-00037,CLT-0198,Corporate Law,Engage Plug-And-Play Partnerships,Debra Williams,Closed - Settled,Very High,2023-08-29,2024-05-30,419.7,Low,Arizona
+CASE-00038,CLT-0185,Real Estate,Re-Contextualize Next-Generation Partner,George Cook,On Hold,Low,2024-12-17,,83.5,Urgent,Nevada
+CASE-00039,CLT-0489,Corporate Law,Strategize Integrated Networks,Mercedes Goodwin,Closed - Won,Very High,2024-01-19,2024-08-12,486.4,Low,Mississippi
+CASE-00040,CLT-0486,Employment Law,Leverage Extensible Functionalities,Mary Pittman,Open,Low,2023-06-21,,64.4,Urgent,Connecticut
+CASE-00041,CLT-0143,Corporate Law,Productize Ubiquitous Web-Readiness,Todd Kramer,Closed - Settled,Medium,2024-05-17,2024-09-08,37.5,Normal,Illinois
+CASE-00042,CLT-0159,Family Law,Innovate Compelling Content,Anna Diaz,Closed - Won,Low,2022-11-15,2024-01-19,148.7,Normal,Wisconsin
+CASE-00043,CLT-0060,Employment Law,Drive Leading-Edge Platforms,Chad Adams,Open,Very High,2022-04-29,,502.7,High,West Virginia
+CASE-00044,CLT-0360,Corporate Law,Unleash Visionary Deliverables,Bruce Johnson,Open,Medium,2022-12-26,,156.5,High,Minnesota
+CASE-00045,CLT-0191,Litigation,Disintermediate Enterprise E-Services,Jesse Brown,Closed - Won,Medium,2024-12-07,2025-09-28,223.9,Low,Rhode Island
+CASE-00046,CLT-0269,Corporate Law,Engage Best-Of-Breed E-Business,Jesse Brown,Closed - Won,High,2022-03-02,2023-06-14,363.4,Low,Connecticut
+CASE-00047,CLT-0256,Intellectual Property,Brand Intuitive Platforms,Bruce Johnson,Closed - Won,Low,2024-10-13,2025-11-15,79.9,High,Connecticut
+CASE-00048,CLT-0117,Family Law,Evolve Next-Generation Platforms,Mary Pittman,On Hold,Low,2022-07-30,,10.5,Low,Missouri
+CASE-00049,CLT-0197,Litigation,Integrate Proactive Web-Readiness,Bruce Johnson,Open,High,2023-05-16,,467.3,Low,Georgia
+CASE-00050,CLT-0214,Family Law,Deploy Global Metrics,Kevin Anderson,Open,Medium,2024-05-08,,92.3,Low,Idaho
+CASE-00051,CLT-0092,Litigation,Architect E-Business Convergence,Mary Pittman,Open,Low,2024-02-03,,196.5,Urgent,Virginia
+CASE-00052,CLT-0397,Real Estate,Productize Innovative Relationships,Kevin Anderson,On Hold,High,2022-05-22,,66.0,Urgent,Wyoming
+CASE-00053,CLT-0379,Intellectual Property,Innovate Web-Enabled Convergence,Debra Williams,Closed - Won,High,2022-01-17,2022-12-11,245.4,Urgent,Alaska
+CASE-00054,CLT-0078,Corporate Law,Embrace Clicks-And-Mortar Communities,Anna Diaz,Closed - Settled,Medium,2023-02-05,2024-09-16,21.8,High,Ohio
+CASE-00055,CLT-0389,Family Law,Enable End-To-End Eyeballs,Stephanie Sandoval,On Hold,Low,2022-01-20,,171.3,High,Oregon
+CASE-00056,CLT-0215,Employment Law,Maximize One-To-One Partnerships,Adrienne Small,Open,Medium,2022-08-01,,292.2,Normal,Washington
+CASE-00057,CLT-0460,Intellectual Property,E-Enable Compelling Bandwidth,Anna Diaz,Open,Medium,2023-07-28,,214.7,High,Arizona
+CASE-00058,CLT-0298,Corporate Law,Reinvent Leading-Edge E-Business,Mary Pittman,On Hold,Low,2024-07-27,,35.4,Urgent,Hawaii
+CASE-00059,CLT-0340,Litigation,Incubate Extensible Technologies,Debra Williams,Closed - Settled,Very High,2022-06-03,2022-09-04,261.7,High,Oregon
+CASE-00060,CLT-0232,Real Estate,Architect Back-End Synergies,Debra Williams,Closed - Settled,High,2024-03-15,2025-03-14,60.5,Normal,Rhode Island
+CASE-00061,CLT-0080,Corporate Law,Morph Scalable E-Services,Bruce Johnson,Closed - Lost,Low,2022-10-06,2024-06-25,95.4,High,Florida
+CASE-00062,CLT-0494,Litigation,Mesh Visionary Info-Mediaries,Bethany Miller,Open,High,2024-04-12,,171.4,High,Arkansas
+CASE-00063,CLT-0424,Family Law,Deliver Mission-Critical Models,Chad Adams,Open,High,2022-09-03,,44.2,High,New Jersey
+CASE-00064,CLT-0496,Real Estate,Engage Cross-Media E-Services,Stephanie Sandoval,Open,Medium,2022-10-31,,161.3,High,Maine
+CASE-00065,CLT-0488,Employment Law,Cultivate Value-Added Niches,Bethany Miller,Closed - Lost,Low,2023-06-17,2024-01-11,115.6,Normal,Indiana
+CASE-00066,CLT-0007,Corporate Law,Benchmark Efficient Interfaces,Debra Williams,Closed - Won,Low,2022-07-13,2023-01-02,34.8,Urgent,Ohio
+CASE-00067,CLT-0299,Intellectual Property,Brand One-To-One Applications,Jesse Brown,Closed - Settled,Low,2024-02-02,2025-12-23,184.3,Low,Oregon
+CASE-00068,CLT-0463,Family Law,Leverage Mission-Critical Functionalitie,Bethany Miller,On Hold,Medium,2022-02-14,,245.7,Low,Wisconsin
+CASE-00069,CLT-0026,Litigation,Maximize Vertical Functionalities,Michelle Graves,Open,Very High,2023-11-11,,369.2,Urgent,Kentucky
+CASE-00070,CLT-0089,Real Estate,Innovate Strategic Infrastructures,Margaret Hall,Open,Very High,2024-10-13,,730.3,High,New York
+CASE-00071,CLT-0315,Intellectual Property,Aggregate Global Vortals,Chad Adams,Closed - Won,Low,2023-07-28,2024-01-26,56.7,High,North Dakota
+CASE-00072,CLT-0032,Corporate Law,Embrace Strategic Channels,Jesse Brown,Closed - Won,Very High,2024-10-18,2026-06-03,331.1,Urgent,South Dakota
+CASE-00073,CLT-0323,Intellectual Property,Whiteboard Best-Of-Breed E-Business,Mercedes Goodwin,Closed - Settled,Medium,2023-02-13,2024-09-03,297.0,High,Georgia
+CASE-00074,CLT-0468,Intellectual Property,Implement Visionary Systems,Mary Pittman,Closed - Won,High,2024-09-09,2026-02-17,177.8,High,West Virginia
+CASE-00075,CLT-0016,Real Estate,Disintermediate Scalable Relationships,Adrienne Small,Open,Medium,2023-01-04,,245.5,Urgent,Texas
+CASE-00076,CLT-0499,Litigation,Deliver Collaborative Content,Christine Ford,Closed - Won,Medium,2024-12-20,2026-09-09,85.6,Normal,North Dakota
+CASE-00077,CLT-0295,Employment Law,Innovate Cutting-Edge Schemas,Nicole Wilson,Closed - Won,Medium,2023-06-30,2023-09-25,281.5,Normal,Indiana
+CASE-00078,CLT-0413,Family Law,Brand B2B E-Services,Nicole Wilson,Open,High,2022-12-27,,459.1,Low,Alabama
+CASE-00079,CLT-0289,Litigation,Iterate Strategic E-Commerce,Kim Moore,On Hold,Medium,2023-12-22,,169.5,Normal,Pennsylvania
+CASE-00080,CLT-0120,Intellectual Property,Matrix Viral Web-Readiness,Debra Williams,Open,Low,2024-10-01,,13.8,Urgent,Illinois
+CASE-00081,CLT-0413,Litigation,Generate Integrated Technologies,Kevin Anderson,Closed - Won,Medium,2022-01-02,2023-10-22,219.3,High,New York
+CASE-00082,CLT-0397,Corporate Law,Visualize Vertical Architectures,Mary Pittman,Open,Medium,2022-05-02,,260.3,Low,Alaska
+CASE-00083,CLT-0301,Corporate Law,Cultivate World-Class Deliverables,Kevin Anderson,Closed - Settled,Very High,2024-02-05,2026-01-13,269.3,Normal,Nebraska
+CASE-00084,CLT-0333,Real Estate,Streamline Interactive Initiatives,Bruce Johnson,Closed - Settled,Very High,2022-11-19,2024-03-10,577.5,High,Minnesota
+CASE-00085,CLT-0158,Family Law,Iterate Transparent Experiences,Todd Kramer,Closed - Settled,Very High,2023-04-03,2023-10-29,136.8,Low,Pennsylvania
+CASE-00086,CLT-0094,Intellectual Property,Drive Leading-Edge Solutions,Kevin Anderson,On Hold,Low,2024-03-12,,185.0,Normal,South Dakota
+CASE-00087,CLT-0170,Family Law,Empower Ubiquitous Web-Readiness,Peter Zavala,On Hold,Medium,2022-08-02,,82.8,High,New Hampshire
+CASE-00088,CLT-0229,Corporate Law,Extend Distributed Content,Jesse Brown,Closed - Settled,High,2022-12-10,2023-04-09,124.6,Low,Washington
+CASE-00089,CLT-0369,Corporate Law,Disintermediate Turn-Key Systems,Adrienne Small,Open,Low,2023-12-19,,83.3,Urgent,New Jersey
+CASE-00090,CLT-0452,Employment Law,Expedite Efficient Initiatives,Nicole Wilson,On Hold,Very High,2022-12-07,,455.0,Low,Alabama
+CASE-00091,CLT-0084,Employment Law,Benchmark Efficient Eyeballs,Peter Zavala,Closed - Lost,Medium,2024-09-08,2026-05-22,242.8,Low,Utah
+CASE-00092,CLT-0488,Corporate Law,Transform Dot-Com Content,Peter Zavala,Open,High,2023-08-27,,187.4,Urgent,Maryland
+CASE-00093,CLT-0174,Intellectual Property,E-Enable Plug-And-Play Platforms,Chad Adams,Closed - Settled,Low,2022-11-26,2024-07-08,179.7,Low,Montana
+CASE-00094,CLT-0311,Employment Law,Expedite Seamless Systems,Bruce Johnson,On Hold,Medium,2024-06-02,,30.3,High,Ohio
+CASE-00095,CLT-0357,Intellectual Property,E-Enable End-To-End Channels,Victoria Holloway,On Hold,Very High,2023-02-25,,241.6,High,North Carolina
+CASE-00096,CLT-0202,Intellectual Property,Deliver Proactive Systems,Victoria Holloway,Open,Low,2023-09-02,,169.6,Normal,Michigan
+CASE-00097,CLT-0151,Family Law,Optimize Killer Partnerships,Chad Adams,Closed - Won,Low,2022-04-22,2023-08-02,101.3,Low,Kansas
+CASE-00098,CLT-0042,Employment Law,Extend Open-Source Channels,Christine Ford,Open,High,2022-02-22,,171.5,Urgent,Rhode Island
+CASE-00099,CLT-0047,Family Law,Enhance Interactive Relationships,Victoria Holloway,Closed - Won,High,2024-08-22,2026-07-29,209.1,High,California
+CASE-00100,CLT-0135,Employment Law,Innovate Virtual Roi,Bethany Miller,Closed - Won,Low,2024-02-21,2025-06-21,60.0,High,New Hampshire
+CASE-00101,CLT-0044,Family Law,Seize Distributed Schemas,Nicole Wilson,Open,Low,2022-05-07,,163.6,Urgent,Indiana
+CASE-00102,CLT-0495,Intellectual Property,Exploit Dot-Com Web Services,Kim Moore,Closed - Settled,Very High,2023-04-11,2024-06-10,475.3,Normal,Washington
+CASE-00103,CLT-0463,Family Law,Matrix Efficient Vortals,Adrienne Small,Open,Very High,2024-09-02,,421.6,Normal,New Hampshire
+CASE-00104,CLT-0089,Litigation,Morph E-Business E-Services,Margaret Hall,On Hold,Very High,2022-09-04,,654.4,Normal,Kansas
+CASE-00105,CLT-0104,Family Law,Synthesize Magnetic Convergence,George Cook,Closed - Won,Very High,2022-03-29,2024-03-27,673.9,High,Maryland
+CASE-00106,CLT-0045,Employment Law,Integrate B2B E-Commerce,Victoria Holloway,On Hold,Low,2023-10-17,,85.5,High,Ohio
+CASE-00107,CLT-0058,Employment Law,Engage Holistic Vortals,George Cook,Closed - Won,Very High,2023-07-20,2023-08-31,152.6,Low,Tennessee
+CASE-00108,CLT-0445,Intellectual Property,Target Robust Systems,Nicole Wilson,Closed - Settled,High,2022-08-05,2022-12-16,442.0,High,Maine
+CASE-00109,CLT-0020,Litigation,Incentivize Web-Enabled E-Business,Jesse Brown,Closed - Settled,Very High,2024-02-24,2025-10-31,346.3,Urgent,Delaware
+CASE-00110,CLT-0026,Family Law,Grow World-Class Channels,Kim Moore,Closed - Won,Medium,2022-03-21,2023-03-25,277.4,High,Nebraska
+CASE-00111,CLT-0144,Employment Law,Orchestrate Cutting-Edge Paradigms,Christine Ford,Closed - Won,High,2022-02-11,2023-01-17,486.9,Normal,California
+CASE-00112,CLT-0138,Family Law,Seize B2C Info-Mediaries,Anna Diaz,Closed - Won,High,2022-10-03,2024-01-29,312.4,Low,Wisconsin
+CASE-00113,CLT-0389,Intellectual Property,Cultivate Dynamic Web Services,Nicole Wilson,Closed - Won,Very High,2023-01-20,2024-04-10,664.0,Normal,West Virginia
+CASE-00114,CLT-0070,Intellectual Property,Scale Strategic Vortals,Michelle Graves,Closed - Won,Very High,2022-05-15,2023-11-14,62.0,Normal,West Virginia
+CASE-00115,CLT-0234,Corporate Law,Harness Bricks-And-Clicks Infrastructure,Nicole Wilson,Closed - Lost,Low,2023-02-16,2023-11-28,143.9,High,Hawaii
+CASE-00116,CLT-0326,Corporate Law,Harness Seamless Methodologies,Mercedes Goodwin,Closed - Lost,Very High,2024-01-25,2025-07-25,223.9,Urgent,New Mexico
+CASE-00117,CLT-0301,Intellectual Property,Cultivate B2C Metrics,Nicole Wilson,Open,Very High,2024-07-02,,301.6,High,Colorado
+CASE-00118,CLT-0026,Litigation,Unleash Intuitive Technologies,Michelle Graves,Open,Very High,2022-07-05,,632.7,Normal,Delaware
+CASE-00119,CLT-0138,Family Law,Incubate 24/7 Convergence,Anna Diaz,Closed - Settled,Medium,2023-03-30,2025-03-22,161.3,Low,New Hampshire
+CASE-00120,CLT-0308,Corporate Law,Syndicate 24/7 Paradigms,Debra Williams,On Hold,Medium,2024-08-28,,86.9,High,Oregon
+CASE-00121,CLT-0236,Real Estate,Seize E-Business Convergence,Margaret Hall,Closed - Won,High,2023-07-18,2024-09-05,246.7,Urgent,Maine
+CASE-00122,CLT-0288,Family Law,Envisioneer Next-Generation Partnerships,Chad Adams,Open,High,2022-07-29,,314.3,High,Mississippi
+CASE-00123,CLT-0328,Real Estate,Integrate Global Infrastructures,Jesse Brown,Closed - Won,High,2022-08-10,2023-08-19,149.0,High,Mississippi
+CASE-00124,CLT-0461,Corporate Law,Architect 24/7 Functionalities,Chad Adams,Open,Medium,2023-01-21,,130.2,High,Connecticut
+CASE-00125,CLT-0152,Real Estate,Orchestrate Extensible E-Tailers,Anna Diaz,Closed - Settled,Very High,2022-10-14,2024-09-14,347.5,Low,Washington
+CASE-00126,CLT-0465,Family Law,Empower Cross-Media Systems,Nicole Wilson,Closed - Won,Very High,2023-01-24,2023-10-08,425.6,Normal,Wyoming
+CASE-00127,CLT-0066,Family Law,Leverage Integrated Vortals,Jesse Brown,Open,Very High,2023-01-06,,591.1,Normal,Vermont
+CASE-00128,CLT-0115,Family Law,Synthesize B2C Methodologies,Todd Kramer,Closed - Settled,High,2023-11-19,2024-08-02,224.7,High,Connecticut
+CASE-00129,CLT-0238,Corporate Law,Target Granular Solutions,Kim Moore,Open,High,2024-02-01,,50.5,Low,Nevada
+CASE-00130,CLT-0445,Family Law,Enhance Real-Time Niches,Stephanie Sandoval,On Hold,Low,2024-08-25,,110.7,Urgent,Indiana
+CASE-00131,CLT-0071,Litigation,Whiteboard Front-End Channels,Kevin Anderson,On Hold,Medium,2022-04-21,,131.6,Urgent,Maryland
+CASE-00132,CLT-0250,Real Estate,Innovate Interactive Action-Items,Bruce Johnson,Closed - Won,Low,2022-10-21,2023-05-23,69.5,Low,Hawaii
+CASE-00133,CLT-0296,Litigation,Extend Synergistic Markets,Kim Moore,Closed - Won,Medium,2022-01-10,2022-09-11,238.8,Low,Pennsylvania
+CASE-00134,CLT-0207,Employment Law,Disintermediate End-To-End Roi,Kim Moore,Closed - Settled,Very High,2022-09-23,2024-08-01,331.3,Low,Illinois
+CASE-00135,CLT-0487,Corporate Law,Synthesize Mission-Critical Synergies,Kevin Anderson,Open,High,2024-12-29,,384.5,Normal,Louisiana
+CASE-00136,CLT-0116,Family Law,Streamline Extensible Models,Nicole Wilson,Closed - Settled,Medium,2022-02-06,2023-12-09,103.9,Low,Florida
+CASE-00137,CLT-0034,Corporate Law,Cultivate Intuitive E-Tailers,Todd Kramer,Closed - Won,Medium,2024-02-25,2025-02-02,285.3,Urgent,Texas
+CASE-00138,CLT-0455,Family Law,Streamline Collaborative Interfaces,George Cook,Closed - Settled,Very High,2024-12-01,2025-12-11,300.5,Urgent,New Jersey
+CASE-00139,CLT-0010,Litigation,Utilize Enterprise Portals,Debra Williams,Closed - Lost,Very High,2024-01-06,2024-07-22,592.6,Normal,Nebraska
+CASE-00140,CLT-0064,Real Estate,Enable Magnetic Communities,Adrienne Small,Closed - Settled,Medium,2023-03-09,2024-12-01,121.9,High,Massachusetts
+CASE-00141,CLT-0339,Corporate Law,Transform Scalable Eyeballs,Mercedes Goodwin,Closed - Settled,Low,2024-12-31,2026-09-30,19.2,Low,Tennessee
+CASE-00142,CLT-0243,Family Law,Generate Extensible Supply-Chains,George Cook,Closed - Won,High,2024-05-03,2024-10-06,122.6,Low,New Mexico
+CASE-00143,CLT-0319,Intellectual Property,Unleash Viral Solutions,George Cook,Closed - Won,High,2023-09-09,2024-01-20,223.9,Low,Arkansas
+CASE-00144,CLT-0059,Corporate Law,Envisioneer Next-Generation Networks,Kim Moore,Closed - Settled,High,2024-11-13,2025-04-12,119.4,Normal,Arkansas
+CASE-00145,CLT-0361,Employment Law,Extend Clicks-And-Mortar E-Business,Todd Kramer,Closed - Lost,High,2023-06-23,2024-02-14,101.2,Urgent,Arkansas
+CASE-00146,CLT-0121,Corporate Law,Disintermediate Back-End Niches,Mercedes Goodwin,Closed - Settled,High,2023-03-02,2024-08-05,344.0,Low,New York
+CASE-00147,CLT-0400,Intellectual Property,Exploit Robust Portals,Peter Zavala,Open,Low,2024-10-08,,147.5,Low,Virginia
+CASE-00148,CLT-0136,Employment Law,Disintermediate Customized Deliverables,Adrienne Small,Closed - Settled,High,2023-06-09,2024-10-18,72.4,Normal,Arizona
+CASE-00149,CLT-0411,Family Law,Architect Web-Enabled Technologies,Kevin Anderson,On Hold,High,2022-03-22,,227.3,Low,Massachusetts
+CASE-00150,CLT-0005,Litigation,Seize E-Business Channels,Bruce Johnson,On Hold,Low,2022-07-14,,72.4,Urgent,Delaware
+CASE-00151,CLT-0191,Real Estate,Extend B2C Systems,Bruce Johnson,On Hold,Low,2023-07-04,,31.6,Urgent,Ohio
+CASE-00152,CLT-0354,Employment Law,Utilize Best-Of-Breed Paradigms,Anna Diaz,Open,Very High,2024-07-23,,533.1,Normal,Nebraska
+CASE-00153,CLT-0483,Litigation,Mesh Real-Time Supply-Chains,Christine Ford,Open,Low,2022-08-20,,89.0,Urgent,New York
+CASE-00154,CLT-0399,Real Estate,Generate Seamless Users,Chad Adams,Open,Very High,2024-06-16,,61.9,Normal,New Mexico
+CASE-00155,CLT-0455,Employment Law,Aggregate Plug-And-Play Paradigms,Bethany Miller,On Hold,Low,2024-09-16,,18.7,High,Virginia
+CASE-00156,CLT-0490,Family Law,Envisioneer Proactive Web Services,Kevin Anderson,Open,Medium,2023-10-06,,162.9,Low,Vermont
+CASE-00157,CLT-0178,Family Law,Synergize Enterprise Solutions,Stephanie Sandoval,Closed - Settled,Very High,2024-06-05,2025-03-16,153.0,Low,Vermont
+CASE-00158,CLT-0437,Employment Law,Utilize Clicks-And-Mortar Portals,Bruce Johnson,Closed - Settled,Very High,2022-01-24,2022-08-02,96.9,Urgent,Alabama
+CASE-00159,CLT-0026,Intellectual Property,Strategize User-Centric Markets,Debra Williams,Open,High,2023-10-19,,286.5,Urgent,North Dakota
+CASE-00160,CLT-0228,Intellectual Property,Utilize Collaborative Solutions,Bethany Miller,Closed - Lost,Very High,2024-04-05,2024-07-24,106.9,Urgent,Nevada
+CASE-00161,CLT-0053,Employment Law,Strategize Dynamic Action-Items,Anna Diaz,Closed - Won,Low,2024-07-04,2025-12-25,16.8,Low,Ohio
+CASE-00162,CLT-0456,Intellectual Property,E-Enable Strategic Models,Victoria Holloway,Closed - Lost,High,2022-07-06,2024-04-29,123.3,Urgent,North Dakota
+CASE-00163,CLT-0433,Employment Law,Enable Seamless Web Services,Kevin Anderson,Closed - Won,Medium,2023-11-30,2024-02-23,174.6,Urgent,Vermont
+CASE-00164,CLT-0389,Family Law,Synthesize Plug-And-Play Web-Readiness,Debra Williams,Closed - Settled,Low,2024-01-15,2024-06-09,10.4,High,Georgia
+CASE-00165,CLT-0024,Litigation,Monetize Web-Enabled Methodologies,Kim Moore,Closed - Won,Low,2023-08-21,2024-10-06,36.7,Urgent,Michigan
+CASE-00166,CLT-0097,Corporate Law,Monetize Mission-Critical Relationships,Stephanie Sandoval,Open,Medium,2022-08-08,,76.4,Normal,Illinois
+CASE-00167,CLT-0024,Family Law,Generate Collaborative Web Services,Michelle Graves,Open,Very High,2023-11-24,,133.6,Urgent,Hawaii
+CASE-00168,CLT-0494,Employment Law,Innovate Leading-Edge Paradigms,Mercedes Goodwin,Closed - Settled,Medium,2024-07-25,2026-01-22,166.2,Low,Iowa
+CASE-00169,CLT-0355,Intellectual Property,Streamline Impactful Markets,Bruce Johnson,Closed - Lost,Medium,2024-06-05,2025-11-11,223.2,Normal,Utah
+CASE-00170,CLT-0259,Employment Law,Harness Next-Generation Bandwidth,Anna Diaz,Closed - Won,High,2022-08-01,2024-05-06,490.3,Normal,Louisiana
+CASE-00171,CLT-0232,Litigation,Utilize Next-Generation E-Markets,George Cook,Closed - Won,High,2023-07-15,2024-07-30,221.1,High,Alabama
+CASE-00172,CLT-0103,Litigation,Engage Customized Architectures,Chad Adams,Closed - Settled,Medium,2023-10-05,2025-05-23,218.6,High,Kansas
+CASE-00173,CLT-0258,Intellectual Property,Deliver Dot-Com Channels,Kevin Anderson,On Hold,Medium,2022-09-29,,217.5,High,California
+CASE-00174,CLT-0346,Family Law,Repurpose Real-Time Technologies,Victoria Holloway,Closed - Settled,Very High,2024-09-10,2026-08-24,257.3,Urgent,South Carolina
+CASE-00175,CLT-0075,Corporate Law,Productize Best-Of-Breed Applications,Adrienne Small,Closed - Won,Very High,2022-01-27,2022-03-23,191.9,Normal,Iowa
+CASE-00176,CLT-0354,Real Estate,Generate E-Business Networks,Margaret Hall,Closed - Settled,Low,2023-08-10,2024-02-05,153.2,Low,Illinois
+CASE-00177,CLT-0381,Family Law,Integrate Strategic Interfaces,Victoria Holloway,Closed - Lost,Medium,2024-01-05,2024-05-18,125.8,High,Texas
+CASE-00178,CLT-0214,Family Law,Envisioneer Open-Source Eyeballs,Kevin Anderson,On Hold,Very High,2022-04-07,,774.0,Low,Hawaii
+CASE-00179,CLT-0425,Litigation,Architect B2C Niches,Nicole Wilson,Closed - Settled,Very High,2022-01-27,2022-09-21,613.9,Normal,Wyoming
+CASE-00180,CLT-0350,Corporate Law,Innovate Customized Functionalities,Bruce Johnson,Open,Medium,2023-02-01,,289.3,Low,Oregon
+CASE-00181,CLT-0285,Real Estate,Synergize Ubiquitous Architectures,George Cook,Open,High,2024-02-12,,101.4,High,Colorado
+CASE-00182,CLT-0079,Real Estate,Harness Transparent Initiatives,Chad Adams,Closed - Won,Low,2022-01-12,2022-07-19,19.7,High,Indiana
+CASE-00183,CLT-0038,Family Law,Whiteboard Wireless Technologies,Kevin Anderson,Closed - Lost,High,2024-10-01,2026-05-17,274.6,Normal,Virginia
+CASE-00184,CLT-0213,Intellectual Property,Synthesize Efficient Infrastructures,Victoria Holloway,Open,Medium,2024-12-02,,130.0,High,Idaho
+CASE-00185,CLT-0170,Real Estate,Facilitate Cross-Platform Channels,Todd Kramer,On Hold,High,2023-03-30,,128.8,Urgent,Connecticut
+CASE-00186,CLT-0229,Litigation,Innovate Real-Time Solutions,Chad Adams,Open,High,2022-01-19,,461.3,Normal,Mississippi
+CASE-00187,CLT-0469,Corporate Law,Facilitate Killer Models,Stephanie Sandoval,Closed - Settled,Very High,2022-03-23,2023-03-16,235.0,High,North Dakota
+CASE-00188,CLT-0264,Intellectual Property,Cultivate 24/365 Action-Items,Bethany Miller,On Hold,High,2022-02-20,,256.2,High,Georgia
+CASE-00189,CLT-0086,Intellectual Property,Revolutionize B2B Methodologies,Victoria Holloway,Closed - Won,Low,2023-01-30,2023-05-24,11.4,Low,West Virginia
+CASE-00190,CLT-0428,Corporate Law,Aggregate Web-Enabled Interfaces,Margaret Hall,Closed - Settled,Very High,2023-03-08,2023-11-11,448.7,Urgent,South Dakota
+CASE-00191,CLT-0236,Family Law,Syndicate Synergistic E-Commerce,Kevin Anderson,Closed - Settled,Low,2022-05-28,2022-12-01,17.2,Low,Wyoming
+CASE-00192,CLT-0286,Corporate Law,Aggregate Best-Of-Breed Systems,Michelle Graves,Open,High,2022-04-22,,415.3,High,Wisconsin
+CASE-00193,CLT-0222,Real Estate,Drive Open-Source Portals,Mercedes Goodwin,Closed - Won,Very High,2024-04-14,2026-02-18,336.0,Low,Ohio
+CASE-00194,CLT-0388,Family Law,Scale Best-Of-Breed Platforms,Michelle Graves,Open,Low,2024-12-31,,18.6,Low,Idaho
+CASE-00195,CLT-0149,Family Law,Incentivize Viral Metrics,Todd Kramer,On Hold,Low,2024-01-03,,125.2,High,Utah
+CASE-00196,CLT-0243,Litigation,Engineer Enterprise Systems,Victoria Holloway,Closed - Won,Low,2024-06-15,2026-05-22,51.8,Urgent,New Mexico
+CASE-00197,CLT-0153,Family Law,Morph Customized Initiatives,Nicole Wilson,On Hold,Medium,2023-08-28,,287.9,Low,Minnesota
+CASE-00198,CLT-0294,Intellectual Property,Enhance 24/7 Synergies,Stephanie Sandoval,Open,Low,2022-10-17,,112.1,Low,Nevada
+CASE-00199,CLT-0109,Employment Law,Deliver Front-End Networks,Mary Pittman,Open,High,2023-09-17,,92.7,Normal,Ohio
+CASE-00200,CLT-0059,Litigation,Redefine Transparent Models,Michelle Graves,Closed - Settled,Medium,2023-03-29,2024-01-11,257.9,Urgent,Florida
+CASE-00201,CLT-0129,Corporate Law,Whiteboard Real-Time E-Business,Margaret Hall,Open,Low,2022-05-30,,147.9,Urgent,Kentucky
+CASE-00202,CLT-0052,Real Estate,Harness Front-End Info-Mediaries,Chad Adams,Closed - Won,Medium,2023-11-09,2025-10-26,34.9,Normal,Missouri
+CASE-00203,CLT-0356,Intellectual Property,Generate User-Centric E-Markets,George Cook,Closed - Won,High,2023-10-13,2024-10-13,293.6,High,North Dakota
+CASE-00204,CLT-0003,Real Estate,Matrix Cross-Media Metrics,Debra Williams,On Hold,Medium,2023-10-10,,238.9,Urgent,Nevada
+CASE-00205,CLT-0450,Employment Law,Maximize Best-Of-Breed Applications,Bethany Miller,Closed - Lost,High,2023-07-21,2024-01-04,236.5,High,Illinois
+CASE-00206,CLT-0431,Real Estate,Visualize Leading-Edge E-Business,George Cook,Closed - Settled,Low,2024-09-24,2025-04-21,179.3,Normal,Minnesota
+CASE-00207,CLT-0373,Corporate Law,Productize Innovative Roi,Mercedes Goodwin,Closed - Settled,Low,2023-06-24,2025-04-25,171.4,Low,Georgia
+CASE-00208,CLT-0283,Real Estate,Streamline Proactive Users,Victoria Holloway,Closed - Lost,Low,2024-04-09,2024-12-12,179.9,Urgent,Ohio
+CASE-00209,CLT-0069,Employment Law,Architect Synergistic Models,Mary Pittman,Closed - Won,High,2022-11-01,2023-07-17,267.4,Urgent,New Hampshire
+CASE-00210,CLT-0435,Intellectual Property,Reinvent Enterprise Architectures,Bruce Johnson,Closed - Won,Medium,2024-01-16,2025-12-24,230.8,Normal,Mississippi
+CASE-00211,CLT-0377,Family Law,Repurpose Viral Mindshare,Kim Moore,Open,Medium,2024-07-02,,282.7,Low,Hawaii
+CASE-00212,CLT-0136,Real Estate,Harness Strategic E-Markets,Debra Williams,Closed - Lost,Low,2023-03-25,2023-12-17,18.1,Normal,North Dakota
+CASE-00213,CLT-0199,Employment Law,Scale Transparent Portals,Bethany Miller,On Hold,High,2024-11-26,,443.7,Low,Montana
+CASE-00214,CLT-0428,Family Law,Architect Wireless Models,Jesse Brown,Open,High,2023-10-26,,299.8,Normal,Arkansas
+CASE-00215,CLT-0265,Real Estate,Deploy Visionary E-Services,Stephanie Sandoval,Closed - Settled,Low,2024-02-11,2025-03-21,194.8,Normal,Wyoming
+CASE-00216,CLT-0406,Employment Law,Incentivize Web-Enabled E-Tailers,Chad Adams,Closed - Won,Very High,2024-11-23,2025-12-11,45.0,Normal,Rhode Island
+CASE-00217,CLT-0264,Family Law,Re-Intermediate Customized Applications,Jesse Brown,Open,Low,2024-06-19,,50.2,Normal,South Carolina
+CASE-00218,CLT-0213,Real Estate,Monetize Cutting-Edge Schemas,Christine Ford,Closed - Won,Medium,2022-11-19,2023-04-19,152.2,Urgent,West Virginia
+CASE-00219,CLT-0332,Employment Law,Matrix Enterprise Experiences,Mercedes Goodwin,Open,Medium,2024-09-08,,84.4,Normal,Pennsylvania
+CASE-00220,CLT-0457,Intellectual Property,Syndicate Leading-Edge Deliverables,George Cook,Open,Low,2022-11-26,,20.6,High,Georgia
+CASE-00221,CLT-0450,Family Law,Extend Clicks-And-Mortar Schemas,Todd Kramer,Closed - Won,Low,2023-01-04,2024-03-24,190.0,Normal,Kentucky
+CASE-00222,CLT-0088,Litigation,Revolutionize Sticky Convergence,Anna Diaz,Closed - Settled,Very High,2024-07-08,2025-12-02,496.6,Normal,Mississippi
+CASE-00223,CLT-0473,Employment Law,Syndicate Collaborative Applications,Chad Adams,Open,High,2024-11-12,,305.5,Normal,Texas
+CASE-00224,CLT-0104,Intellectual Property,Mesh One-To-One Content,Mary Pittman,Closed - Won,Low,2024-02-14,2024-07-04,140.0,Normal,Indiana
+CASE-00225,CLT-0450,Intellectual Property,Iterate Extensible Platforms,Mary Pittman,Open,Low,2022-07-17,,153.0,Low,Connecticut
+CASE-00226,CLT-0460,Family Law,Matrix Integrated E-Markets,Anna Diaz,Closed - Settled,Low,2024-09-14,2026-06-23,109.2,High,Utah
+CASE-00227,CLT-0481,Employment Law,Drive Dynamic Eyeballs,Stephanie Sandoval,Closed - Settled,Medium,2022-03-30,2023-07-12,114.9,Low,Alaska
+CASE-00228,CLT-0393,Litigation,Incentivize One-To-One Interfaces,Peter Zavala,Open,Very High,2024-05-21,,255.3,Urgent,South Carolina
+CASE-00229,CLT-0296,Intellectual Property,Cultivate Interactive Methodologies,Christine Ford,Open,Low,2023-06-12,,108.8,Urgent,Maryland
+CASE-00230,CLT-0186,Corporate Law,Target Value-Added Niches,George Cook,Closed - Settled,Very High,2023-02-25,2024-02-13,363.8,High,Wyoming
+CASE-00231,CLT-0290,Real Estate,Cultivate Holistic Models,Chad Adams,On Hold,Very High,2023-06-20,,249.4,Urgent,Tennessee
+CASE-00232,CLT-0092,Real Estate,Grow Web-Enabled Architectures,Victoria Holloway,Closed - Won,Very High,2023-02-22,2024-10-14,461.7,High,Georgia
+CASE-00233,CLT-0438,Family Law,Transition Transparent Relationships,Christine Ford,Closed - Settled,Medium,2023-09-21,2024-12-01,228.1,Urgent,Massachusetts
+CASE-00234,CLT-0403,Real Estate,Drive Dynamic E-Tailers,Victoria Holloway,Open,Very High,2022-11-28,,506.7,Low,West Virginia
+CASE-00235,CLT-0412,Corporate Law,Enhance Sticky Functionalities,George Cook,Closed - Won,Low,2022-11-26,2024-10-07,99.6,Urgent,Maryland
+CASE-00236,CLT-0190,Corporate Law,Repurpose Global E-Markets,Chad Adams,Open,Medium,2022-06-30,,25.8,Urgent,Hawaii
+CASE-00237,CLT-0365,Intellectual Property,Repurpose Innovative Action-Items,Adrienne Small,Closed - Settled,High,2024-03-31,2025-10-15,474.2,Normal,Maryland
+CASE-00238,CLT-0100,Corporate Law,Streamline Integrated Bandwidth,Chad Adams,Closed - Won,High,2024-10-09,2025-06-02,267.5,Normal,Florida
+CASE-00239,CLT-0336,Corporate Law,Engage Clicks-And-Mortar E-Markets,Bruce Johnson,Closed - Settled,Medium,2022-12-14,2024-01-16,39.8,High,South Carolina
+CASE-00240,CLT-0301,Litigation,Integrate Visionary Networks,Mary Pittman,Closed - Won,Very High,2024-03-29,2025-06-06,51.7,Low,Washington
+CASE-00241,CLT-0178,Real Estate,Integrate Clicks-And-Mortar Channels,Debra Williams,Closed - Won,High,2022-07-04,2024-02-26,313.0,Normal,South Dakota
+CASE-00242,CLT-0134,Litigation,Syndicate Clicks-And-Mortar Applications,Anna Diaz,On Hold,Low,2024-07-20,,106.2,Low,West Virginia
+CASE-00243,CLT-0412,Intellectual Property,Integrate Extensible Functionalities,Jesse Brown,Open,Low,2024-10-27,,176.5,High,Tennessee
+CASE-00244,CLT-0395,Litigation,Seize Proactive Applications,Kevin Anderson,On Hold,Very High,2024-06-25,,770.5,Urgent,Hawaii
+CASE-00245,CLT-0247,Corporate Law,Engineer Viral Initiatives,Jesse Brown,On Hold,Low,2024-08-01,,22.8,Normal,New Jersey
+CASE-00246,CLT-0265,Intellectual Property,Transform Synergistic Roi,Mercedes Goodwin,Closed - Lost,High,2023-04-16,2024-07-11,357.9,High,Michigan
+CASE-00247,CLT-0345,Family Law,Enhance Open-Source Vortals,Kevin Anderson,Open,Very High,2023-05-24,,97.8,Normal,Michigan
+CASE-00248,CLT-0094,Family Law,E-Enable Scalable E-Commerce,Margaret Hall,Closed - Won,High,2024-09-02,2025-05-13,262.0,Normal,Mississippi
+CASE-00249,CLT-0118,Litigation,Iterate Mission-Critical E-Tailers,Debra Williams,Closed - Settled,Medium,2023-04-26,2024-02-21,253.4,High,Massachusetts
+CASE-00250,CLT-0347,Family Law,Innovate Value-Added Systems,Kim Moore,Closed - Lost,Low,2022-11-16,2023-04-17,126.6,Low,Kentucky
+CASE-00251,CLT-0460,Intellectual Property,Target End-To-End E-Commerce,Jesse Brown,Closed - Won,Very High,2024-09-14,2025-09-01,413.0,High,Mississippi
+CASE-00252,CLT-0028,Intellectual Property,Enable Clicks-And-Mortar Niches,Anna Diaz,Open,Medium,2024-03-25,,151.3,Low,Texas
+CASE-00253,CLT-0500,Corporate Law,Redefine Ubiquitous Methodologies,Mary Pittman,Closed - Won,Very High,2024-10-26,2025-05-22,389.7,Low,Tennessee
+CASE-00254,CLT-0167,Real Estate,Whiteboard 24/365 E-Commerce,Chad Adams,Closed - Settled,Low,2022-01-25,2023-03-19,173.7,Normal,Virginia
+CASE-00255,CLT-0491,Intellectual Property,E-Enable Leading-Edge Markets,Kevin Anderson,Open,Very High,2023-06-23,,318.1,Urgent,Connecticut
+CASE-00256,CLT-0187,Employment Law,Re-Contextualize Seamless Channels,Jesse Brown,Open,High,2024-05-18,,239.1,Normal,New Jersey
+CASE-00257,CLT-0285,Employment Law,Utilize Robust Deliverables,Stephanie Sandoval,Closed - Lost,Medium,2023-04-14,2024-02-14,70.9,Normal,Connecticut
+CASE-00258,CLT-0256,Litigation,Embrace End-To-End Web-Readiness,Mary Pittman,Closed - Lost,Very High,2024-08-26,2025-03-24,445.8,High,Delaware
+CASE-00259,CLT-0204,Corporate Law,Drive Revolutionary E-Services,Bruce Johnson,Closed - Won,Low,2024-09-23,2026-05-21,21.4,High,Florida
+CASE-00260,CLT-0382,Real Estate,Transition Enterprise Architectures,Jesse Brown,Closed - Lost,Very High,2024-09-02,2025-01-08,314.3,High,Kentucky
+CASE-00261,CLT-0180,Family Law,Repurpose Transparent E-Commerce,Chad Adams,Open,Low,2023-12-06,,47.8,Normal,New Hampshire
+CASE-00262,CLT-0397,Family Law,Envisioneer Distributed Content,Bethany Miller,Closed - Won,Very High,2023-08-06,2025-07-25,716.1,Urgent,Utah
+CASE-00263,CLT-0328,Real Estate,Harness Open-Source Partnerships,Anna Diaz,Closed - Won,Medium,2023-08-10,2024-02-04,194.9,Urgent,Louisiana
+CASE-00264,CLT-0117,Real Estate,Innovate Ubiquitous Vortals,Kevin Anderson,Open,High,2022-05-27,,335.2,High,South Dakota
+CASE-00265,CLT-0400,Real Estate,Mesh Intuitive Convergence,Michelle Graves,Open,Very High,2024-03-20,,435.9,Urgent,Tennessee
+CASE-00266,CLT-0065,Family Law,Disintermediate Robust Solutions,Debra Williams,Open,Low,2024-04-27,,135.8,Low,Texas
+CASE-00267,CLT-0049,Corporate Law,E-Enable Sticky E-Tailers,Kim Moore,Open,Low,2023-03-08,,114.2,Low,Maryland
+CASE-00268,CLT-0135,Intellectual Property,Innovate E-Business Relationships,George Cook,Closed - Won,Low,2024-03-24,2024-07-17,26.0,Urgent,Arkansas
+CASE-00269,CLT-0227,Family Law,Productize Viral Communities,George Cook,Open,High,2023-09-26,,87.4,Normal,Alabama
+CASE-00270,CLT-0441,Real Estate,Implement Synergistic Convergence,Kim Moore,Open,High,2022-02-28,,246.9,High,West Virginia
+CASE-00271,CLT-0303,Intellectual Property,Seize Leading-Edge Content,Bethany Miller,Open,Medium,2024-06-30,,194.8,Urgent,Georgia
+CASE-00272,CLT-0466,Real Estate,Integrate One-To-One Technologies,Kim Moore,Closed - Settled,High,2024-12-08,2026-07-07,281.3,Low,Iowa
+CASE-00273,CLT-0080,Real Estate,Maximize Value-Added E-Commerce,Mercedes Goodwin,Closed - Won,High,2024-06-23,2025-09-18,25.0,Normal,North Dakota
+CASE-00274,CLT-0353,Employment Law,Generate Integrated Functionalities,Kim Moore,Open,Low,2023-12-06,,66.9,Urgent,Utah
+CASE-00275,CLT-0097,Employment Law,Transform Cross-Platform E-Business,Victoria Holloway,Closed - Settled,High,2023-08-23,2023-09-29,232.6,Normal,Florida
+CASE-00276,CLT-0425,Employment Law,Disintermediate Intuitive Architectures,Debra Williams,Closed - Settled,Very High,2022-12-01,2024-10-22,239.9,Urgent,Utah
+CASE-00277,CLT-0146,Family Law,Scale Viral Portals,Victoria Holloway,Closed - Won,High,2023-05-06,2025-02-21,409.2,Urgent,Alaska
+CASE-00278,CLT-0070,Real Estate,Unleash Efficient E-Tailers,Christine Ford,On Hold,Medium,2023-01-21,,196.5,Urgent,New Mexico
+CASE-00279,CLT-0165,Corporate Law,Disintermediate B2C Methodologies,George Cook,Closed - Settled,Medium,2023-07-12,2024-12-26,29.1,Low,Arizona
+CASE-00280,CLT-0138,Litigation,Incubate Innovative Initiatives,Bethany Miller,On Hold,High,2023-01-16,,370.4,Normal,Georgia
+CASE-00281,CLT-0112,Real Estate,Innovate Value-Added Methodologies,Anna Diaz,Open,Very High,2022-07-04,,276.8,Urgent,Massachusetts
+CASE-00282,CLT-0042,Litigation,Exploit Bricks-And-Clicks Technologies,Adrienne Small,Closed - Won,High,2024-01-31,2024-04-02,151.6,Urgent,Vermont
+CASE-00283,CLT-0459,Real Estate,Evolve Bricks-And-Clicks E-Commerce,Stephanie Sandoval,Closed - Won,Medium,2022-05-27,2022-12-28,251.1,Low,Wyoming
+CASE-00284,CLT-0378,Corporate Law,Unleash Rich Content,Margaret Hall,Closed - Won,Medium,2023-05-25,2024-09-19,146.3,Low,Michigan
+CASE-00285,CLT-0200,Family Law,Architect 24/365 Content,Todd Kramer,Closed - Settled,Very High,2024-12-03,2025-08-03,751.5,Normal,Colorado
+CASE-00286,CLT-0130,Employment Law,Harness Wireless Methodologies,Todd Kramer,Closed - Settled,Low,2022-03-28,2023-11-10,47.8,Low,Alabama
+CASE-00287,CLT-0325,Employment Law,Envisioneer Vertical Web Services,Kevin Anderson,On Hold,Medium,2023-03-23,,19.3,High,Louisiana
+CASE-00288,CLT-0497,Corporate Law,Transition Front-End Bandwidth,Michelle Graves,Closed - Won,Low,2022-09-03,2023-06-08,158.9,Urgent,Iowa
+CASE-00289,CLT-0081,Employment Law,Integrate Distributed Niches,Peter Zavala,Closed - Won,Medium,2022-11-14,2023-03-15,210.5,High,Delaware
+CASE-00290,CLT-0360,Intellectual Property,Revolutionize Interactive Bandwidth,Christine Ford,Open,Medium,2022-05-03,,50.9,Normal,New Jersey
+CASE-00291,CLT-0413,Employment Law,Monetize Integrated Initiatives,Margaret Hall,On Hold,High,2023-10-11,,35.1,Urgent,Wisconsin
+CASE-00292,CLT-0249,Family Law,Innovate Impactful Bandwidth,Bethany Miller,Closed - Settled,Low,2024-01-04,2024-10-16,116.2,Urgent,Hawaii
+CASE-00293,CLT-0166,Family Law,Reinvent Plug-And-Play Initiatives,Bethany Miller,Closed - Settled,High,2023-01-24,2024-09-01,155.8,Normal,Utah
+CASE-00294,CLT-0420,Real Estate,Transform B2C Web-Readiness,Victoria Holloway,Closed - Won,High,2022-05-22,2023-09-24,199.4,Low,Nebraska
+CASE-00295,CLT-0318,Real Estate,Aggregate Distributed Roi,Chad Adams,Closed - Won,Low,2024-11-02,2025-06-09,55.4,Low,New Hampshire
+CASE-00296,CLT-0393,Intellectual Property,Drive Front-End E-Tailers,George Cook,Open,Very High,2024-03-04,,505.9,High,West Virginia
+CASE-00297,CLT-0268,Family Law,Transform Magnetic Users,Peter Zavala,Closed - Settled,Low,2024-04-19,2024-09-09,18.3,Normal,Texas
+CASE-00298,CLT-0055,Employment Law,Streamline Visionary Applications,Margaret Hall,On Hold,Medium,2023-01-01,,43.1,Urgent,South Carolina
+CASE-00299,CLT-0026,Real Estate,Repurpose Out-Of-The-Box Action-Items,Debra Williams,Closed - Won,High,2024-09-30,2026-06-26,312.8,Low,Vermont
+CASE-00300,CLT-0336,Employment Law,Deliver Robust Roi,Peter Zavala,On Hold,Medium,2022-01-27,,148.4,Low,New Mexico
+CASE-00301,CLT-0407,Family Law,Incubate Frictionless Roi,Adrienne Small,Closed - Settled,High,2024-01-10,2025-04-09,416.2,High,North Carolina
+CASE-00302,CLT-0428,Real Estate,Productize Wireless Methodologies,Peter Zavala,Open,Low,2024-12-19,,189.5,Low,Nebraska
+CASE-00303,CLT-0098,Litigation,Incentivize Leading-Edge Supply-Chains,Mary Pittman,Closed - Settled,Very High,2022-07-27,2024-02-21,539.2,Normal,Mississippi
+CASE-00304,CLT-0346,Employment Law,Reinvent Rich Models,Anna Diaz,Closed - Settled,High,2024-04-30,2026-03-14,444.3,Normal,Missouri
+CASE-00305,CLT-0337,Litigation,Enhance Clicks-And-Mortar Systems,Victoria Holloway,Closed - Won,High,2023-01-05,2024-07-04,499.3,Urgent,Colorado
+CASE-00306,CLT-0433,Real Estate,Empower Synergistic Systems,Anna Diaz,On Hold,High,2023-12-23,,388.0,Urgent,North Carolina
+CASE-00307,CLT-0193,Intellectual Property,Deliver Cross-Platform E-Business,Jesse Brown,Closed - Settled,Medium,2023-10-25,2025-06-22,117.6,Urgent,Arkansas
+CASE-00308,CLT-0372,Corporate Law,Integrate Proactive Models,Todd Kramer,On Hold,Low,2024-07-05,,123.2,Normal,Delaware
+CASE-00309,CLT-0110,Real Estate,Mesh Sticky Web Services,Mercedes Goodwin,Open,Medium,2023-09-11,,234.9,High,Pennsylvania
+CASE-00310,CLT-0049,Corporate Law,Redefine Dot-Com Infrastructures,Bethany Miller,Closed - Settled,Medium,2024-11-13,2026-07-21,116.4,Normal,Wisconsin
+CASE-00311,CLT-0120,Real Estate,Transition Out-Of-The-Box Convergence,Todd Kramer,Closed - Won,Medium,2023-06-27,2025-03-14,41.2,Urgent,Nevada
+CASE-00312,CLT-0089,Employment Law,Benchmark Sticky Bandwidth,Michelle Graves,Closed - Settled,Very High,2023-03-22,2024-03-18,662.8,Low,Utah
+CASE-00313,CLT-0041,Corporate Law,Evolve Magnetic Partnerships,Kevin Anderson,Open,Very High,2023-09-08,,304.4,Urgent,Michigan
+CASE-00314,CLT-0446,Litigation,Visualize Proactive Communities,Chad Adams,On Hold,Low,2024-05-03,,186.4,Urgent,Kansas
+CASE-00315,CLT-0277,Intellectual Property,Aggregate E-Business Roi,George Cook,Closed - Won,High,2022-04-21,2022-07-02,180.2,Normal,Massachusetts
+CASE-00316,CLT-0498,Employment Law,Enable Killer Interfaces,Chad Adams,Open,Very High,2022-11-10,,477.2,Low,New Jersey
+CASE-00317,CLT-0068,Real Estate,Architect Synergistic Bandwidth,Peter Zavala,Closed - Won,Medium,2023-03-31,2024-06-06,150.6,Low,Alabama
+CASE-00318,CLT-0257,Employment Law,Deploy Turn-Key Schemas,George Cook,Open,Very High,2024-03-28,,619.1,Urgent,Illinois
+CASE-00319,CLT-0288,Intellectual Property,Harness Global Roi,Mary Pittman,Closed - Won,Medium,2023-02-10,2025-01-07,85.2,Low,Minnesota
+CASE-00320,CLT-0058,Family Law,Unleash Extensible Technologies,Anna Diaz,Closed - Lost,Low,2023-06-30,2024-06-25,90.5,High,California
+CASE-00321,CLT-0395,Real Estate,Seize Global Methodologies,Bruce Johnson,Closed - Won,Low,2023-01-26,2024-10-25,197.7,Urgent,Idaho
+CASE-00322,CLT-0351,Real Estate,Expedite Next-Generation Interfaces,George Cook,Closed - Won,Medium,2022-10-26,2023-07-22,231.0,Low,Michigan
+CASE-00323,CLT-0445,Real Estate,Re-Contextualize Holistic Web Services,Mercedes Goodwin,Closed - Settled,Medium,2022-08-19,2023-05-24,112.8,Low,North Carolina
+CASE-00324,CLT-0108,Family Law,Deliver Efficient E-Tailers,Victoria Holloway,Closed - Won,High,2023-09-17,2023-11-09,125.6,High,Alaska
+CASE-00325,CLT-0193,Intellectual Property,Unleash Transparent Markets,Mary Pittman,Closed - Settled,Low,2024-09-16,2025-03-09,18.3,Normal,West Virginia
+CASE-00326,CLT-0028,Employment Law,Optimize Seamless Systems,Mercedes Goodwin,Open,High,2022-05-04,,56.6,High,Ohio
+CASE-00327,CLT-0150,Family Law,Embrace Sticky Action-Items,Stephanie Sandoval,On Hold,Low,2024-01-08,,53.9,Urgent,Arkansas
+CASE-00328,CLT-0463,Real Estate,Mesh Enterprise E-Commerce,Kim Moore,On Hold,Low,2024-11-07,,174.7,Low,Kansas
+CASE-00329,CLT-0288,Family Law,Unleash Proactive Action-Items,Mercedes Goodwin,Open,Very High,2023-01-17,,70.2,High,Utah
+CASE-00330,CLT-0178,Family Law,Target Plug-And-Play Technologies,Nicole Wilson,Closed - Won,Low,2023-11-15,2024-05-23,77.5,High,Texas
+CASE-00331,CLT-0416,Corporate Law,Optimize Front-End Systems,Jesse Brown,On Hold,High,2023-04-29,,442.4,Low,Alaska
+CASE-00332,CLT-0460,Employment Law,Orchestrate Bricks-And-Clicks Eyeballs,George Cook,Open,High,2023-07-28,,66.7,Urgent,South Carolina
+CASE-00333,CLT-0214,Litigation,Empower Cross-Media Functionalities,Michelle Graves,On Hold,Medium,2024-12-02,,58.5,High,Louisiana
+CASE-00334,CLT-0335,Litigation,Enable Virtual Paradigms,Michelle Graves,Closed - Won,Medium,2023-11-06,2024-04-18,169.3,Normal,Wisconsin
+CASE-00335,CLT-0221,Litigation,Transition Cross-Media Initiatives,Michelle Graves,Closed - Won,Medium,2022-10-10,2024-04-28,276.4,High,Nebraska
+CASE-00336,CLT-0163,Litigation,Engage Distributed Deliverables,Mercedes Goodwin,Closed - Settled,Medium,2022-05-19,2022-10-17,233.1,Urgent,New Mexico
+CASE-00337,CLT-0078,Litigation,Target Cutting-Edge Bandwidth,Christine Ford,Closed - Won,High,2024-04-22,2026-03-05,87.5,Low,Pennsylvania
+CASE-00338,CLT-0306,Litigation,Extend Vertical Interfaces,Debra Williams,Closed - Settled,Medium,2023-07-01,2025-04-18,210.9,High,Maine
+CASE-00339,CLT-0258,Intellectual Property,Matrix Robust Interfaces,Kim Moore,Closed - Settled,Medium,2022-06-12,2023-11-12,217.9,High,Oklahoma
+CASE-00340,CLT-0243,Litigation,Architect Granular Eyeballs,Bruce Johnson,On Hold,Very High,2023-01-12,,186.9,Low,Alabama
+CASE-00341,CLT-0487,Employment Law,Innovate End-To-End E-Tailers,Debra Williams,Closed - Lost,High,2024-04-16,2024-05-31,377.6,Normal,Rhode Island
+CASE-00342,CLT-0444,Intellectual Property,Enable Revolutionary Synergies,Kim Moore,Open,Very High,2023-02-23,,562.8,Urgent,Kansas
+CASE-00343,CLT-0369,Real Estate,Empower Front-End E-Business,Stephanie Sandoval,Closed - Won,Very High,2023-05-21,2023-08-01,504.7,Low,Connecticut
+CASE-00344,CLT-0424,Corporate Law,Mesh Integrated Technologies,Debra Williams,Open,Very High,2024-12-02,,434.2,Urgent,Nevada
+CASE-00345,CLT-0098,Real Estate,Orchestrate Strategic Web Services,Bethany Miller,Closed - Settled,Low,2022-03-22,2023-10-01,85.6,High,Minnesota
+CASE-00346,CLT-0314,Corporate Law,Extend Dynamic Web Services,Mary Pittman,Closed - Won,High,2023-08-09,2024-11-13,454.2,Urgent,Tennessee
+CASE-00347,CLT-0093,Intellectual Property,Productize Extensible Architectures,Victoria Holloway,Open,Low,2024-07-14,,35.7,Urgent,Colorado
+CASE-00348,CLT-0303,Family Law,Monetize Real-Time Schemas,Margaret Hall,Closed - Won,Very High,2023-10-25,2024-05-25,710.7,Low,New Mexico
+CASE-00349,CLT-0368,Family Law,Redefine Ubiquitous Networks,Christine Ford,Closed - Won,Medium,2023-05-28,2025-04-21,41.0,Urgent,Wisconsin
+CASE-00350,CLT-0373,Intellectual Property,Engineer User-Centric Vortals,Chad Adams,Open,Very High,2024-01-14,,761.8,Urgent,Iowa
+CASE-00351,CLT-0468,Real Estate,Harness Best-Of-Breed Functionalities,Michelle Graves,Open,Medium,2024-02-19,,263.3,Normal,Nevada
+CASE-00352,CLT-0394,Family Law,Engineer Transparent E-Commerce,Adrienne Small,On Hold,Medium,2022-11-29,,134.6,High,Maine
+CASE-00353,CLT-0061,Litigation,Extend Killer Supply-Chains,Margaret Hall,Open,Medium,2024-07-02,,16.0,High,South Dakota
+CASE-00354,CLT-0312,Employment Law,Deploy Web-Enabled E-Markets,Debra Williams,Closed - Won,Low,2022-01-26,2023-07-20,51.2,Urgent,Mississippi
+CASE-00355,CLT-0126,Intellectual Property,Revolutionize Open-Source Methodologies,Jesse Brown,Closed - Won,Low,2024-07-18,2024-11-06,127.8,Normal,Georgia
+CASE-00356,CLT-0335,Real Estate,Leverage Leading-Edge Initiatives,Adrienne Small,Open,Low,2022-04-11,,37.6,Low,Georgia
+CASE-00357,CLT-0056,Employment Law,Reinvent Robust Communities,Bruce Johnson,Closed - Won,Low,2023-09-04,2024-01-01,40.7,High,Idaho
+CASE-00358,CLT-0477,Corporate Law,Brand Wireless Deliverables,Peter Zavala,On Hold,High,2022-12-30,,390.0,High,Washington
+CASE-00359,CLT-0389,Employment Law,Strategize Seamless Paradigms,Victoria Holloway,On Hold,Low,2024-01-25,,22.3,Urgent,Nebraska
+CASE-00360,CLT-0169,Intellectual Property,Deliver Compelling Info-Mediaries,Anna Diaz,Open,High,2022-10-03,,274.2,Normal,Montana
+CASE-00361,CLT-0248,Family Law,Empower Interactive Info-Mediaries,Chad Adams,Open,Low,2022-04-30,,187.4,High,North Carolina
+CASE-00362,CLT-0270,Intellectual Property,Benchmark Granular Networks,Chad Adams,Closed - Settled,High,2024-05-24,2025-05-13,193.1,Normal,South Carolina
+CASE-00363,CLT-0253,Litigation,Engage Frictionless Info-Mediaries,Chad Adams,Closed - Won,Very High,2024-10-13,2026-08-21,216.9,High,Colorado
+CASE-00364,CLT-0239,Family Law,Optimize Global Markets,Christine Ford,Open,Low,2023-02-01,,150.1,Normal,Kentucky
+CASE-00365,CLT-0287,Family Law,Optimize Back-End E-Tailers,Margaret Hall,Closed - Won,High,2024-04-29,2025-05-05,30.4,Normal,Florida
+CASE-00366,CLT-0158,Real Estate,Scale E-Business Markets,Mary Pittman,Open,Low,2023-07-31,,114.5,Low,Missouri
+CASE-00367,CLT-0371,Intellectual Property,Generate 24/365 Users,Chad Adams,Closed - Settled,Very High,2022-08-22,2023-09-05,769.7,Normal,Montana
+CASE-00368,CLT-0470,Employment Law,Transform Cutting-Edge Architectures,Adrienne Small,Closed - Won,Very High,2023-02-02,2024-02-13,530.7,Urgent,Oklahoma
+CASE-00369,CLT-0237,Employment Law,Exploit Collaborative Solutions,Adrienne Small,Closed - Settled,High,2022-11-15,2024-06-16,421.7,High,Kansas
+CASE-00370,CLT-0296,Family Law,Maximize Cross-Platform Metrics,Kevin Anderson,Closed - Settled,Medium,2023-10-09,2023-11-27,242.9,High,New York
+CASE-00371,CLT-0431,Corporate Law,Re-Contextualize Collaborative Technolog,Kevin Anderson,On Hold,High,2022-05-16,,492.2,Normal,New York
+CASE-00372,CLT-0443,Real Estate,Aggregate Frictionless Web Services,Kevin Anderson,Open,Low,2024-03-08,,144.9,High,Ohio
+CASE-00373,CLT-0191,Employment Law,Exploit Clicks-And-Mortar E-Markets,Todd Kramer,Open,Medium,2024-04-27,,76.6,High,Utah
+CASE-00374,CLT-0399,Litigation,Synergize B2B Portals,Peter Zavala,Open,Low,2022-12-25,,94.3,Low,Oregon
+CASE-00375,CLT-0098,Real Estate,Generate Distributed Experiences,Kim Moore,On Hold,Medium,2024-09-15,,223.7,High,Colorado
+CASE-00376,CLT-0421,Intellectual Property,Enable Real-Time Deliverables,George Cook,Open,Low,2023-11-02,,49.0,Low,Massachusetts
+CASE-00377,CLT-0003,Real Estate,Deploy Front-End Metrics,Adrienne Small,Closed - Won,Low,2024-07-29,2026-02-13,140.5,Low,Ohio
+CASE-00378,CLT-0267,Family Law,Re-Intermediate Turn-Key Vortals,Todd Kramer,Closed - Won,Low,2023-11-14,2024-01-30,14.3,High,Oklahoma
+CASE-00379,CLT-0142,Intellectual Property,E-Enable Best-Of-Breed Models,Kevin Anderson,Closed - Won,High,2023-03-06,2023-10-19,392.1,Low,Minnesota
+CASE-00380,CLT-0059,Corporate Law,Evolve Intuitive Schemas,Chad Adams,Open,High,2023-07-13,,290.8,Low,Mississippi
+CASE-00381,CLT-0139,Litigation,Expedite Holistic Content,Todd Kramer,Closed - Won,High,2023-02-28,2024-10-12,297.7,Normal,Montana
+CASE-00382,CLT-0026,Litigation,Strategize Leading-Edge E-Services,Mercedes Goodwin,Closed - Won,Very High,2022-05-26,2023-06-06,397.8,Low,Connecticut
+CASE-00383,CLT-0201,Litigation,Morph One-To-One Deliverables,Chad Adams,Closed - Won,Very High,2022-08-05,2022-12-01,717.4,Urgent,Connecticut
+CASE-00384,CLT-0499,Employment Law,Transition Robust Functionalities,Michelle Graves,Closed - Won,Low,2023-12-30,2024-08-18,35.0,Urgent,Illinois
+CASE-00385,CLT-0241,Litigation,Evolve Magnetic E-Services,Debra Williams,Closed - Won,Very High,2022-07-19,2024-07-18,149.2,High,West Virginia
+CASE-00386,CLT-0404,Real Estate,Productize Revolutionary E-Commerce,Bethany Miller,Closed - Won,High,2024-01-15,2025-12-26,256.6,Low,Rhode Island
+CASE-00387,CLT-0237,Litigation,Orchestrate Scalable E-Tailers,Todd Kramer,Open,Very High,2024-08-31,,623.6,Normal,Delaware
+CASE-00388,CLT-0167,Intellectual Property,Maximize Visionary Convergence,Peter Zavala,Open,Low,2024-11-06,,160.6,Urgent,South Dakota
+CASE-00389,CLT-0281,Litigation,Productize Ubiquitous Systems,Kim Moore,Closed - Settled,Medium,2024-03-31,2024-12-30,124.4,High,Alabama
+CASE-00390,CLT-0402,Employment Law,Exploit Cross-Media Interfaces,Michelle Graves,Closed - Lost,Very High,2023-03-03,2024-11-27,638.4,Normal,Illinois
+CASE-00391,CLT-0059,Intellectual Property,Whiteboard Vertical Methodologies,Chad Adams,Closed - Settled,Very High,2022-12-21,2023-04-09,391.8,Low,Tennessee
+CASE-00392,CLT-0036,Intellectual Property,Synergize Virtual Metrics,Christine Ford,Open,Very High,2024-06-30,,561.0,Urgent,Utah
+CASE-00393,CLT-0047,Litigation,Matrix Compelling Markets,George Cook,Closed - Won,Low,2023-11-02,2025-10-08,178.6,Low,South Dakota
+CASE-00394,CLT-0200,Intellectual Property,Transition End-To-End Eyeballs,Michelle Graves,Closed - Settled,High,2022-10-28,2024-03-04,237.4,Normal,Colorado
+CASE-00395,CLT-0471,Employment Law,Drive Bleeding-Edge Partnerships,Nicole Wilson,Open,High,2023-10-11,,495.4,Low,Wyoming
+CASE-00396,CLT-0032,Real Estate,Seize Holistic Metrics,Victoria Holloway,Closed - Won,High,2024-11-11,2025-04-20,484.8,Low,Ohio
+CASE-00397,CLT-0444,Corporate Law,Architect Value-Added Synergies,Debra Williams,Open,High,2024-01-06,,230.1,Urgent,Florida
+CASE-00398,CLT-0223,Intellectual Property,Utilize Distributed Convergence,Margaret Hall,Closed - Settled,Very High,2023-10-14,2025-01-01,543.5,Urgent,Iowa
+CASE-00399,CLT-0432,Real Estate,Deploy Strategic E-Markets,Anna Diaz,Open,Very High,2022-10-12,,157.2,Normal,South Dakota
+CASE-00400,CLT-0074,Family Law,Innovate Dynamic Initiatives,Kim Moore,Open,Low,2022-10-03,,135.0,Normal,Nevada
+CASE-00401,CLT-0441,Employment Law,Maximize Frictionless Web Services,Chad Adams,Open,Very High,2022-06-23,,747.0,Normal,Florida
+CASE-00402,CLT-0197,Real Estate,Grow Global E-Tailers,Debra Williams,Closed - Won,Very High,2024-07-19,2026-03-06,181.2,Low,Delaware
+CASE-00403,CLT-0211,Intellectual Property,Drive Dot-Com Metrics,Michelle Graves,Closed - Lost,High,2024-10-17,2025-07-16,199.3,Low,Tennessee
+CASE-00404,CLT-0493,Family Law,Harness Killer Functionalities,Peter Zavala,Closed - Settled,Very High,2024-09-16,2025-02-08,148.0,High,Virginia
+CASE-00405,CLT-0126,Employment Law,Reinvent Plug-And-Play Action-Items,Peter Zavala,Closed - Won,Low,2024-08-10,2026-02-26,140.0,High,New Hampshire
+CASE-00406,CLT-0241,Employment Law,Synergize Granular E-Commerce,Mary Pittman,On Hold,Low,2022-04-19,,182.2,High,Utah
+CASE-00407,CLT-0086,Corporate Law,Expedite Out-Of-The-Box E-Tailers,Chad Adams,Closed - Won,High,2024-05-12,2025-04-08,381.0,High,Virginia
+CASE-00408,CLT-0294,Corporate Law,Harness Magnetic Communities,Todd Kramer,Closed - Settled,Medium,2022-05-06,2024-01-18,245.5,Low,Washington
+CASE-00409,CLT-0436,Real Estate,Utilize Synergistic Metrics,Jesse Brown,Closed - Won,Low,2023-08-11,2024-01-17,35.2,High,Utah
+CASE-00410,CLT-0380,Corporate Law,Morph Ubiquitous Eyeballs,Chad Adams,On Hold,Low,2023-07-18,,43.2,Normal,New Mexico
+CASE-00411,CLT-0401,Family Law,Expedite Distributed Experiences,Debra Williams,Closed - Won,High,2024-07-03,2025-01-28,255.3,Low,Idaho
+CASE-00412,CLT-0305,Litigation,Architect Impactful Experiences,Kim Moore,On Hold,Medium,2023-12-04,,229.5,Urgent,Arkansas
+CASE-00413,CLT-0372,Family Law,E-Enable Turn-Key E-Services,Bruce Johnson,Open,Very High,2024-02-24,,200.3,High,California
+CASE-00414,CLT-0086,Employment Law,Streamline Global Metrics,Stephanie Sandoval,Closed - Settled,Low,2022-04-22,2022-09-17,100.5,Urgent,Montana
+CASE-00415,CLT-0243,Real Estate,Redefine Killer E-Services,George Cook,Open,Very High,2024-12-26,,443.1,Urgent,Nebraska
+CASE-00416,CLT-0196,Family Law,Mesh End-To-End Users,Kevin Anderson,Open,Very High,2022-01-25,,770.9,Low,California
+CASE-00417,CLT-0490,Employment Law,Brand Real-Time E-Services,Chad Adams,On Hold,High,2022-07-19,,461.1,High,Arkansas
+CASE-00418,CLT-0131,Family Law,Envisioneer Viral Supply-Chains,Michelle Graves,Open,Low,2023-11-18,,84.3,Normal,Utah
+CASE-00419,CLT-0161,Intellectual Property,Synthesize Frictionless Content,Mercedes Goodwin,Closed - Won,Medium,2023-02-04,2025-01-27,206.7,Low,Rhode Island
+CASE-00420,CLT-0351,Employment Law,Facilitate Bricks-And-Clicks Niches,Nicole Wilson,Closed - Won,Low,2022-01-25,2023-08-15,51.7,High,Wisconsin
+CASE-00421,CLT-0318,Corporate Law,Brand Efficient Experiences,Adrienne Small,Open,Low,2023-05-31,,188.3,Normal,Arizona
+CASE-00422,CLT-0439,Intellectual Property,Extend Wireless Synergies,George Cook,Closed - Settled,Low,2022-09-07,2023-02-06,81.4,Normal,Oklahoma
+CASE-00423,CLT-0240,Family Law,Iterate Bricks-And-Clicks Synergies,Peter Zavala,Closed - Settled,High,2022-08-16,2023-06-01,328.4,High,New York
+CASE-00424,CLT-0132,Litigation,Innovate Back-End E-Markets,Peter Zavala,Closed - Settled,High,2024-05-24,2026-05-07,156.7,Low,Connecticut
+CASE-00425,CLT-0490,Real Estate,Synthesize Cross-Media Initiatives,Bruce Johnson,Closed - Won,High,2024-02-23,2024-05-24,234.3,Urgent,Maine
+CASE-00426,CLT-0056,Litigation,Target Ubiquitous Methodologies,Victoria Holloway,Closed - Settled,Very High,2023-02-15,2023-09-15,624.2,Normal,Virginia
+CASE-00427,CLT-0053,Corporate Law,Expedite World-Class E-Markets,Peter Zavala,On Hold,High,2022-08-06,,58.4,High,Montana
+CASE-00428,CLT-0077,Family Law,Strategize Cutting-Edge E-Markets,Mercedes Goodwin,Open,Very High,2024-07-02,,749.0,Urgent,Arizona
+CASE-00429,CLT-0464,Employment Law,Innovate One-To-One Web-Readiness,Michelle Graves,Open,High,2023-06-30,,26.8,Urgent,Utah
+CASE-00430,CLT-0002,Employment Law,Strategize Granular Eyeballs,Kim Moore,Closed - Won,Medium,2024-09-06,2024-12-16,49.5,High,South Carolina
+CASE-00431,CLT-0324,Family Law,Enable Distributed Info-Mediaries,Peter Zavala,Closed - Settled,Low,2023-11-14,2025-01-27,79.4,High,Pennsylvania
+CASE-00432,CLT-0091,Intellectual Property,Strategize Interactive E-Commerce,Adrienne Small,Closed - Lost,Medium,2022-06-14,2023-05-06,290.7,Normal,Vermont
+CASE-00433,CLT-0250,Corporate Law,Synthesize 24/7 Interfaces,Bethany Miller,Closed - Settled,High,2023-09-05,2024-01-22,374.3,Normal,Maine
+CASE-00434,CLT-0251,Employment Law,Incentivize 24/7 Schemas,Peter Zavala,Open,Medium,2022-03-15,,240.9,High,Montana
+CASE-00435,CLT-0019,Real Estate,Productize Ubiquitous Relationships,Adrienne Small,Closed - Won,Low,2024-10-20,2026-02-22,74.2,Low,Maine
+CASE-00436,CLT-0482,Family Law,Architect One-To-One Eyeballs,Victoria Holloway,Open,Very High,2024-04-10,,153.2,Normal,Massachusetts
+CASE-00437,CLT-0251,Family Law,Facilitate Collaborative Platforms,Mercedes Goodwin,Open,Medium,2022-05-28,,149.3,Low,Delaware
+CASE-00438,CLT-0089,Family Law,Revolutionize Synergistic Partnerships,Adrienne Small,Closed - Settled,Low,2023-05-13,2023-10-23,181.9,Low,Washington
+CASE-00439,CLT-0419,Corporate Law,Redefine Front-End Portals,Christine Ford,Closed - Settled,Low,2024-07-23,2026-04-19,104.5,Normal,Virginia
+CASE-00440,CLT-0416,Family Law,Implement Scalable Systems,Stephanie Sandoval,Closed - Lost,High,2022-05-10,2023-08-19,179.0,Normal,Arizona
+CASE-00441,CLT-0304,Litigation,Brand Value-Added Action-Items,Kevin Anderson,Closed - Lost,Low,2023-10-21,2024-06-25,22.0,High,Michigan
+CASE-00442,CLT-0284,Litigation,Syndicate Global Mindshare,Bethany Miller,Closed - Lost,High,2022-10-17,2023-05-07,140.7,Low,Pennsylvania
+CASE-00443,CLT-0399,Litigation,Target Vertical Paradigms,Mercedes Goodwin,Open,Very High,2022-10-01,,708.5,Low,Florida
+CASE-00444,CLT-0362,Family Law,Visualize Compelling Interfaces,Michelle Graves,Open,Low,2022-01-14,,178.5,Urgent,New Jersey
+CASE-00445,CLT-0328,Real Estate,Unleash Front-End Architectures,Mary Pittman,Closed - Settled,Medium,2024-09-01,2025-04-30,143.4,Normal,Tennessee
+CASE-00446,CLT-0368,Employment Law,Monetize Revolutionary Solutions,Chad Adams,Closed - Settled,Medium,2022-12-24,2023-03-02,285.8,High,Connecticut
+CASE-00447,CLT-0099,Corporate Law,Harness Global Technologies,Mary Pittman,Closed - Won,Medium,2023-12-14,2025-08-06,293.4,High,Illinois
+CASE-00448,CLT-0142,Corporate Law,Re-Contextualize Rich Initiatives,Margaret Hall,Open,Medium,2024-11-05,,47.1,Normal,West Virginia
+CASE-00449,CLT-0028,Family Law,Engineer Back-End Content,Nicole Wilson,Closed - Won,Low,2024-08-29,2025-03-10,64.2,Urgent,California
+CASE-00450,CLT-0054,Family Law,Incubate Extensible Technologies,Adrienne Small,Closed - Won,Low,2023-05-30,2024-10-05,185.7,Normal,Michigan
+CASE-00451,CLT-0037,Litigation,Aggregate Killer Action-Items,Bethany Miller,Closed - Lost,Low,2022-11-20,2024-04-29,122.6,High,New Hampshire
+CASE-00452,CLT-0118,Corporate Law,Visualize B2C Interfaces,Kevin Anderson,Open,High,2024-05-08,,133.2,Normal,New Jersey
+CASE-00453,CLT-0457,Litigation,Transform Customized Communities,Peter Zavala,On Hold,Very High,2024-04-24,,398.0,Urgent,Rhode Island
+CASE-00454,CLT-0111,Intellectual Property,Seize Interactive E-Commerce,Bethany Miller,On Hold,Medium,2022-04-22,,65.7,High,Oklahoma
+CASE-00455,CLT-0500,Real Estate,Visualize Viral Roi,Margaret Hall,Closed - Won,High,2022-10-07,2023-05-23,184.5,Low,Alabama
+CASE-00456,CLT-0437,Employment Law,Grow Killer Web Services,Bethany Miller,Open,Low,2022-05-03,,89.5,High,Pennsylvania
+CASE-00457,CLT-0405,Family Law,Orchestrate Proactive Mindshare,Chad Adams,On Hold,Medium,2023-03-27,,273.1,Normal,West Virginia
+CASE-00458,CLT-0442,Litigation,Syndicate Efficient Niches,Michelle Graves,Closed - Won,Very High,2022-06-27,2024-01-12,399.9,Urgent,Vermont
+CASE-00459,CLT-0377,Litigation,Deploy Enterprise Deliverables,Debra Williams,Open,Very High,2023-07-26,,288.7,Normal,Vermont
+CASE-00460,CLT-0214,Corporate Law,Strategize Best-Of-Breed E-Services,Adrienne Small,On Hold,Low,2022-11-02,,198.3,Low,Idaho
+CASE-00461,CLT-0232,Employment Law,Disintermediate Viral Platforms,Debra Williams,Closed - Won,Low,2024-05-21,2025-10-23,25.8,Low,New York
+CASE-00462,CLT-0184,Real Estate,Utilize Magnetic E-Markets,Debra Williams,On Hold,Medium,2024-04-12,,199.6,Low,Maine
+CASE-00463,CLT-0361,Employment Law,Iterate Back-End Supply-Chains,Michelle Graves,Closed - Won,Medium,2022-02-02,2023-01-10,228.0,Low,New York
+CASE-00464,CLT-0095,Real Estate,Deliver Customized E-Business,Bethany Miller,Closed - Won,Very High,2024-07-20,2025-01-07,575.0,Low,Louisiana
+CASE-00465,CLT-0152,Employment Law,Empower 24/365 Systems,Jesse Brown,Closed - Won,Low,2022-05-25,2023-05-30,142.6,Normal,Massachusetts
+CASE-00466,CLT-0264,Family Law,Expedite Cutting-Edge Channels,Nicole Wilson,Closed - Settled,Low,2022-06-15,2023-06-23,178.7,Low,Colorado
+CASE-00467,CLT-0188,Real Estate,Leverage Efficient Web Services,Bruce Johnson,Closed - Won,Low,2024-02-24,2025-12-18,133.2,Low,Utah
+CASE-00468,CLT-0123,Intellectual Property,Maximize Integrated Systems,Christine Ford,Open,High,2023-02-24,,333.3,Normal,South Carolina
+CASE-00469,CLT-0142,Corporate Law,Deliver Extensible Info-Mediaries,Peter Zavala,Closed - Won,Very High,2023-04-07,2024-02-04,323.3,Urgent,Wyoming
+CASE-00470,CLT-0364,Intellectual Property,Transition User-Centric Niches,Victoria Holloway,Closed - Won,Very High,2024-09-22,2025-02-24,723.6,Urgent,South Carolina
+CASE-00471,CLT-0457,Employment Law,Strategize Cutting-Edge Action-Items,Peter Zavala,Closed - Lost,Medium,2024-01-24,2024-04-30,37.8,Normal,New Jersey
+CASE-00472,CLT-0056,Litigation,Generate Mission-Critical Web-Readiness,Jesse Brown,On Hold,Low,2023-08-14,,31.3,Normal,Hawaii
+CASE-00473,CLT-0267,Family Law,Streamline One-To-One Architectures,Mercedes Goodwin,Open,Medium,2024-10-13,,98.6,Normal,Rhode Island
+CASE-00474,CLT-0150,Litigation,Revolutionize Strategic Channels,Peter Zavala,Closed - Won,Low,2024-08-28,2025-12-25,14.2,Normal,Indiana
+CASE-00475,CLT-0336,Family Law,Engage Plug-And-Play Platforms,Kevin Anderson,Closed - Settled,High,2024-11-30,2026-02-24,255.9,Urgent,Virginia
+CASE-00476,CLT-0088,Real Estate,Incentivize Collaborative Content,Debra Williams,Closed - Won,High,2024-07-26,2025-01-07,255.0,High,Delaware
+CASE-00477,CLT-0234,Litigation,Enable Scalable Synergies,Chad Adams,Open,High,2022-04-07,,464.0,High,Maine
+CASE-00478,CLT-0083,Litigation,Innovate End-To-End Communities,Christine Ford,On Hold,Medium,2023-01-09,,26.7,High,Florida
+CASE-00479,CLT-0106,Intellectual Property,Benchmark Rich Paradigms,Adrienne Small,Closed - Won,Medium,2022-09-17,2023-10-30,204.7,High,Kentucky
+CASE-00480,CLT-0274,Real Estate,Visualize Strategic E-Services,Christine Ford,Closed - Won,Medium,2022-10-30,2024-06-03,277.3,Urgent,Wyoming
+CASE-00481,CLT-0080,Corporate Law,Drive Wireless Synergies,Victoria Holloway,Closed - Lost,High,2024-10-19,2026-03-02,488.4,High,Montana
+CASE-00482,CLT-0410,Intellectual Property,Re-Intermediate Robust Mindshare,Bethany Miller,Closed - Won,Medium,2023-08-29,2024-07-20,111.5,Low,Illinois
+CASE-00483,CLT-0348,Intellectual Property,E-Enable 24/365 Networks,Christine Ford,On Hold,Medium,2024-09-07,,102.8,Urgent,Maine
+CASE-00484,CLT-0029,Intellectual Property,Generate Granular Schemas,Margaret Hall,Closed - Won,High,2023-03-28,2023-07-30,302.1,Normal,Delaware
+CASE-00485,CLT-0276,Employment Law,Iterate Best-Of-Breed E-Commerce,Peter Zavala,Open,Low,2023-07-24,,195.4,Urgent,New Jersey
+CASE-00486,CLT-0466,Family Law,Enhance Compelling Web Services,Nicole Wilson,Closed - Won,Low,2023-02-03,2024-11-11,85.5,Urgent,Missouri
+CASE-00487,CLT-0177,Real Estate,Strategize 24/7 E-Business,Todd Kramer,Closed - Won,High,2024-01-28,2024-03-10,489.3,Low,Oklahoma
+CASE-00488,CLT-0412,Employment Law,E-Enable Value-Added Mindshare,Todd Kramer,Closed - Settled,Very High,2023-03-18,2024-07-14,164.5,Urgent,Arizona
+CASE-00489,CLT-0074,Litigation,Iterate World-Class Schemas,Todd Kramer,Open,Low,2024-04-28,,100.2,High,Alabama
+CASE-00490,CLT-0046,Corporate Law,Synthesize E-Business Portals,Anna Diaz,On Hold,Very High,2022-05-16,,525.5,High,Connecticut
+CASE-00491,CLT-0364,Intellectual Property,Syndicate Customized Convergence,George Cook,Open,Very High,2024-04-28,,191.4,Urgent,Virginia
+CASE-00492,CLT-0428,Intellectual Property,Evolve Holistic Technologies,Todd Kramer,Closed - Settled,High,2023-08-16,2023-10-28,259.7,Urgent,Connecticut
+CASE-00493,CLT-0079,Real Estate,Enhance B2B E-Markets,Todd Kramer,Open,Low,2023-04-05,,191.6,Urgent,Montana
+CASE-00494,CLT-0092,Employment Law,Strategize Scalable Bandwidth,Debra Williams,Closed - Settled,Very High,2022-09-12,2023-08-02,61.6,High,Kentucky
+CASE-00495,CLT-0307,Family Law,Iterate Out-Of-The-Box Functionalities,Nicole Wilson,On Hold,Low,2024-10-06,,120.4,Urgent,Georgia
+CASE-00496,CLT-0192,Intellectual Property,Whiteboard Killer Portals,Michelle Graves,Closed - Settled,Low,2023-06-13,2024-11-11,13.3,High,Wisconsin
+CASE-00497,CLT-0237,Family Law,Incubate Dynamic Web Services,George Cook,Closed - Settled,High,2022-11-30,2023-05-28,194.8,Low,Maryland
+CASE-00498,CLT-0025,Real Estate,Facilitate Interactive Functionalities,Todd Kramer,Closed - Won,High,2023-07-13,2025-05-24,276.6,Low,Pennsylvania
+CASE-00499,CLT-0392,Corporate Law,Target Wireless Web Services,Chad Adams,Open,Medium,2024-11-18,,229.5,High,New Hampshire
+CASE-00500,CLT-0351,Family Law,Enhance Value-Added Vortals,Nicole Wilson,Closed - Lost,High,2023-10-10,2024-09-12,70.5,High,Massachusetts
+CASE-00501,CLT-0191,Employment Law,Target Vertical Markets,Anna Diaz,Open,High,2022-10-22,,186.6,Normal,Arizona
+CASE-00502,CLT-0426,Litigation,Maximize Synergistic Functionalities,Victoria Holloway,Open,Medium,2022-07-29,,189.8,Low,Wisconsin
+CASE-00503,CLT-0420,Litigation,Matrix User-Centric Channels,Mercedes Goodwin,Closed - Won,Low,2024-05-04,2024-08-20,101.1,High,Vermont
+CASE-00504,CLT-0456,Intellectual Property,Grow Collaborative Web-Readiness,Mary Pittman,Open,Very High,2024-01-13,,620.3,High,Illinois
+CASE-00505,CLT-0114,Litigation,Strategize Out-Of-The-Box Portals,George Cook,Closed - Settled,Low,2022-12-19,2023-02-16,140.7,High,New York
+CASE-00506,CLT-0218,Family Law,Integrate B2B Markets,Christine Ford,Open,Low,2022-09-14,,24.8,Urgent,South Carolina
+CASE-00507,CLT-0017,Family Law,Empower Ubiquitous Action-Items,Mary Pittman,Open,Low,2024-06-02,,122.7,Urgent,Connecticut
+CASE-00508,CLT-0034,Real Estate,Deploy Front-End Content,Mercedes Goodwin,On Hold,Low,2022-09-01,,153.4,Low,North Carolina
+CASE-00509,CLT-0344,Real Estate,Matrix Efficient Platforms,Mercedes Goodwin,Closed - Settled,Medium,2023-02-25,2023-10-17,40.9,High,Oklahoma
+CASE-00510,CLT-0259,Intellectual Property,Streamline One-To-One Methodologies,Peter Zavala,Closed - Won,Medium,2023-12-14,2025-06-08,43.2,Low,South Dakota
+CASE-00511,CLT-0494,Real Estate,Unleash Mission-Critical Users,Bruce Johnson,Open,Medium,2024-12-19,,272.0,Low,Nevada
+CASE-00512,CLT-0188,Family Law,Seize B2C Applications,Michelle Graves,On Hold,Very High,2022-07-22,,180.7,Low,Alabama
+CASE-00513,CLT-0110,Intellectual Property,Deploy User-Centric Metrics,Debra Williams,Closed - Lost,Very High,2023-01-06,2024-02-28,349.8,High,Vermont
+CASE-00514,CLT-0254,Real Estate,Brand Intuitive Systems,Todd Kramer,Closed - Won,Medium,2022-09-11,2024-03-26,173.8,Low,Mississippi
+CASE-00515,CLT-0146,Employment Law,Harness Customized Info-Mediaries,Chad Adams,Closed - Won,Very High,2022-06-18,2022-11-13,599.5,Urgent,Washington
+CASE-00516,CLT-0097,Corporate Law,Drive Out-Of-The-Box Users,Kim Moore,Closed - Settled,Very High,2023-04-08,2024-02-29,753.7,High,Nebraska
+CASE-00517,CLT-0345,Corporate Law,Seize Next-Generation Systems,Stephanie Sandoval,Open,Very High,2023-01-03,,372.9,Low,Massachusetts
+CASE-00518,CLT-0356,Intellectual Property,Re-Contextualize Enterprise Paradigms,Christine Ford,Open,Very High,2022-09-02,,603.5,Normal,Arkansas
+CASE-00519,CLT-0103,Intellectual Property,Revolutionize Rich Networks,Stephanie Sandoval,Closed - Won,High,2022-05-13,2023-01-01,83.3,Urgent,Missouri
+CASE-00520,CLT-0388,Family Law,Aggregate E-Business Schemas,Stephanie Sandoval,Open,High,2024-10-19,,194.1,Urgent,Virginia
+CASE-00521,CLT-0056,Corporate Law,Facilitate Intuitive Mindshare,Jesse Brown,Closed - Won,Very High,2024-09-19,2025-03-18,411.9,Normal,Kansas
+CASE-00522,CLT-0426,Corporate Law,Engage Enterprise Web Services,Kim Moore,Open,Low,2022-10-03,,138.8,Normal,Oklahoma
+CASE-00523,CLT-0156,Intellectual Property,Exploit Mission-Critical Channels,Chad Adams,Closed - Settled,Medium,2024-02-23,2025-02-21,42.5,Low,Ohio
+CASE-00524,CLT-0151,Family Law,Incubate Next-Generation Communities,Kim Moore,Closed - Lost,Medium,2024-11-30,2026-04-21,154.7,High,Ohio
+CASE-00525,CLT-0488,Corporate Law,Engineer Frictionless Info-Mediaries,Anna Diaz,Closed - Lost,Low,2023-12-05,2025-07-10,177.2,Low,Illinois
+CASE-00526,CLT-0236,Corporate Law,Morph One-To-One Bandwidth,Adrienne Small,Closed - Won,Very High,2024-02-25,2025-04-15,174.4,High,Rhode Island
+CASE-00527,CLT-0367,Employment Law,Unleash Real-Time Web Services,Kim Moore,Closed - Won,High,2022-12-03,2023-05-19,387.9,Urgent,Indiana
+CASE-00528,CLT-0201,Real Estate,Enhance Value-Added E-Tailers,Kim Moore,Closed - Won,Low,2024-08-20,2025-02-26,122.3,Urgent,Michigan
+CASE-00529,CLT-0032,Corporate Law,Revolutionize Collaborative Supply-Chain,Michelle Graves,Closed - Lost,High,2023-12-24,2024-11-09,46.4,High,Nevada
+CASE-00530,CLT-0392,Family Law,Iterate Synergistic Roi,Kevin Anderson,Closed - Lost,Low,2023-12-16,2025-09-03,82.3,Urgent,New Jersey
+CASE-00531,CLT-0180,Corporate Law,Optimize Ubiquitous Content,Debra Williams,On Hold,Very High,2023-12-08,,228.2,High,Vermont
+CASE-00532,CLT-0445,Real Estate,Repurpose One-To-One Vortals,Christine Ford,On Hold,Low,2022-06-23,,74.1,Low,Rhode Island
+CASE-00533,CLT-0291,Intellectual Property,E-Enable Integrated Web Services,Anna Diaz,Open,Very High,2023-10-30,,242.6,Urgent,Louisiana
+CASE-00534,CLT-0293,Employment Law,Exploit Cross-Media Eyeballs,Kevin Anderson,On Hold,Very High,2022-02-15,,475.1,Urgent,California
+CASE-00535,CLT-0255,Intellectual Property,Visualize Dot-Com E-Markets,Kevin Anderson,Closed - Settled,High,2022-07-24,2023-03-21,104.1,High,Maine
+CASE-00536,CLT-0255,Family Law,Revolutionize Bleeding-Edge Portals,Peter Zavala,On Hold,Medium,2024-01-15,,254.5,Normal,South Dakota
+CASE-00537,CLT-0294,Employment Law,Seize Dynamic Bandwidth,Debra Williams,Open,High,2023-08-12,,321.7,Low,Maryland
+CASE-00538,CLT-0291,Intellectual Property,Leverage Frictionless Infrastructures,Kim Moore,Closed - Settled,Low,2022-07-14,2023-05-19,91.2,High,New Hampshire
+CASE-00539,CLT-0222,Family Law,Redefine Bleeding-Edge Methodologies,Victoria Holloway,Closed - Settled,High,2022-06-07,2023-05-12,173.8,Urgent,Connecticut
+CASE-00540,CLT-0344,Intellectual Property,Redefine Collaborative Relationships,Bruce Johnson,Open,Very High,2024-04-03,,709.5,Normal,California
+CASE-00541,CLT-0138,Family Law,Productize Collaborative Web Services,Victoria Holloway,Open,Very High,2024-10-19,,654.8,Urgent,Iowa
+CASE-00542,CLT-0076,Litigation,Grow Robust Content,George Cook,Closed - Won,Very High,2022-05-03,2023-06-10,607.3,High,Michigan
+CASE-00543,CLT-0434,Employment Law,Synergize Best-Of-Breed Platforms,Jesse Brown,Closed - Won,Medium,2024-06-10,2024-09-13,249.8,Normal,Missouri
+CASE-00544,CLT-0123,Corporate Law,Cultivate Magnetic Channels,George Cook,Closed - Settled,Very High,2023-06-10,2024-03-07,185.9,Normal,Virginia
+CASE-00545,CLT-0217,Family Law,Transition Integrated Schemas,Adrienne Small,Closed - Won,Very High,2023-09-28,2025-05-23,193.5,High,North Dakota
+CASE-00546,CLT-0338,Intellectual Property,Productize One-To-One Roi,Bruce Johnson,Open,High,2022-10-07,,331.0,Low,Idaho
+CASE-00547,CLT-0161,Intellectual Property,Optimize Leading-Edge Portals,Todd Kramer,Closed - Lost,Low,2024-09-22,2024-12-17,174.8,Urgent,New York
+CASE-00548,CLT-0483,Family Law,Expedite Collaborative Initiatives,George Cook,Closed - Settled,Very High,2024-01-15,2024-05-16,219.4,Low,Montana
+CASE-00549,CLT-0255,Corporate Law,Embrace Bleeding-Edge E-Commerce,Debra Williams,Closed - Settled,High,2024-12-04,2026-08-20,309.9,High,Illinois
+CASE-00550,CLT-0479,Employment Law,Transform User-Centric Systems,Margaret Hall,Closed - Lost,Medium,2023-11-06,2025-01-08,56.1,Normal,Rhode Island
+CASE-00551,CLT-0210,Real Estate,Utilize Global Technologies,Michelle Graves,On Hold,Very High,2023-03-15,,82.5,High,Rhode Island
+CASE-00552,CLT-0350,Litigation,Whiteboard Back-End Markets,Jesse Brown,Closed - Won,Very High,2022-08-20,2023-11-26,708.4,Normal,South Dakota
+CASE-00553,CLT-0011,Family Law,Redefine Turn-Key Partnerships,Chad Adams,Closed - Won,High,2024-01-14,2025-02-23,41.5,Low,Illinois
+CASE-00554,CLT-0159,Family Law,Empower Real-Time Markets,Nicole Wilson,Open,Very High,2023-05-06,,726.4,Low,Pennsylvania
+CASE-00555,CLT-0199,Corporate Law,Drive Visionary Web Services,Stephanie Sandoval,On Hold,Very High,2024-12-31,,744.9,High,Vermont
+CASE-00556,CLT-0153,Litigation,Maximize Wireless Info-Mediaries,Bruce Johnson,Open,Medium,2023-09-09,,276.0,High,Wisconsin
+CASE-00557,CLT-0422,Employment Law,Mesh Cross-Platform Initiatives,Kim Moore,Closed - Lost,Low,2024-04-12,2025-02-16,150.0,High,Montana
+CASE-00558,CLT-0423,Litigation,Syndicate Vertical Interfaces,Jesse Brown,On Hold,Low,2024-05-15,,106.2,High,Delaware
+CASE-00559,CLT-0233,Family Law,Synthesize 24/7 Initiatives,Mercedes Goodwin,Closed - Settled,High,2024-05-11,2025-12-22,386.9,Normal,North Carolina
+CASE-00560,CLT-0206,Litigation,Whiteboard Best-Of-Breed Roi,Todd Kramer,Closed - Lost,Low,2024-06-27,2024-12-13,69.6,Low,Alabama
+CASE-00561,CLT-0434,Intellectual Property,Morph Revolutionary Channels,Anna Diaz,Open,Medium,2022-08-15,,240.9,High,Kansas
+CASE-00562,CLT-0089,Family Law,Harness Enterprise Info-Mediaries,Michelle Graves,Closed - Won,High,2024-07-13,2024-12-26,417.7,High,California
+CASE-00563,CLT-0094,Employment Law,E-Enable Cutting-Edge Applications,Stephanie Sandoval,Open,High,2023-02-11,,473.8,Normal,Michigan
+CASE-00564,CLT-0465,Corporate Law,Reinvent World-Class Niches,Bethany Miller,On Hold,Medium,2022-02-12,,71.5,Normal,Kansas
+CASE-00565,CLT-0077,Corporate Law,Envisioneer Real-Time Supply-Chains,Nicole Wilson,Closed - Won,High,2022-04-12,2023-07-25,105.8,Low,Mississippi
+CASE-00566,CLT-0424,Family Law,Incubate Bleeding-Edge E-Tailers,Kim Moore,Closed - Settled,Very High,2022-01-29,2023-05-19,130.1,Normal,Nevada
+CASE-00567,CLT-0148,Family Law,E-Enable Sticky Markets,Kim Moore,On Hold,High,2023-01-26,,206.5,Urgent,Maine
+CASE-00568,CLT-0215,Litigation,Synthesize E-Business Networks,Anna Diaz,Closed - Settled,Medium,2023-02-28,2024-01-13,240.9,Low,South Carolina
+CASE-00569,CLT-0317,Employment Law,Re-Contextualize Wireless Niches,Debra Williams,On Hold,Medium,2023-08-18,,120.3,Urgent,New York
+CASE-00570,CLT-0447,Real Estate,Evolve Plug-And-Play Mindshare,Stephanie Sandoval,Open,Medium,2022-06-25,,210.8,Urgent,Utah
+CASE-00571,CLT-0049,Intellectual Property,Productize Plug-And-Play Roi,Adrienne Small,Closed - Settled,Low,2024-05-16,2025-03-04,19.9,Normal,West Virginia
+CASE-00572,CLT-0003,Real Estate,Engineer Synergistic Info-Mediaries,Mary Pittman,On Hold,Low,2024-08-22,,127.7,High,Illinois
+CASE-00573,CLT-0298,Litigation,Generate 24/7 Functionalities,Jesse Brown,Closed - Settled,Low,2024-03-19,2024-08-31,42.3,Urgent,Florida
+CASE-00574,CLT-0046,Real Estate,Empower Killer Roi,Mary Pittman,On Hold,Medium,2023-11-26,,138.4,High,South Dakota
+CASE-00575,CLT-0447,Real Estate,Exploit Bricks-And-Clicks Deliverables,Nicole Wilson,Closed - Won,Very High,2022-08-28,2023-02-04,743.9,High,Wisconsin
+CASE-00576,CLT-0224,Litigation,Facilitate Transparent Partnerships,Kevin Anderson,Closed - Settled,High,2023-06-24,2024-04-19,375.0,Urgent,New Jersey
+CASE-00577,CLT-0028,Litigation,Leverage Rich Infrastructures,George Cook,Closed - Settled,Very High,2022-11-06,2024-10-09,81.5,Normal,Pennsylvania
+CASE-00578,CLT-0224,Corporate Law,Scale Back-End Deliverables,Kim Moore,Closed - Won,Very High,2022-03-15,2022-09-28,71.0,High,South Carolina
+CASE-00579,CLT-0064,Real Estate,Innovate Collaborative Action-Items,Peter Zavala,Closed - Won,Medium,2024-09-20,2025-02-12,73.1,High,North Dakota
+CASE-00580,CLT-0289,Family Law,Re-Contextualize Strategic Initiatives,Michelle Graves,Closed - Lost,High,2023-01-05,2024-07-08,125.9,Low,Hawaii
+CASE-00581,CLT-0472,Corporate Law,Revolutionize 24/7 Bandwidth,Debra Williams,Closed - Lost,Very High,2024-12-13,2025-07-15,623.9,Low,South Carolina
+CASE-00582,CLT-0202,Real Estate,Exploit Seamless Synergies,Michelle Graves,Open,Low,2023-11-05,,186.5,Low,Indiana
+CASE-00583,CLT-0236,Family Law,Strategize Dot-Com Channels,Kim Moore,Open,Low,2023-10-25,,96.3,High,Washington
+CASE-00584,CLT-0167,Family Law,Exploit Mission-Critical Functionalities,Michelle Graves,Closed - Won,Very High,2022-01-12,2022-03-27,138.3,Low,Montana
+CASE-00585,CLT-0281,Intellectual Property,Revolutionize Bricks-And-Clicks Systems,Stephanie Sandoval,Closed - Won,Low,2023-08-03,2023-10-28,27.6,High,Nevada
+CASE-00586,CLT-0046,Corporate Law,Embrace Integrated E-Business,Margaret Hall,Open,Very High,2022-12-31,,163.8,Urgent,Maine
+CASE-00587,CLT-0062,Real Estate,Utilize Customized Systems,Kim Moore,Closed - Settled,Medium,2023-08-07,2025-07-06,243.3,High,Maryland
+CASE-00588,CLT-0263,Litigation,Re-Intermediate Open-Source Channels,Kim Moore,Closed - Won,High,2022-09-26,2023-02-01,236.6,Urgent,Maryland
+CASE-00589,CLT-0047,Employment Law,Grow Cross-Media E-Commerce,Nicole Wilson,Open,Very High,2024-09-02,,506.5,Urgent,Idaho
+CASE-00590,CLT-0499,Employment Law,Innovate Cross-Platform Metrics,Debra Williams,Open,High,2024-05-22,,332.6,Normal,Alaska
+CASE-00591,CLT-0149,Employment Law,Innovate Rich Applications,Anna Diaz,Closed - Won,Low,2024-10-11,2026-09-03,25.0,Urgent,Minnesota
+CASE-00592,CLT-0351,Real Estate,Repurpose Enterprise Action-Items,Debra Williams,Open,Medium,2023-09-08,,164.1,High,Missouri
+CASE-00593,CLT-0262,Employment Law,Whiteboard Robust Niches,Anna Diaz,Closed - Settled,Low,2022-04-08,2022-06-23,28.0,High,Michigan
+CASE-00594,CLT-0394,Intellectual Property,Implement Collaborative Roi,Mercedes Goodwin,Open,Low,2023-12-29,,31.6,Urgent,Virginia
+CASE-00595,CLT-0043,Employment Law,Brand Synergistic Niches,Todd Kramer,Closed - Lost,Low,2023-01-03,2024-03-10,69.6,Urgent,Minnesota
+CASE-00596,CLT-0495,Litigation,Benchmark Collaborative E-Business,Margaret Hall,Closed - Settled,High,2024-07-10,2025-05-07,112.9,High,Oklahoma
+CASE-00597,CLT-0203,Corporate Law,Deliver Customized E-Markets,Mercedes Goodwin,Closed - Won,Low,2022-08-06,2022-09-23,42.6,Urgent,Iowa
+CASE-00598,CLT-0156,Intellectual Property,Incubate Value-Added Info-Mediaries,Chad Adams,Closed - Settled,Very High,2024-07-31,2026-07-04,314.2,Urgent,North Dakota
+CASE-00599,CLT-0008,Litigation,Orchestrate Intuitive Networks,Christine Ford,Open,Medium,2023-09-12,,247.6,Normal,Alabama
+CASE-00600,CLT-0333,Litigation,Exploit Bleeding-Edge Deliverables,Anna Diaz,Open,Medium,2022-02-24,,255.0,Normal,Alabama
+CASE-00601,CLT-0243,Employment Law,Architect Impactful Action-Items,Mercedes Goodwin,Closed - Won,Medium,2022-06-26,2023-11-12,48.2,Normal,Alabama
+CASE-00602,CLT-0011,Employment Law,Optimize Transparent Supply-Chains,Michelle Graves,On Hold,Very High,2024-06-30,,224.4,High,Vermont
+CASE-00603,CLT-0053,Family Law,Incubate B2C Supply-Chains,Anna Diaz,Open,Low,2024-03-13,,196.1,Urgent,Virginia
+CASE-00604,CLT-0249,Intellectual Property,E-Enable Best-Of-Breed E-Business,Michelle Graves,Open,Very High,2023-08-19,,590.7,Urgent,Maine
+CASE-00605,CLT-0217,Intellectual Property,Brand Seamless Markets,Kevin Anderson,Closed - Settled,Low,2023-04-20,2024-11-10,115.1,High,North Dakota
+CASE-00606,CLT-0254,Intellectual Property,Brand User-Centric Infrastructures,Nicole Wilson,On Hold,Low,2024-05-04,,95.2,Urgent,Wisconsin
+CASE-00607,CLT-0241,Real Estate,Whiteboard Dynamic Markets,Bethany Miller,Open,Medium,2022-02-12,,81.1,Normal,Minnesota
+CASE-00608,CLT-0068,Real Estate,Morph 24/365 E-Services,Stephanie Sandoval,On Hold,Very High,2023-11-26,,769.5,High,New Hampshire
+CASE-00609,CLT-0145,Family Law,Synthesize B2B Experiences,Peter Zavala,Closed - Lost,Medium,2024-08-25,2025-03-08,205.1,Normal,Vermont
+CASE-00610,CLT-0052,Employment Law,Whiteboard Viral Mindshare,Kim Moore,Open,Very High,2022-12-21,,270.8,Normal,Montana
+CASE-00611,CLT-0452,Real Estate,Matrix Global Schemas,Nicole Wilson,On Hold,High,2022-04-07,,346.5,Normal,New Hampshire
+CASE-00612,CLT-0173,Employment Law,Integrate Global Paradigms,Christine Ford,Open,Low,2024-10-28,,127.3,Low,Idaho
+CASE-00613,CLT-0394,Corporate Law,Leverage Ubiquitous Vortals,Victoria Holloway,Closed - Won,High,2023-04-04,2024-04-16,152.1,Normal,Massachusetts
+CASE-00614,CLT-0475,Employment Law,Morph Bleeding-Edge Infrastructures,Bethany Miller,Closed - Settled,Low,2024-11-21,2025-04-06,192.9,Low,Alaska
+CASE-00615,CLT-0422,Intellectual Property,Leverage B2C Eyeballs,Adrienne Small,Closed - Lost,Low,2022-08-05,2024-05-20,106.4,Normal,Minnesota
+CASE-00616,CLT-0081,Family Law,Embrace Collaborative Info-Mediaries,Todd Kramer,On Hold,High,2022-08-30,,361.4,Urgent,Ohio
+CASE-00617,CLT-0172,Litigation,Benchmark Synergistic Vortals,Christine Ford,Open,High,2022-07-23,,428.1,Urgent,Alabama
+CASE-00618,CLT-0428,Employment Law,Revolutionize Distributed Applications,Kevin Anderson,Closed - Lost,Medium,2024-05-01,2024-06-06,96.7,Normal,Alaska
+CASE-00619,CLT-0185,Family Law,Deploy Strategic Relationships,Debra Williams,Open,Very High,2022-06-24,,155.2,Urgent,Alaska
+CASE-00620,CLT-0212,Employment Law,Integrate Frictionless E-Tailers,Bethany Miller,Open,Very High,2023-04-13,,763.4,High,Rhode Island
+CASE-00621,CLT-0044,Real Estate,Embrace 24/7 Vortals,Kevin Anderson,Closed - Won,Low,2022-03-02,2022-04-11,86.3,Normal,Idaho
+CASE-00622,CLT-0339,Family Law,Architect Open-Source Markets,George Cook,Open,Low,2024-06-07,,181.5,Low,Maryland
+CASE-00623,CLT-0206,Family Law,Revolutionize Compelling Info-Mediaries,Victoria Holloway,On Hold,Very High,2024-11-30,,703.9,High,Florida
+CASE-00624,CLT-0461,Intellectual Property,Evolve Distributed Platforms,Chad Adams,Open,High,2023-12-06,,462.2,Urgent,Massachusetts
+CASE-00625,CLT-0358,Real Estate,Deliver End-To-End Applications,Stephanie Sandoval,Closed - Settled,Very High,2024-07-02,2026-02-09,629.3,High,Pennsylvania
+CASE-00626,CLT-0200,Family Law,Brand Magnetic Schemas,George Cook,Open,High,2022-06-22,,272.2,High,Illinois
+CASE-00627,CLT-0267,Real Estate,Matrix End-To-End Channels,Bruce Johnson,Open,High,2023-03-14,,36.1,High,South Carolina
+CASE-00628,CLT-0259,Corporate Law,Embrace Seamless E-Business,Adrienne Small,Closed - Lost,Very High,2023-05-10,2024-04-15,679.6,High,Oregon
+CASE-00629,CLT-0230,Real Estate,E-Enable Proactive Content,Michelle Graves,Closed - Won,Low,2024-11-05,2025-01-22,150.0,Urgent,New Hampshire
+CASE-00630,CLT-0180,Real Estate,Empower Real-Time E-Tailers,Todd Kramer,On Hold,Medium,2023-11-26,,205.1,Normal,North Dakota
+CASE-00631,CLT-0168,Intellectual Property,Incubate Turn-Key Platforms,Michelle Graves,Closed - Won,Low,2024-02-13,2024-11-22,46.6,High,Florida
+CASE-00632,CLT-0425,Employment Law,Deploy Cutting-Edge Systems,Peter Zavala,Open,Very High,2024-07-19,,110.1,Urgent,West Virginia
+CASE-00633,CLT-0190,Family Law,Envisioneer Scalable Experiences,Mary Pittman,Closed - Won,Low,2022-09-24,2024-01-23,86.5,Urgent,Oklahoma
+CASE-00634,CLT-0226,Family Law,Mesh Compelling Roi,Kim Moore,Closed - Settled,Very High,2023-06-25,2025-05-06,596.1,Urgent,Utah
+CASE-00635,CLT-0249,Family Law,Optimize Dynamic Vortals,Bethany Miller,Open,Medium,2022-11-30,,51.9,Low,South Carolina
+CASE-00636,CLT-0484,Intellectual Property,Incentivize Real-Time Paradigms,Nicole Wilson,Closed - Won,Medium,2023-03-12,2023-05-14,277.7,Low,California
+CASE-00637,CLT-0293,Real Estate,Empower Magnetic Architectures,Adrienne Small,Open,High,2024-04-16,,273.3,Low,New York
+CASE-00638,CLT-0151,Employment Law,Orchestrate World-Class Applications,Mercedes Goodwin,Closed - Won,High,2024-01-31,2025-03-19,400.8,Normal,New York
+CASE-00639,CLT-0456,Real Estate,Cultivate Revolutionary Networks,Margaret Hall,Open,High,2024-05-13,,112.0,Urgent,Iowa
+CASE-00640,CLT-0035,Corporate Law,Maximize Web-Enabled Portals,Anna Diaz,Open,High,2022-01-05,,253.6,High,South Dakota
+CASE-00641,CLT-0244,Family Law,Transition Plug-And-Play Synergies,Chad Adams,On Hold,Very High,2024-07-15,,140.9,Normal,Iowa
+CASE-00642,CLT-0077,Family Law,Incubate Granular Roi,Kevin Anderson,Closed - Settled,Very High,2024-10-30,2026-03-04,107.9,Urgent,Minnesota
+CASE-00643,CLT-0174,Intellectual Property,Enable Real-Time Partnerships,Adrienne Small,Open,Very High,2024-03-04,,768.1,Urgent,California
+CASE-00644,CLT-0293,Family Law,E-Enable Rich Roi,Todd Kramer,Closed - Settled,Low,2023-07-23,2024-02-07,116.6,Low,Oklahoma
+CASE-00645,CLT-0491,Intellectual Property,Exploit User-Centric Networks,Mary Pittman,Open,Low,2022-06-24,,46.0,Urgent,California
+CASE-00646,CLT-0338,Intellectual Property,Integrate Enterprise Supply-Chains,Bruce Johnson,On Hold,Low,2024-10-26,,192.9,High,Illinois
+CASE-00647,CLT-0044,Intellectual Property,Visualize Rich Models,Chad Adams,Open,Very High,2023-02-26,,283.5,Low,Indiana
+CASE-00648,CLT-0175,Employment Law,Facilitate Front-End Interfaces,Bruce Johnson,On Hold,Low,2024-10-03,,88.8,High,Minnesota
+CASE-00649,CLT-0051,Intellectual Property,Repurpose Revolutionary Markets,Bruce Johnson,Open,Low,2024-02-22,,64.2,Normal,New Mexico
+CASE-00650,CLT-0488,Employment Law,Utilize Integrated Markets,Bruce Johnson,Closed - Lost,High,2023-06-08,2023-12-12,53.0,High,Montana
+CASE-00651,CLT-0153,Employment Law,Drive World-Class E-Services,Christine Ford,Open,Low,2023-01-07,,70.8,Urgent,Colorado
+CASE-00652,CLT-0027,Litigation,Brand Customized E-Services,Debra Williams,Open,Low,2023-10-26,,152.9,Normal,California
+CASE-00653,CLT-0487,Corporate Law,Evolve Sticky Solutions,Jesse Brown,Closed - Won,Very High,2024-10-06,2026-04-05,86.1,Urgent,Arizona
+CASE-00654,CLT-0209,Family Law,Streamline Visionary Applications,Debra Williams,Open,Low,2024-04-13,,183.6,Low,South Dakota
+CASE-00655,CLT-0127,Intellectual Property,Deliver Magnetic E-Services,George Cook,Closed - Settled,Low,2023-07-06,2025-03-27,67.9,Urgent,Alabama
+CASE-00656,CLT-0401,Litigation,Re-Contextualize Cross-Media Mindshare,Nicole Wilson,Open,Medium,2024-07-02,,169.0,Normal,Hawaii
+CASE-00657,CLT-0022,Corporate Law,Architect Proactive E-Business,Bethany Miller,Closed - Won,Very High,2023-05-18,2024-08-23,770.4,High,Delaware
+CASE-00658,CLT-0140,Intellectual Property,Morph Strategic Markets,Jesse Brown,Open,Very High,2022-12-09,,678.0,Urgent,Michigan
+CASE-00659,CLT-0024,Litigation,Facilitate Real-Time Content,Victoria Holloway,Closed - Lost,High,2023-12-21,2024-08-24,292.5,High,Tennessee
+CASE-00660,CLT-0372,Intellectual Property,Deliver E-Business Bandwidth,Jesse Brown,Closed - Won,Medium,2022-07-03,2022-12-05,265.3,Normal,Florida
+CASE-00661,CLT-0453,Family Law,Redefine End-To-End Synergies,Kevin Anderson,On Hold,High,2024-10-30,,326.7,Urgent,West Virginia
+CASE-00662,CLT-0175,Litigation,Re-Contextualize Leading-Edge Niches,Bethany Miller,Open,High,2023-07-14,,480.5,High,Iowa
+CASE-00663,CLT-0331,Corporate Law,Evolve Global Niches,Chad Adams,On Hold,Medium,2022-02-02,,150.8,Low,Iowa
+CASE-00664,CLT-0276,Corporate Law,Target Wireless Synergies,Peter Zavala,Closed - Won,Very High,2022-12-22,2024-06-04,449.4,Urgent,Mississippi
+CASE-00665,CLT-0199,Litigation,Reinvent Bricks-And-Clicks Relationships,Mercedes Goodwin,Closed - Won,High,2022-09-10,2023-10-30,84.3,High,Oregon
+CASE-00666,CLT-0389,Real Estate,Utilize E-Business Info-Mediaries,Nicole Wilson,Closed - Won,Low,2023-01-31,2023-10-14,46.4,High,Pennsylvania
+CASE-00667,CLT-0496,Real Estate,Architect Transparent Solutions,Adrienne Small,Open,Very High,2023-03-29,,253.4,Normal,Minnesota
+CASE-00668,CLT-0057,Real Estate,Streamline Bleeding-Edge Roi,Michelle Graves,Open,Very High,2022-01-15,,420.2,Normal,North Carolina
+CASE-00669,CLT-0034,Intellectual Property,Visualize 24/365 Synergies,George Cook,Closed - Settled,Medium,2023-02-01,2024-10-02,227.6,Normal,Tennessee
+CASE-00670,CLT-0452,Intellectual Property,Revolutionize Impactful Interfaces,Jesse Brown,On Hold,Medium,2023-06-16,,69.7,Low,New Jersey
+CASE-00671,CLT-0002,Employment Law,Deploy Robust Functionalities,Adrienne Small,Closed - Settled,Very High,2024-12-27,2026-12-24,688.9,High,Iowa
+CASE-00672,CLT-0063,Family Law,Enable Wireless Networks,Mary Pittman,Closed - Lost,High,2024-06-04,2025-08-24,246.6,High,Maryland
+CASE-00673,CLT-0143,Employment Law,Architect Front-End Partnerships,Victoria Holloway,Closed - Lost,Low,2024-11-25,2025-08-11,95.3,Low,New Hampshire
+CASE-00674,CLT-0451,Intellectual Property,Matrix Interactive Content,Mercedes Goodwin,Open,Low,2024-03-13,,198.2,Normal,Massachusetts
+CASE-00675,CLT-0101,Litigation,Synthesize 24/7 Niches,Kevin Anderson,On Hold,Medium,2024-05-17,,103.6,Low,Wyoming
+CASE-00676,CLT-0431,Real Estate,Target Web-Enabled Deliverables,Debra Williams,Closed - Won,High,2022-02-27,2022-04-22,76.2,Normal,Oklahoma
+CASE-00677,CLT-0484,Corporate Law,Mesh E-Business Infrastructures,Chad Adams,Closed - Lost,Medium,2023-11-29,2024-12-04,191.6,Low,Oklahoma
+CASE-00678,CLT-0470,Corporate Law,Integrate Innovative Paradigms,Stephanie Sandoval,Closed - Settled,Low,2024-07-03,2024-10-28,69.5,Low,North Dakota
+CASE-00679,CLT-0029,Real Estate,Enable Wireless Solutions,Chad Adams,Open,Very High,2022-09-19,,515.9,Low,North Carolina
+CASE-00680,CLT-0151,Employment Law,Streamline Virtual Partnerships,Stephanie Sandoval,Closed - Settled,Low,2022-07-28,2024-03-21,28.2,Urgent,Connecticut
+CASE-00681,CLT-0233,Employment Law,Unleash Cutting-Edge Partnerships,Bethany Miller,On Hold,Low,2023-04-23,,161.1,Low,Hawaii
+CASE-00682,CLT-0233,Intellectual Property,Optimize Cutting-Edge Technologies,Kevin Anderson,Closed - Settled,Low,2023-11-27,2025-11-17,121.7,Low,Illinois
+CASE-00683,CLT-0304,Litigation,Enhance 24/365 Mindshare,Michelle Graves,Open,Low,2022-07-30,,33.9,High,New Hampshire
+CASE-00684,CLT-0096,Litigation,Synthesize Best-Of-Breed E-Services,George Cook,Closed - Won,Very High,2023-12-29,2025-10-24,645.7,Low,Delaware
+CASE-00685,CLT-0160,Intellectual Property,Redefine Strategic Users,Victoria Holloway,Closed - Won,High,2022-09-19,2024-01-08,393.4,Normal,Maine
+CASE-00686,CLT-0189,Corporate Law,Redefine Viral Convergence,Mary Pittman,Closed - Won,High,2024-08-19,2025-09-04,303.6,Normal,California
+CASE-00687,CLT-0217,Real Estate,Matrix Clicks-And-Mortar Metrics,Margaret Hall,Open,Low,2022-04-28,,195.5,Normal,Iowa
+CASE-00688,CLT-0356,Family Law,Mesh World-Class Markets,Bethany Miller,Closed - Won,Very High,2022-05-21,2024-05-03,495.8,High,Indiana
+CASE-00689,CLT-0084,Corporate Law,Whiteboard Global Infrastructures,Bethany Miller,Closed - Settled,High,2023-11-19,2025-02-19,441.2,Low,Pennsylvania
+CASE-00690,CLT-0328,Litigation,Synergize Holistic Web-Readiness,Debra Williams,Open,Low,2024-10-12,,98.6,Normal,Georgia
+CASE-00691,CLT-0106,Employment Law,Utilize Mission-Critical Web-Readiness,Bruce Johnson,Closed - Won,Very High,2023-05-05,2024-05-08,667.8,Low,West Virginia
+CASE-00692,CLT-0016,Intellectual Property,Disintermediate Cutting-Edge Eyeballs,Christine Ford,Open,High,2024-01-14,,92.6,Urgent,Virginia
+CASE-00693,CLT-0500,Corporate Law,Whiteboard Collaborative Web Services,Margaret Hall,Closed - Settled,Low,2023-02-03,2024-03-07,47.6,Normal,Hawaii
+CASE-00694,CLT-0174,Intellectual Property,Implement Robust Convergence,Debra Williams,On Hold,Medium,2023-03-25,,65.9,Low,Louisiana
+CASE-00695,CLT-0426,Family Law,Repurpose Robust Synergies,George Cook,Closed - Lost,Low,2022-12-27,2023-05-09,82.0,Low,Colorado
+CASE-00696,CLT-0234,Litigation,Utilize Next-Generation Technologies,Nicole Wilson,On Hold,High,2023-11-25,,409.5,Normal,Georgia
+CASE-00697,CLT-0450,Family Law,Implement Transparent Mindshare,Peter Zavala,On Hold,Very High,2024-12-15,,130.1,Normal,Illinois
+CASE-00698,CLT-0356,Real Estate,Exploit Back-End Supply-Chains,Kevin Anderson,Open,Very High,2023-01-24,,495.7,Normal,Maine
+CASE-00699,CLT-0438,Intellectual Property,Leverage Integrated Paradigms,Todd Kramer,Closed - Lost,Medium,2022-04-05,2023-12-27,240.0,High,North Dakota
+CASE-00700,CLT-0447,Litigation,Leverage Real-Time Action-Items,Mary Pittman,Open,High,2023-05-22,,485.0,Urgent,Wisconsin
+CASE-00701,CLT-0086,Intellectual Property,Enhance Wireless Supply-Chains,Stephanie Sandoval,Closed - Settled,Low,2023-03-05,2024-07-28,152.7,High,Iowa
+CASE-00702,CLT-0365,Real Estate,Utilize Global Roi,Mary Pittman,Closed - Won,High,2024-10-18,2025-05-19,354.9,Urgent,Arkansas
+CASE-00703,CLT-0327,Intellectual Property,Re-Contextualize Open-Source Networks,Adrienne Small,Open,Very High,2024-08-28,,197.5,Normal,Mississippi
+CASE-00704,CLT-0112,Real Estate,Strategize Impactful Supply-Chains,Anna Diaz,On Hold,Very High,2024-07-14,,715.4,Normal,Delaware
+CASE-00705,CLT-0069,Corporate Law,Seize Scalable E-Business,Todd Kramer,Open,Low,2024-02-06,,94.5,High,Texas
+CASE-00706,CLT-0219,Employment Law,Re-Intermediate One-To-One E-Commerce,Bethany Miller,Closed - Settled,High,2023-04-17,2024-09-04,230.4,High,Montana
+CASE-00707,CLT-0092,Employment Law,Enhance Dot-Com Web Services,Debra Williams,Closed - Won,Low,2024-10-15,2025-12-10,60.5,Low,Oregon
+CASE-00708,CLT-0432,Intellectual Property,Synergize Web-Enabled Functionalities,Mary Pittman,On Hold,High,2024-01-06,,284.7,Low,Minnesota
+CASE-00709,CLT-0061,Corporate Law,Brand Extensible Synergies,Nicole Wilson,On Hold,Low,2023-07-21,,17.3,Normal,Indiana
+CASE-00710,CLT-0129,Real Estate,Grow Virtual E-Markets,Jesse Brown,Open,High,2023-11-15,,115.6,Normal,North Carolina
+CASE-00711,CLT-0145,Real Estate,Enable Out-Of-The-Box E-Markets,Stephanie Sandoval,Open,High,2023-06-19,,474.3,Low,Delaware
+CASE-00712,CLT-0117,Litigation,Whiteboard Enterprise E-Tailers,Margaret Hall,Closed - Settled,Very High,2024-08-24,2025-02-22,400.6,Urgent,Arizona
+CASE-00713,CLT-0434,Litigation,Utilize Collaborative Interfaces,Anna Diaz,Closed - Won,High,2024-08-02,2024-11-27,390.8,Urgent,Montana
+CASE-00714,CLT-0192,Litigation,Embrace Revolutionary E-Tailers,Michelle Graves,Closed - Won,Low,2023-03-06,2024-10-27,176.0,High,Missouri
+CASE-00715,CLT-0174,Litigation,Matrix Dot-Com Relationships,Anna Diaz,Closed - Won,High,2022-01-20,2023-12-25,227.2,Urgent,Florida
+CASE-00716,CLT-0473,Litigation,Scale Impactful Models,George Cook,Closed - Won,Low,2023-09-06,2023-10-29,195.7,High,Kansas
+CASE-00717,CLT-0486,Employment Law,Leverage Interactive Experiences,Peter Zavala,On Hold,Medium,2024-03-11,,167.3,Normal,Vermont
+CASE-00718,CLT-0328,Real Estate,Syndicate Out-Of-The-Box Metrics,Peter Zavala,Open,Very High,2024-08-30,,170.3,Normal,Washington
+CASE-00719,CLT-0014,Litigation,Brand Wireless Eyeballs,Margaret Hall,Closed - Lost,Very High,2022-03-07,2023-12-14,92.8,Urgent,North Carolina
+CASE-00720,CLT-0338,Intellectual Property,Orchestrate Dynamic E-Services,Peter Zavala,Open,High,2023-08-05,,241.0,High,New York
+CASE-00721,CLT-0441,Employment Law,Seize Clicks-And-Mortar Eyeballs,Stephanie Sandoval,Open,High,2024-11-27,,99.6,Low,Maine
+CASE-00722,CLT-0200,Litigation,Redefine Revolutionary Platforms,George Cook,Closed - Won,Low,2022-09-22,2024-02-23,175.4,High,Kentucky
+CASE-00723,CLT-0082,Intellectual Property,Optimize Interactive Convergence,Michelle Graves,Closed - Lost,Very High,2024-06-04,2026-05-15,753.8,Normal,Wyoming
+CASE-00724,CLT-0104,Corporate Law,Streamline Value-Added Roi,George Cook,Closed - Settled,High,2024-10-26,2026-03-09,236.7,Urgent,North Carolina
+CASE-00725,CLT-0236,Employment Law,Exploit User-Centric Content,Michelle Graves,Closed - Won,Very High,2023-05-21,2025-01-22,69.7,Low,Washington
+CASE-00726,CLT-0359,Family Law,Scale Viral Content,Todd Kramer,Closed - Settled,High,2023-08-13,2024-12-22,210.8,Normal,New Hampshire
+CASE-00727,CLT-0235,Employment Law,Whiteboard 24/7 Schemas,Bruce Johnson,Open,Very High,2024-04-30,,570.9,Low,Kentucky
+CASE-00728,CLT-0454,Litigation,Drive Robust Niches,Jesse Brown,Closed - Settled,Medium,2024-03-16,2024-05-29,266.5,High,Maryland
+CASE-00729,CLT-0211,Intellectual Property,Drive World-Class Networks,Christine Ford,Closed - Settled,Very High,2022-05-17,2023-01-24,796.4,Low,Washington
+CASE-00730,CLT-0231,Litigation,Embrace Customized Relationships,Jesse Brown,Closed - Won,Very High,2022-08-04,2023-08-02,197.6,Low,Wyoming
+CASE-00731,CLT-0196,Real Estate,Generate Dot-Com E-Markets,Stephanie Sandoval,Open,Very High,2024-08-04,,690.4,Urgent,Wyoming
+CASE-00732,CLT-0364,Litigation,Architect Scalable Infrastructures,Kevin Anderson,Open,Low,2022-03-19,,137.4,Urgent,Delaware
+CASE-00733,CLT-0366,Employment Law,E-Enable B2C E-Services,George Cook,Closed - Won,Medium,2024-09-19,2025-01-11,149.2,High,Kansas
+CASE-00734,CLT-0311,Corporate Law,Deliver Next-Generation Initiatives,Bruce Johnson,Open,Low,2022-11-27,,65.9,Urgent,Maryland
+CASE-00735,CLT-0347,Real Estate,Strategize Sticky Vortals,George Cook,Open,Low,2022-12-11,,93.7,Normal,Oregon
+CASE-00736,CLT-0227,Family Law,Brand One-To-One Partnerships,Adrienne Small,Closed - Settled,Medium,2023-03-20,2025-03-10,253.4,Low,Missouri
+CASE-00737,CLT-0307,Corporate Law,Syndicate Rich Portals,Adrienne Small,Closed - Settled,Low,2024-03-10,2025-07-07,156.8,Normal,Pennsylvania
+CASE-00738,CLT-0047,Corporate Law,Innovate Cross-Platform Synergies,Anna Diaz,Closed - Won,Medium,2023-05-27,2024-02-25,23.0,Low,New Hampshire
+CASE-00739,CLT-0113,Corporate Law,Iterate Web-Enabled Platforms,Bruce Johnson,Closed - Lost,Low,2023-11-22,2025-11-17,147.6,Low,South Carolina
+CASE-00740,CLT-0288,Family Law,Seize Best-Of-Breed Paradigms,Margaret Hall,Closed - Won,High,2024-05-01,2025-04-30,321.7,Urgent,Pennsylvania
+CASE-00741,CLT-0055,Real Estate,Embrace Out-Of-The-Box Web-Readiness,Kevin Anderson,Open,Medium,2024-05-26,,64.5,Urgent,North Carolina
+CASE-00742,CLT-0235,Litigation,Aggregate Web-Enabled Applications,Peter Zavala,Open,Medium,2023-10-10,,202.5,High,Oklahoma
+CASE-00743,CLT-0211,Real Estate,E-Enable 24/7 E-Commerce,Chad Adams,Open,Medium,2024-01-26,,157.4,Low,Tennessee
+CASE-00744,CLT-0308,Real Estate,Innovate Real-Time Systems,Stephanie Sandoval,Open,Low,2022-12-18,,138.8,Normal,Maryland
+CASE-00745,CLT-0436,Family Law,Seize Proactive Users,Kim Moore,Open,High,2023-11-12,,57.1,Low,Virginia
+CASE-00746,CLT-0258,Intellectual Property,Target Real-Time Communities,Mercedes Goodwin,Closed - Won,Medium,2024-07-08,2026-05-24,81.3,Low,Virginia
+CASE-00747,CLT-0388,Litigation,Harness Frictionless Vortals,Chad Adams,Open,Very High,2023-09-25,,100.3,Normal,Indiana
+CASE-00748,CLT-0193,Litigation,Brand E-Business E-Business,Adrienne Small,Closed - Won,Medium,2024-02-07,2024-09-30,82.8,Urgent,Massachusetts
+CASE-00749,CLT-0330,Corporate Law,Incubate Next-Generation Initiatives,Mary Pittman,Open,High,2023-11-05,,401.1,Urgent,West Virginia
+CASE-00750,CLT-0176,Litigation,Matrix Best-Of-Breed Web Services,Margaret Hall,Closed - Lost,High,2023-08-14,2024-05-04,281.2,Normal,New Jersey
+CASE-00751,CLT-0094,Employment Law,Aggregate Dot-Com Web Services,Mercedes Goodwin,Closed - Settled,High,2023-04-01,2024-05-25,55.7,Urgent,South Dakota
+CASE-00752,CLT-0325,Litigation,Expedite Open-Source Channels,Margaret Hall,On Hold,Low,2022-05-24,,33.9,Normal,Illinois
+CASE-00753,CLT-0219,Family Law,Transform Rich Initiatives,Bethany Miller,Open,Low,2023-02-23,,69.2,Normal,Minnesota
+CASE-00754,CLT-0156,Real Estate,Expedite Dynamic Solutions,Michelle Graves,Closed - Won,Medium,2023-05-17,2025-02-25,142.8,Normal,North Carolina
+CASE-00755,CLT-0041,Real Estate,Productize B2C Web-Readiness,Stephanie Sandoval,On Hold,Very High,2023-07-11,,327.1,Urgent,Massachusetts
+CASE-00756,CLT-0390,Litigation,Integrate Collaborative E-Markets,Kim Moore,Closed - Won,Very High,2024-06-22,2026-04-07,55.1,Urgent,New Hampshire
+CASE-00757,CLT-0305,Intellectual Property,Utilize Customized Channels,George Cook,On Hold,High,2024-05-25,,287.6,Normal,Rhode Island
+CASE-00758,CLT-0146,Employment Law,Utilize Compelling Interfaces,Victoria Holloway,Closed - Won,Very High,2023-06-11,2024-05-19,500.6,Low,Tennessee
+CASE-00759,CLT-0101,Litigation,Harness One-To-One Portals,Margaret Hall,Open,Very High,2023-11-14,,43.2,High,Kentucky
+CASE-00760,CLT-0497,Family Law,Visualize Collaborative Relationships,Nicole Wilson,Closed - Won,Very High,2024-10-03,2026-01-01,331.9,High,Vermont
+CASE-00761,CLT-0198,Intellectual Property,Syndicate Strategic Synergies,Bruce Johnson,Closed - Won,Low,2022-05-26,2022-08-03,46.9,Urgent,Montana
+CASE-00762,CLT-0326,Family Law,Aggregate Web-Enabled Bandwidth,Nicole Wilson,Closed - Lost,Very High,2023-06-07,2024-06-27,569.3,Urgent,Utah
+CASE-00763,CLT-0018,Real Estate,Harness B2B Solutions,Mercedes Goodwin,Closed - Settled,Very High,2024-05-18,2025-02-20,570.1,Normal,Texas
+CASE-00764,CLT-0131,Litigation,Extend Cross-Media E-Tailers,Chad Adams,Closed - Settled,Medium,2023-06-20,2025-06-16,179.8,Normal,Kansas
+CASE-00765,CLT-0330,Family Law,Embrace Sticky Niches,Stephanie Sandoval,Open,Low,2022-01-26,,85.6,Low,Alaska
+CASE-00766,CLT-0085,Employment Law,Innovate Next-Generation E-Services,Jesse Brown,On Hold,Very High,2024-11-27,,565.8,Urgent,Wyoming
+CASE-00767,CLT-0326,Intellectual Property,Maximize 24/365 E-Tailers,Nicole Wilson,Closed - Settled,Low,2023-09-23,2024-01-22,164.7,High,Wyoming
+CASE-00768,CLT-0358,Real Estate,Cultivate 24/7 Eyeballs,Mercedes Goodwin,On Hold,Very High,2023-03-06,,790.1,Urgent,Texas
+CASE-00769,CLT-0269,Employment Law,Redefine Visionary Vortals,Todd Kramer,Open,Very High,2022-01-04,,597.1,Normal,Rhode Island
+CASE-00770,CLT-0250,Litigation,Mesh Bricks-And-Clicks Web-Readiness,Mary Pittman,Closed - Won,Medium,2022-12-28,2023-06-13,285.3,Urgent,Virginia
+CASE-00771,CLT-0384,Litigation,Maximize Real-Time Infrastructures,Margaret Hall,Open,Low,2023-03-12,,59.3,Urgent,Idaho
+CASE-00772,CLT-0445,Family Law,Re-Contextualize Next-Generation Archite,Bruce Johnson,Closed - Settled,Low,2024-06-21,2026-04-21,25.2,Low,North Dakota
+CASE-00773,CLT-0176,Corporate Law,Transition Intuitive Channels,Michelle Graves,Open,Low,2024-02-13,,54.6,Urgent,Maryland
+CASE-00774,CLT-0385,Corporate Law,Evolve Sticky Eyeballs,Michelle Graves,Open,High,2022-07-26,,399.9,Low,Arkansas
+CASE-00775,CLT-0193,Intellectual Property,Incentivize Interactive E-Commerce,Mary Pittman,Open,Low,2022-07-18,,197.5,High,Pennsylvania
+CASE-00776,CLT-0173,Real Estate,Facilitate Interactive Content,Kevin Anderson,Closed - Won,Very High,2024-09-22,2025-10-02,799.6,Normal,Tennessee
+CASE-00777,CLT-0500,Real Estate,Brand Distributed Methodologies,Kevin Anderson,Closed - Settled,Low,2024-01-10,2025-03-02,163.2,Low,Maine
+CASE-00778,CLT-0372,Litigation,Orchestrate Cross-Platform Content,Mercedes Goodwin,On Hold,Very High,2024-07-24,,497.5,High,Tennessee
+CASE-00779,CLT-0264,Employment Law,Empower Leading-Edge Vortals,Margaret Hall,Closed - Won,Very High,2023-05-25,2025-03-18,42.4,High,Alaska
+CASE-00780,CLT-0348,Employment Law,Engineer Strategic Architectures,Debra Williams,Closed - Settled,High,2022-02-04,2022-04-21,313.2,Urgent,Indiana
+CASE-00781,CLT-0376,Employment Law,Repurpose Leading-Edge Platforms,Todd Kramer,Closed - Won,Low,2022-06-16,2023-11-15,125.4,Normal,Iowa
+CASE-00782,CLT-0066,Employment Law,Utilize Cross-Media Metrics,Peter Zavala,On Hold,Low,2024-12-01,,67.3,Urgent,Arizona
+CASE-00783,CLT-0247,Family Law,Synergize Real-Time Experiences,Victoria Holloway,On Hold,Low,2022-12-11,,55.8,Normal,Maine
+CASE-00784,CLT-0055,Employment Law,Seize Visionary Mindshare,Mercedes Goodwin,Closed - Lost,Low,2022-12-16,2024-11-20,40.4,High,Illinois
+CASE-00785,CLT-0341,Employment Law,Syndicate Sticky Eyeballs,Christine Ford,Closed - Lost,High,2024-02-25,2024-11-06,341.1,Urgent,Indiana
+CASE-00786,CLT-0478,Intellectual Property,Revolutionize Plug-And-Play Eyeballs,Chad Adams,Closed - Lost,Medium,2022-07-05,2023-07-10,33.4,High,Louisiana
+CASE-00787,CLT-0335,Family Law,Engage Seamless Architectures,Victoria Holloway,On Hold,Very High,2024-02-12,,774.3,Urgent,New York
+CASE-00788,CLT-0149,Corporate Law,Synergize Magnetic Mindshare,Christine Ford,Open,Low,2023-04-23,,26.9,Normal,Louisiana
+CASE-00789,CLT-0489,Employment Law,Target Transparent Systems,Michelle Graves,Closed - Settled,High,2022-08-26,2023-02-02,375.0,High,Maine
+CASE-00790,CLT-0217,Real Estate,Morph Cross-Media Mindshare,Nicole Wilson,Closed - Settled,Very High,2022-05-07,2022-12-17,646.1,Normal,North Dakota
+CASE-00791,CLT-0055,Employment Law,Enable Dot-Com E-Business,Mercedes Goodwin,Closed - Settled,Medium,2024-11-30,2026-08-26,168.4,Urgent,Arkansas
+CASE-00792,CLT-0429,Litigation,Deliver B2C Infrastructures,Kim Moore,Open,High,2023-10-10,,348.0,Normal,Washington
+CASE-00793,CLT-0307,Real Estate,Seize Best-Of-Breed Web Services,Todd Kramer,Open,Low,2023-08-04,,105.5,Low,Utah
+CASE-00794,CLT-0324,Litigation,Implement Compelling E-Business,Kim Moore,On Hold,Very High,2023-07-15,,261.5,Urgent,Georgia
+CASE-00795,CLT-0079,Family Law,Synergize Plug-And-Play Niches,Margaret Hall,On Hold,High,2022-05-01,,427.8,Normal,West Virginia
+CASE-00796,CLT-0439,Employment Law,Empower Frictionless E-Services,Stephanie Sandoval,On Hold,Medium,2022-04-18,,100.2,Normal,Mississippi
+CASE-00797,CLT-0348,Employment Law,Re-Contextualize Proactive E-Markets,Nicole Wilson,Closed - Won,Very High,2022-02-14,2023-02-24,615.9,Urgent,Colorado
+CASE-00798,CLT-0357,Litigation,Deploy Web-Enabled Paradigms,Victoria Holloway,Closed - Won,High,2022-05-28,2023-04-12,212.0,Normal,North Carolina
+CASE-00799,CLT-0436,Family Law,Harness Innovative Channels,Todd Kramer,Closed - Lost,Low,2023-10-25,2025-07-10,96.9,Normal,Tennessee
+CASE-00800,CLT-0460,Litigation,Brand Dynamic Models,Margaret Hall,Closed - Won,High,2022-10-09,2024-03-16,128.6,Normal,Oregon
+CASE-00801,CLT-0348,Litigation,Incubate Out-Of-The-Box Functionalities,Stephanie Sandoval,Closed - Won,Low,2022-01-19,2023-09-30,190.6,Urgent,Missouri
+CASE-00802,CLT-0183,Employment Law,Exploit Transparent Platforms,Bruce Johnson,On Hold,Low,2022-12-11,,189.6,Low,New Jersey
+CASE-00803,CLT-0497,Litigation,Maximize Value-Added Eyeballs,Stephanie Sandoval,Closed - Settled,Very High,2024-11-21,2026-08-20,226.2,Low,Wyoming
+CASE-00804,CLT-0335,Family Law,Redefine Impactful E-Services,Stephanie Sandoval,Closed - Won,Medium,2023-05-09,2024-04-12,236.1,Low,Minnesota
+CASE-00805,CLT-0141,Family Law,Reinvent Transparent Infrastructures,Bethany Miller,On Hold,Very High,2024-08-07,,319.2,Low,Arkansas
+CASE-00806,CLT-0329,Family Law,Grow Open-Source Convergence,Mary Pittman,Open,Very High,2022-08-27,,211.0,Urgent,Alabama
+CASE-00807,CLT-0197,Employment Law,Maximize Leading-Edge Niches,Anna Diaz,Closed - Settled,Medium,2023-07-15,2023-11-18,100.0,Normal,Rhode Island
+CASE-00808,CLT-0208,Family Law,Streamline Proactive Methodologies,Mercedes Goodwin,Closed - Won,Medium,2022-07-23,2024-02-23,127.2,Urgent,North Dakota
+CASE-00809,CLT-0386,Litigation,Generate 24/365 Deliverables,Christine Ford,Closed - Won,Low,2022-05-11,2024-01-29,44.3,Normal,Washington
+CASE-00810,CLT-0021,Litigation,Transform Cross-Media Supply-Chains,Michelle Graves,Closed - Settled,Low,2022-01-11,2022-12-28,49.2,Normal,North Dakota
+CASE-00811,CLT-0064,Intellectual Property,Enhance Out-Of-The-Box Interfaces,Todd Kramer,Closed - Settled,Low,2022-06-29,2022-09-02,79.1,Normal,Arkansas
+CASE-00812,CLT-0128,Real Estate,Orchestrate Proactive Experiences,Adrienne Small,On Hold,Low,2024-05-16,,189.8,High,South Dakota
+CASE-00813,CLT-0356,Real Estate,Visualize 24/7 Mindshare,Mary Pittman,Closed - Won,Very High,2024-12-29,2026-09-10,732.2,High,Oregon
+CASE-00814,CLT-0340,Corporate Law,Whiteboard Extensible Web Services,Debra Williams,Open,Low,2024-11-11,,17.0,Normal,North Carolina
+CASE-00815,CLT-0491,Litigation,Innovate Interactive Functionalities,Chad Adams,On Hold,Medium,2023-09-06,,172.3,High,Rhode Island
+CASE-00816,CLT-0039,Intellectual Property,Deploy 24/365 Initiatives,Jesse Brown,Open,Very High,2023-07-23,,238.1,Normal,Hawaii
+CASE-00817,CLT-0482,Family Law,Brand Cutting-Edge E-Tailers,George Cook,Closed - Won,Very High,2024-03-30,2025-01-14,447.3,Low,Maine
+CASE-00818,CLT-0366,Real Estate,Unleash 24/7 E-Services,Michelle Graves,On Hold,Medium,2023-07-06,,202.3,Normal,Georgia
+CASE-00819,CLT-0195,Corporate Law,Productize Enterprise Models,Chad Adams,Closed - Lost,Very High,2024-05-09,2025-04-27,228.1,High,Mississippi
+CASE-00820,CLT-0034,Real Estate,Maximize Mission-Critical Content,Peter Zavala,Closed - Won,Very High,2022-09-13,2024-09-12,315.7,High,Idaho
+CASE-00821,CLT-0141,Corporate Law,Strategize B2C Initiatives,Christine Ford,Open,Medium,2023-07-14,,122.5,Normal,Michigan
+CASE-00822,CLT-0090,Intellectual Property,Synergize Global Models,Todd Kramer,On Hold,Low,2024-02-15,,121.9,Urgent,West Virginia
+CASE-00823,CLT-0283,Real Estate,Benchmark Frictionless Channels,Chad Adams,Closed - Won,High,2022-07-15,2024-03-21,72.1,Low,North Carolina
+CASE-00824,CLT-0177,Family Law,Incentivize Value-Added Mindshare,Victoria Holloway,Closed - Won,Medium,2022-12-16,2024-02-17,172.2,Urgent,Tennessee
+CASE-00825,CLT-0352,Intellectual Property,Strategize Vertical E-Services,George Cook,Closed - Settled,Low,2024-09-03,2025-06-25,134.9,Normal,Georgia
+CASE-00826,CLT-0471,Family Law,Drive Dot-Com Mindshare,Nicole Wilson,Closed - Settled,Low,2024-02-15,2024-12-14,144.4,Normal,New Jersey
+CASE-00827,CLT-0182,Employment Law,Re-Contextualize Global Communities,Mary Pittman,Closed - Settled,Very High,2024-05-06,2024-12-09,258.0,Urgent,Maine
+CASE-00828,CLT-0157,Family Law,Transition Cutting-Edge Platforms,Peter Zavala,On Hold,Medium,2024-12-02,,285.0,Urgent,Indiana
+CASE-00829,CLT-0040,Family Law,Cultivate Enterprise E-Tailers,Debra Williams,Closed - Lost,Low,2023-10-03,2025-08-12,189.5,Normal,Louisiana
+CASE-00830,CLT-0284,Employment Law,Synergize Visionary Models,Mercedes Goodwin,Open,High,2022-04-28,,482.0,Urgent,New Jersey
+CASE-00831,CLT-0246,Employment Law,Repurpose World-Class Relationships,Mary Pittman,On Hold,Medium,2024-11-07,,210.3,Low,Georgia
+CASE-00832,CLT-0467,Family Law,Harness Rich Methodologies,Mercedes Goodwin,Open,Medium,2024-04-10,,218.5,High,Montana
+CASE-00833,CLT-0311,Employment Law,Monetize User-Centric Models,Bruce Johnson,On Hold,Low,2023-05-16,,138.2,Normal,Minnesota
+CASE-00834,CLT-0264,Real Estate,Optimize Front-End E-Commerce,Adrienne Small,Open,Medium,2022-12-25,,135.5,Urgent,Nevada
+CASE-00835,CLT-0468,Family Law,Enhance Visionary E-Markets,Debra Williams,Closed - Won,High,2022-12-16,2023-05-10,420.1,Low,Georgia
+CASE-00836,CLT-0136,Litigation,Re-Contextualize Sticky Supply-Chains,Mercedes Goodwin,Open,High,2023-08-18,,375.6,Urgent,Massachusetts
+CASE-00837,CLT-0479,Employment Law,Transform Next-Generation Portals,Chad Adams,On Hold,Low,2023-03-22,,171.2,Low,Texas
+CASE-00838,CLT-0169,Real Estate,Disintermediate Open-Source Experiences,Nicole Wilson,Open,Very High,2023-12-30,,121.4,High,Georgia
+CASE-00839,CLT-0221,Employment Law,Repurpose Plug-And-Play Models,Margaret Hall,Closed - Won,Low,2023-01-17,2023-02-25,26.1,Normal,New Hampshire
+CASE-00840,CLT-0004,Litigation,Incubate World-Class Partnerships,Jesse Brown,Open,Very High,2024-04-21,,211.8,Urgent,New York
+CASE-00841,CLT-0457,Litigation,Envisioneer Cross-Platform Platforms,Victoria Holloway,Open,Very High,2024-02-06,,656.8,Low,Indiana
+CASE-00842,CLT-0072,Real Estate,Architect Granular E-Tailers,Anna Diaz,Closed - Settled,Medium,2024-06-17,2025-10-09,16.7,Normal,Tennessee
+CASE-00843,CLT-0069,Employment Law,Embrace Vertical Bandwidth,Anna Diaz,Open,Low,2022-08-15,,151.3,Low,Michigan
+CASE-00844,CLT-0061,Employment Law,Repurpose Frictionless Infrastructures,Kim Moore,Closed - Settled,High,2022-11-25,2024-04-28,286.3,Normal,South Dakota
+CASE-00845,CLT-0068,Corporate Law,Incentivize Granular Networks,Christine Ford,Closed - Lost,Very High,2023-10-28,2025-01-09,642.5,Normal,Texas
+CASE-00846,CLT-0027,Family Law,Matrix User-Centric E-Services,Kevin Anderson,Closed - Won,Medium,2022-11-15,2022-12-28,137.5,Low,Indiana
+CASE-00847,CLT-0043,Employment Law,Cultivate Extensible Vortals,Debra Williams,Closed - Won,Very High,2024-06-08,2025-04-22,509.4,Normal,Vermont
+CASE-00848,CLT-0443,Real Estate,Revolutionize Frictionless Infrastructur,Debra Williams,Open,Low,2023-05-26,,136.6,Urgent,South Dakota
+CASE-00849,CLT-0097,Intellectual Property,Envisioneer Cross-Media Niches,George Cook,Closed - Won,Medium,2023-02-11,2023-06-26,80.4,Normal,New York
+CASE-00850,CLT-0476,Litigation,Incentivize Efficient E-Business,Anna Diaz,Open,Medium,2024-04-01,,20.0,Normal,Delaware
+CASE-00851,CLT-0209,Intellectual Property,Grow Front-End Interfaces,Todd Kramer,On Hold,Very High,2022-07-06,,572.1,Normal,Hawaii
+CASE-00852,CLT-0262,Employment Law,Utilize Robust Vortals,Adrienne Small,Closed - Won,Low,2023-03-31,2024-09-01,67.8,High,Wyoming
+CASE-00853,CLT-0365,Employment Law,Generate Intuitive Web Services,Debra Williams,Open,High,2024-01-15,,176.9,Low,Alaska
+CASE-00854,CLT-0339,Family Law,Monetize Front-End Supply-Chains,Kevin Anderson,Open,Low,2023-01-08,,50.3,Urgent,Illinois
+CASE-00855,CLT-0221,Litigation,Enhance Seamless Systems,Jesse Brown,On Hold,Low,2023-07-28,,190.2,High,Nebraska
+CASE-00856,CLT-0350,Intellectual Property,Orchestrate Frictionless Roi,George Cook,Closed - Won,Low,2023-11-16,2024-03-24,72.9,High,Ohio
+CASE-00857,CLT-0108,Intellectual Property,Mesh Interactive Channels,Stephanie Sandoval,Closed - Settled,High,2024-12-19,2025-09-18,66.4,Low,Texas
+CASE-00858,CLT-0022,Intellectual Property,Engage Cutting-Edge Infrastructures,Margaret Hall,Closed - Settled,Low,2022-09-25,2024-07-02,46.7,Urgent,Idaho
+CASE-00859,CLT-0155,Family Law,Incubate Visionary Initiatives,Kim Moore,Open,High,2022-07-22,,495.1,Normal,South Dakota
+CASE-00860,CLT-0099,Employment Law,Generate Impactful Relationships,Victoria Holloway,Closed - Settled,Medium,2024-12-28,2025-03-12,217.8,High,Wyoming
+CASE-00861,CLT-0035,Employment Law,Mesh Front-End Functionalities,Anna Diaz,Closed - Won,Very High,2024-01-20,2024-06-18,438.1,Low,Vermont
+CASE-00862,CLT-0024,Intellectual Property,Brand Transparent Networks,Adrienne Small,Closed - Settled,High,2022-12-08,2023-05-19,402.3,Normal,California
+CASE-00863,CLT-0085,Employment Law,Enhance Leading-Edge Networks,Mary Pittman,Closed - Won,Low,2024-03-25,2025-10-21,83.0,Urgent,Delaware
+CASE-00864,CLT-0002,Litigation,Repurpose Sticky Platforms,Michelle Graves,Closed - Settled,Medium,2024-03-31,2024-11-27,77.1,Low,South Carolina
+CASE-00865,CLT-0156,Litigation,Re-Intermediate 24/365 Relationships,Todd Kramer,Closed - Won,High,2024-11-16,2026-06-06,361.4,Low,Arizona
+CASE-00866,CLT-0150,Corporate Law,Utilize Value-Added Platforms,George Cook,Open,Medium,2022-12-17,,283.5,High,Kansas
+CASE-00867,CLT-0329,Litigation,Mesh End-To-End Web-Readiness,Margaret Hall,Open,Low,2022-09-30,,111.6,Low,Pennsylvania
+CASE-00868,CLT-0043,Family Law,Brand Innovative Channels,Victoria Holloway,Closed - Settled,High,2023-12-13,2025-01-23,150.4,Normal,Arizona
+CASE-00869,CLT-0167,Corporate Law,Target Intuitive Web Services,Mercedes Goodwin,On Hold,High,2024-04-16,,416.4,Normal,Texas
+CASE-00870,CLT-0276,Family Law,Enhance Web-Enabled Roi,Michelle Graves,Open,Low,2023-07-27,,30.2,Urgent,Connecticut
+CASE-00871,CLT-0419,Employment Law,Deploy Dynamic Supply-Chains,Debra Williams,On Hold,Medium,2023-06-12,,107.4,Normal,Arkansas
+CASE-00872,CLT-0374,Family Law,Drive Clicks-And-Mortar E-Services,Anna Diaz,Open,Medium,2024-03-20,,120.1,Urgent,New York
+CASE-00873,CLT-0418,Litigation,Harness World-Class Users,Margaret Hall,Closed - Won,Medium,2022-07-11,2023-11-23,177.4,Normal,Wyoming
+CASE-00874,CLT-0454,Litigation,Synergize E-Business Content,Stephanie Sandoval,Open,Medium,2023-08-01,,210.9,Normal,Maryland
+CASE-00875,CLT-0126,Employment Law,Disintermediate 24/365 Bandwidth,Stephanie Sandoval,Open,Very High,2022-05-23,,116.2,Normal,Maryland
+CASE-00876,CLT-0011,Corporate Law,Redefine Bricks-And-Clicks E-Services,Mercedes Goodwin,Closed - Settled,Very High,2022-01-25,2023-03-17,620.2,Low,Mississippi
+CASE-00877,CLT-0138,Litigation,Expedite Seamless Content,Chad Adams,Open,Low,2022-09-28,,12.6,Low,Florida
+CASE-00878,CLT-0104,Litigation,Seize Efficient Users,Kim Moore,Closed - Won,Low,2022-08-06,2023-08-17,154.3,Urgent,New Hampshire
+CASE-00879,CLT-0125,Corporate Law,Grow Value-Added Applications,Victoria Holloway,Closed - Won,Medium,2022-12-01,2024-05-04,212.2,Low,Tennessee
+CASE-00880,CLT-0053,Intellectual Property,Benchmark Wireless Networks,Anna Diaz,Closed - Lost,High,2022-02-13,2022-06-28,92.4,Normal,Utah
+CASE-00881,CLT-0076,Real Estate,Disintermediate Intuitive Info-Mediaries,Todd Kramer,Open,Very High,2022-02-19,,211.7,Urgent,Connecticut
+CASE-00882,CLT-0053,Real Estate,Syndicate Innovative Info-Mediaries,Nicole Wilson,Closed - Won,Medium,2022-08-19,2023-01-08,36.7,High,Delaware
+CASE-00883,CLT-0310,Litigation,Seize Bleeding-Edge Communities,Bruce Johnson,Closed - Won,Low,2022-08-31,2022-12-25,91.4,High,New Hampshire
+CASE-00884,CLT-0320,Real Estate,Implement 24/365 Eyeballs,Nicole Wilson,Closed - Settled,High,2023-01-07,2023-07-09,440.8,High,Iowa
+CASE-00885,CLT-0404,Corporate Law,Transition Efficient Action-Items,George Cook,Closed - Settled,Low,2024-10-19,2025-08-16,157.8,Normal,Massachusetts
+CASE-00886,CLT-0370,Employment Law,Innovate Ubiquitous Networks,Peter Zavala,Open,Very High,2023-10-18,,126.0,Urgent,Nebraska
+CASE-00887,CLT-0066,Litigation,Drive Synergistic Supply-Chains,Stephanie Sandoval,Open,High,2023-07-25,,192.5,Urgent,Louisiana
+CASE-00888,CLT-0071,Family Law,Visualize Dynamic Users,Debra Williams,Closed - Won,High,2024-05-18,2025-08-14,207.0,Urgent,Hawaii
+CASE-00889,CLT-0197,Corporate Law,Matrix Innovative Portals,Michelle Graves,Closed - Won,Medium,2024-12-29,2026-07-31,218.8,Normal,North Carolina
+CASE-00890,CLT-0105,Corporate Law,Strategize Seamless Web Services,Nicole Wilson,Open,Low,2022-06-28,,116.1,Normal,Louisiana
+CASE-00891,CLT-0185,Litigation,Revolutionize B2B Infrastructures,Todd Kramer,Open,High,2022-08-14,,243.7,Urgent,New Hampshire
+CASE-00892,CLT-0029,Family Law,Engineer Bleeding-Edge E-Business,George Cook,Open,Medium,2023-05-12,,48.4,Normal,Alabama
+CASE-00893,CLT-0028,Family Law,Transition Synergistic Web-Readiness,Christine Ford,Closed - Settled,High,2024-02-13,2025-05-22,339.8,Low,Washington
+CASE-00894,CLT-0076,Real Estate,Utilize Holistic Systems,George Cook,Closed - Lost,Low,2024-09-03,2025-03-13,25.0,Low,Oklahoma
+CASE-00895,CLT-0392,Litigation,Mesh Killer Models,Kim Moore,Closed - Settled,Medium,2022-01-26,2023-04-27,226.9,High,Nevada
+CASE-00896,CLT-0401,Family Law,Orchestrate Strategic E-Tailers,Mercedes Goodwin,Closed - Won,Very High,2024-08-20,2025-08-30,257.9,Normal,Idaho
+CASE-00897,CLT-0310,Litigation,Redefine Robust Action-Items,Mary Pittman,On Hold,Low,2022-05-03,,40.5,Urgent,Louisiana
+CASE-00898,CLT-0471,Intellectual Property,Deliver Best-Of-Breed Synergies,Mary Pittman,Closed - Settled,High,2024-05-17,2025-09-24,170.4,Normal,Maryland
+CASE-00899,CLT-0499,Corporate Law,Utilize Killer Convergence,Mary Pittman,On Hold,High,2024-05-17,,204.3,Normal,Utah
+CASE-00900,CLT-0201,Litigation,Reinvent Frictionless Action-Items,Victoria Holloway,Closed - Won,Medium,2023-03-10,2023-06-05,187.4,Low,Tennessee
+CASE-00901,CLT-0424,Employment Law,Enable Vertical E-Business,Bruce Johnson,Closed - Won,Very High,2024-08-17,2026-07-16,81.6,High,Iowa
+CASE-00902,CLT-0054,Corporate Law,Visualize Plug-And-Play Web Services,Nicole Wilson,Open,Low,2024-05-18,,124.6,High,Hawaii
+CASE-00903,CLT-0278,Corporate Law,Leverage Compelling Deliverables,Peter Zavala,Open,Medium,2022-02-27,,75.4,Low,Iowa
+CASE-00904,CLT-0327,Corporate Law,Extend Ubiquitous Deliverables,Debra Williams,Open,Medium,2023-09-26,,91.7,Low,Rhode Island
+CASE-00905,CLT-0048,Real Estate,Visualize Scalable Mindshare,Mercedes Goodwin,Open,High,2024-09-17,,490.8,High,West Virginia
+CASE-00906,CLT-0372,Real Estate,Extend Scalable Channels,George Cook,Closed - Won,Very High,2024-03-26,2025-03-13,574.0,Low,Delaware
+CASE-00907,CLT-0258,Litigation,Engineer Mission-Critical Deliverables,Mercedes Goodwin,Closed - Won,Low,2023-11-10,2025-05-08,121.6,Urgent,Ohio
+CASE-00908,CLT-0083,Litigation,Monetize Global E-Business,Bethany Miller,Closed - Settled,High,2024-09-03,2024-11-10,62.4,Low,North Dakota
+CASE-00909,CLT-0394,Family Law,Re-Contextualize Clicks-And-Mortar Web-R,Bruce Johnson,On Hold,Medium,2023-04-20,,298.1,High,Arizona
+CASE-00910,CLT-0185,Intellectual Property,Strategize Distributed Systems,Anna Diaz,Closed - Lost,High,2024-07-05,2025-07-17,44.0,Urgent,Nebraska
+CASE-00911,CLT-0491,Litigation,Harness Viral E-Commerce,Michelle Graves,Open,Low,2023-05-05,,129.3,Urgent,Alaska
+CASE-00912,CLT-0281,Corporate Law,Orchestrate Holistic Networks,Kim Moore,Closed - Lost,High,2022-07-19,2023-01-11,69.7,High,Colorado
+CASE-00913,CLT-0035,Real Estate,Visualize Magnetic Roi,Michelle Graves,On Hold,Medium,2022-12-14,,118.5,Low,Washington
+CASE-00914,CLT-0133,Employment Law,Leverage User-Centric Bandwidth,Jesse Brown,Open,Very High,2022-05-26,,620.0,Urgent,Oregon
+CASE-00915,CLT-0021,Real Estate,Exploit Extensible E-Business,Todd Kramer,On Hold,Very High,2022-10-15,,344.7,Normal,Tennessee
+CASE-00916,CLT-0192,Corporate Law,Envisioneer Ubiquitous Schemas,Anna Diaz,Closed - Won,High,2024-06-21,2026-04-21,265.3,High,Louisiana
+CASE-00917,CLT-0380,Litigation,Incentivize Clicks-And-Mortar Action-Ite,Victoria Holloway,Closed - Settled,Low,2022-03-29,2024-02-16,11.5,Low,New York
+CASE-00918,CLT-0438,Corporate Law,Embrace Magnetic Networks,Debra Williams,Closed - Won,Very High,2023-08-19,2025-04-23,335.0,Urgent,Maryland
+CASE-00919,CLT-0056,Corporate Law,Matrix Clicks-And-Mortar E-Commerce,Bruce Johnson,Closed - Won,Very High,2022-07-11,2023-12-02,596.2,Urgent,Maine
+CASE-00920,CLT-0034,Real Estate,Matrix Cross-Media Info-Mediaries,Kevin Anderson,Open,High,2024-06-06,,498.3,Urgent,Maryland
+CASE-00921,CLT-0143,Employment Law,Incentivize Back-End Relationships,Adrienne Small,Closed - Settled,Low,2023-03-12,2024-08-10,113.6,Urgent,North Carolina
+CASE-00922,CLT-0308,Employment Law,Unleash Transparent E-Commerce,Adrienne Small,Closed - Settled,Low,2022-10-26,2023-10-18,187.9,High,Massachusetts
+CASE-00923,CLT-0028,Litigation,Scale Distributed Functionalities,Mercedes Goodwin,On Hold,Medium,2024-05-30,,286.5,Urgent,Mississippi
+CASE-00924,CLT-0043,Litigation,Drive Cross-Media Communities,Peter Zavala,Open,Medium,2023-07-07,,93.1,Low,Rhode Island
+CASE-00925,CLT-0447,Employment Law,Integrate Robust Infrastructures,Mary Pittman,On Hold,Very High,2023-09-03,,202.7,High,Wyoming
+CASE-00926,CLT-0176,Real Estate,Unleash Mission-Critical E-Business,Bruce Johnson,Closed - Lost,Very High,2023-01-12,2023-05-16,190.9,Urgent,Rhode Island
+CASE-00927,CLT-0182,Family Law,E-Enable Bricks-And-Clicks Experiences,Michelle Graves,Closed - Won,Very High,2024-09-13,2025-03-26,335.7,Low,Delaware
+CASE-00928,CLT-0166,Family Law,Optimize Open-Source Metrics,Kevin Anderson,Open,Medium,2023-02-11,,19.0,Urgent,Illinois
+CASE-00929,CLT-0406,Family Law,Iterate Impactful Architectures,Anna Diaz,Closed - Won,Low,2022-10-30,2023-10-19,59.9,Low,Alaska
+CASE-00930,CLT-0325,Employment Law,Drive Compelling Functionalities,Michelle Graves,On Hold,Medium,2024-07-11,,42.8,Normal,Texas
+CASE-00931,CLT-0308,Employment Law,Transform Synergistic Eyeballs,Margaret Hall,Closed - Won,Medium,2023-01-20,2024-08-31,114.2,Normal,Hawaii
+CASE-00932,CLT-0155,Real Estate,Redefine Frictionless Infrastructures,Mary Pittman,Closed - Won,Low,2022-01-30,2023-03-08,165.6,Low,South Dakota
+CASE-00933,CLT-0211,Real Estate,Mesh Innovative E-Commerce,Nicole Wilson,Closed - Settled,Very High,2024-10-19,2026-02-27,669.4,Urgent,Arkansas
+CASE-00934,CLT-0059,Litigation,Embrace Granular Content,Bethany Miller,On Hold,High,2024-12-07,,228.5,Normal,California
+CASE-00935,CLT-0433,Family Law,Implement Open-Source Platforms,Anna Diaz,Closed - Won,High,2022-11-30,2024-01-24,326.2,Low,New Mexico
+CASE-00936,CLT-0333,Corporate Law,Implement User-Centric Roi,Chad Adams,Closed - Lost,Low,2022-06-29,2022-11-12,187.2,Low,Minnesota
+CASE-00937,CLT-0325,Employment Law,Deliver Extensible Networks,Mary Pittman,Closed - Settled,Low,2024-10-13,2026-08-12,120.4,Low,Georgia
+CASE-00938,CLT-0115,Employment Law,Incubate Real-Time Bandwidth,Victoria Holloway,On Hold,Medium,2023-08-17,,123.6,Normal,New York
+CASE-00939,CLT-0496,Employment Law,Aggregate Visionary Partnerships,Anna Diaz,On Hold,High,2024-08-19,,456.3,Urgent,Arizona
+CASE-00940,CLT-0260,Real Estate,Scale Granular Mindshare,Jesse Brown,On Hold,Medium,2022-01-16,,265.7,High,Virginia
+CASE-00941,CLT-0003,Employment Law,Harness Rich Deliverables,Adrienne Small,Closed - Lost,Medium,2023-09-22,2024-12-19,19.4,Normal,Arizona
+CASE-00942,CLT-0172,Litigation,Deliver Back-End Bandwidth,Michelle Graves,Closed - Lost,High,2024-02-06,2025-08-20,496.6,Normal,Nevada
+CASE-00943,CLT-0425,Corporate Law,Unleash Cutting-Edge Experiences,Michelle Graves,Open,Very High,2024-03-12,,366.1,Urgent,Mississippi
+CASE-00944,CLT-0224,Litigation,Extend Viral E-Commerce,Christine Ford,Closed - Won,Medium,2022-12-22,2023-12-12,217.4,Normal,Arkansas
+CASE-00945,CLT-0432,Family Law,Envisioneer Value-Added Models,Jesse Brown,Open,Very High,2024-10-29,,676.4,Normal,Minnesota
+CASE-00946,CLT-0014,Employment Law,Implement Distributed Methodologies,Mercedes Goodwin,Open,Low,2023-10-23,,129.5,Normal,Arkansas
+CASE-00947,CLT-0293,Employment Law,Optimize One-To-One Interfaces,Mercedes Goodwin,Closed - Settled,Low,2022-02-26,2023-10-05,151.0,Normal,Hawaii
+CASE-00948,CLT-0123,Family Law,Optimize Granular Initiatives,Debra Williams,Closed - Settled,Medium,2024-07-18,2025-08-18,99.6,Normal,Wisconsin
+CASE-00949,CLT-0141,Corporate Law,Aggregate Extensible Infrastructures,George Cook,Closed - Lost,Low,2024-02-14,2026-01-19,129.2,Low,Kansas
+CASE-00950,CLT-0055,Litigation,Incubate World-Class Info-Mediaries,Todd Kramer,Closed - Won,Low,2022-08-16,2024-05-17,59.8,Normal,Maine
+CASE-00951,CLT-0468,Litigation,Extend Out-Of-The-Box E-Commerce,Stephanie Sandoval,Open,High,2022-07-10,,72.8,Low,Nevada
+CASE-00952,CLT-0108,Family Law,Unleash Out-Of-The-Box Partnerships,Anna Diaz,Open,Low,2024-04-27,,81.3,High,North Dakota
+CASE-00953,CLT-0006,Litigation,Scale End-To-End Convergence,Michelle Graves,Closed - Lost,High,2024-07-12,2025-02-11,324.8,Low,Nebraska
+CASE-00954,CLT-0248,Intellectual Property,Unleash Leading-Edge Solutions,Chad Adams,On Hold,High,2022-08-29,,284.6,Normal,Florida
+CASE-00955,CLT-0311,Corporate Law,Harness B2B E-Tailers,Victoria Holloway,Closed - Settled,Medium,2024-12-04,2025-05-07,21.6,Normal,Virginia
+CASE-00956,CLT-0461,Litigation,Deliver Extensible E-Commerce,Mercedes Goodwin,On Hold,Low,2023-03-19,,72.2,Normal,Connecticut
+CASE-00957,CLT-0141,Employment Law,Exploit Cutting-Edge Infrastructures,Margaret Hall,Closed - Settled,High,2022-06-20,2022-11-26,477.8,High,Oklahoma
+CASE-00958,CLT-0263,Employment Law,Iterate Dynamic Eyeballs,Margaret Hall,Closed - Won,Very High,2023-08-26,2025-02-13,230.1,Normal,Idaho
+CASE-00959,CLT-0299,Intellectual Property,Cultivate Viral Roi,Todd Kramer,On Hold,Low,2023-07-30,,41.5,Normal,Massachusetts
+CASE-00960,CLT-0306,Family Law,Orchestrate Magnetic E-Tailers,Jesse Brown,Closed - Won,Very High,2024-09-26,2026-01-25,660.1,Low,Connecticut
+CASE-00961,CLT-0192,Family Law,Leverage Impactful Markets,Peter Zavala,Closed - Won,High,2024-02-24,2025-10-26,238.5,Low,Missouri
+CASE-00962,CLT-0151,Intellectual Property,Synthesize Rich Methodologies,Mary Pittman,Open,Very High,2024-11-13,,307.7,Low,Missouri
+CASE-00963,CLT-0220,Litigation,Re-Intermediate B2B Users,Nicole Wilson,Open,High,2022-08-23,,141.5,Normal,Vermont
+CASE-00964,CLT-0005,Real Estate,Redefine Magnetic E-Business,Mercedes Goodwin,Closed - Won,Low,2024-02-01,2025-01-17,146.2,Normal,Minnesota
+CASE-00965,CLT-0288,Corporate Law,Scale 24/7 Deliverables,Stephanie Sandoval,Closed - Settled,Medium,2024-08-11,2025-08-05,95.8,Normal,Montana
+CASE-00966,CLT-0367,Intellectual Property,Enhance Visionary Action-Items,Peter Zavala,Open,High,2024-12-15,,297.6,Urgent,Arkansas
+CASE-00967,CLT-0101,Corporate Law,Utilize Visionary Synergies,Kim Moore,Closed - Won,Medium,2024-06-10,2025-06-02,157.1,High,Iowa
+CASE-00968,CLT-0088,Intellectual Property,Leverage Synergistic E-Commerce,Kevin Anderson,Open,Very High,2024-05-12,,489.3,Normal,West Virginia
+CASE-00969,CLT-0467,Employment Law,Harness One-To-One Web Services,Todd Kramer,Open,Low,2022-02-13,,34.9,Urgent,Louisiana
+CASE-00970,CLT-0173,Family Law,E-Enable End-To-End E-Commerce,Mercedes Goodwin,On Hold,Low,2022-03-17,,23.2,Low,Oregon
+CASE-00971,CLT-0386,Real Estate,Iterate Turn-Key Content,Stephanie Sandoval,Closed - Settled,High,2024-04-30,2025-03-07,62.9,High,Oregon
+CASE-00972,CLT-0357,Employment Law,Redefine Strategic Mindshare,Kim Moore,Closed - Settled,High,2024-10-08,2025-12-14,428.1,Low,Florida
+CASE-00973,CLT-0015,Litigation,Drive End-To-End Infrastructures,Adrienne Small,On Hold,Low,2024-02-05,,166.8,Normal,Tennessee
+CASE-00974,CLT-0116,Litigation,Target Integrated Networks,Peter Zavala,On Hold,Very High,2022-08-04,,185.3,High,Alabama
+CASE-00975,CLT-0133,Corporate Law,Implement Synergistic Platforms,Christine Ford,On Hold,Low,2022-01-11,,19.1,High,New Hampshire
+CASE-00976,CLT-0139,Family Law,Integrate Transparent Interfaces,Bruce Johnson,Open,Very High,2022-06-03,,742.9,Urgent,Maryland
+CASE-00977,CLT-0386,Intellectual Property,Enhance Robust Applications,Anna Diaz,Open,Medium,2022-09-03,,196.5,Low,Mississippi
+CASE-00978,CLT-0339,Employment Law,Enable Killer Action-Items,Jesse Brown,Closed - Won,Very High,2024-12-04,2026-08-17,284.7,Urgent,Florida
+CASE-00979,CLT-0365,Corporate Law,Strategize Scalable Interfaces,Nicole Wilson,Open,High,2023-04-08,,290.3,Normal,South Dakota
+CASE-00980,CLT-0031,Litigation,Extend 24/365 E-Services,Mercedes Goodwin,Closed - Settled,Very High,2023-02-26,2023-06-12,549.6,Urgent,Washington
+CASE-00981,CLT-0175,Litigation,Revolutionize Cross-Platform Content,Michelle Graves,Open,Low,2024-02-28,,154.7,High,Washington
+CASE-00982,CLT-0435,Intellectual Property,Mesh Real-Time Channels,Christine Ford,Closed - Settled,Medium,2023-10-01,2025-09-01,275.5,Normal,Mississippi
+CASE-00983,CLT-0400,Employment Law,Streamline Cross-Media Channels,Margaret Hall,Closed - Won,Medium,2024-01-15,2025-05-22,34.6,Urgent,Connecticut
+CASE-00984,CLT-0076,Employment Law,Embrace Front-End Roi,Christine Ford,Closed - Settled,Low,2022-12-03,2024-08-15,151.6,Normal,Oklahoma
+CASE-00985,CLT-0137,Corporate Law,Whiteboard Leading-Edge E-Tailers,Kim Moore,On Hold,Medium,2022-02-03,,203.6,Urgent,New Hampshire
+CASE-00986,CLT-0182,Employment Law,Syndicate Viral Partnerships,Margaret Hall,Open,Low,2023-12-22,,38.6,Urgent,Nebraska
+CASE-00987,CLT-0190,Corporate Law,Aggregate Frictionless Niches,Adrienne Small,Closed - Won,High,2024-11-06,2026-03-02,333.1,Urgent,Texas
+CASE-00988,CLT-0091,Intellectual Property,Expedite Bleeding-Edge E-Tailers,Jesse Brown,Open,Very High,2023-02-02,,442.5,Urgent,Wisconsin
+CASE-00989,CLT-0331,Litigation,Transition B2B Portals,Christine Ford,Closed - Won,Low,2024-11-28,2026-11-25,51.7,Low,Nevada
+CASE-00990,CLT-0273,Corporate Law,Transform Dynamic Content,Jesse Brown,Closed - Settled,Low,2022-03-15,2022-12-14,53.0,Urgent,Tennessee
+CASE-00991,CLT-0254,Litigation,Scale Interactive Relationships,Bruce Johnson,Closed - Won,High,2024-03-13,2024-11-23,398.2,High,Michigan
+CASE-00992,CLT-0049,Litigation,Evolve Back-End Communities,Mary Pittman,Closed - Settled,Low,2023-08-13,2024-07-02,182.5,Urgent,Iowa
+CASE-00993,CLT-0088,Real Estate,Incentivize Wireless Partnerships,Peter Zavala,On Hold,Medium,2023-09-18,,62.5,High,New Mexico
+CASE-00994,CLT-0342,Employment Law,Mesh Granular Convergence,Anna Diaz,Open,Low,2024-07-21,,73.5,Normal,Massachusetts
+CASE-00995,CLT-0348,Corporate Law,Aggregate One-To-One E-Commerce,Chad Adams,On Hold,Medium,2023-06-25,,115.4,Urgent,Washington
+CASE-00996,CLT-0057,Corporate Law,Transition Front-End Action-Items,Mercedes Goodwin,Closed - Won,Very High,2022-01-03,2022-10-13,471.1,High,Missouri
+CASE-00997,CLT-0397,Corporate Law,Architect Out-Of-The-Box Methodologies,Christine Ford,Closed - Won,Medium,2023-04-13,2023-10-31,101.8,High,Minnesota
+CASE-00998,CLT-0340,Employment Law,Syndicate Best-Of-Breed Users,Jesse Brown,Closed - Won,High,2024-07-15,2025-08-08,198.0,Low,Maine
+CASE-00999,CLT-0058,Real Estate,Seize Back-End Content,Mary Pittman,Closed - Won,Very High,2023-12-24,2024-12-29,593.4,Low,Oregon
+CASE-01000,CLT-0338,Litigation,Extend Turn-Key Applications,Nicole Wilson,On Hold,Medium,2022-10-30,,156.9,Normal,Maryland
+CASE-01001,CLT-0472,Employment Law,Matrix Revolutionary Functionalities,Christine Ford,Closed - Won,Medium,2024-06-01,2024-09-30,290.2,Urgent,New York
+CASE-01002,CLT-0455,Real Estate,Maximize World-Class Web Services,Stephanie Sandoval,Open,High,2024-12-15,,304.8,High,Indiana
+CASE-01003,CLT-0428,Intellectual Property,Expedite User-Centric Networks,Christine Ford,Open,High,2023-09-26,,230.9,Urgent,Connecticut
+CASE-01004,CLT-0256,Family Law,Target Ubiquitous Technologies,George Cook,Open,Low,2023-12-12,,98.6,Normal,New Jersey
+CASE-01005,CLT-0156,Employment Law,Morph Customized Niches,Todd Kramer,On Hold,Medium,2024-12-07,,33.4,High,Kentucky
+CASE-01006,CLT-0423,Intellectual Property,Revolutionize Granular E-Markets,Christine Ford,Closed - Won,High,2022-02-01,2022-10-11,50.3,High,Iowa
+CASE-01007,CLT-0026,Real Estate,Integrate Open-Source Initiatives,George Cook,Closed - Won,Low,2022-01-11,2023-12-18,76.5,High,Arkansas
+CASE-01008,CLT-0489,Corporate Law,Generate Rich Technologies,Jesse Brown,Closed - Settled,Medium,2024-10-25,2026-06-21,55.7,Normal,Arizona
+CASE-01009,CLT-0113,Corporate Law,Target Cross-Media Networks,Kim Moore,Closed - Settled,High,2024-06-03,2024-09-23,468.1,Normal,Utah
+CASE-01010,CLT-0472,Real Estate,Expedite One-To-One Communities,Chad Adams,Closed - Won,High,2024-03-02,2024-07-10,172.6,Urgent,Wyoming
+CASE-01011,CLT-0129,Litigation,Deliver Granular Synergies,Anna Diaz,Closed - Lost,Medium,2023-10-23,2024-04-12,173.0,High,Idaho
+CASE-01012,CLT-0280,Litigation,Scale Synergistic E-Services,Stephanie Sandoval,Open,Very High,2023-09-17,,634.6,Urgent,Indiana
+CASE-01013,CLT-0356,Real Estate,Seize E-Business E-Markets,Mary Pittman,Open,Very High,2022-07-16,,750.5,High,Colorado
+CASE-01014,CLT-0493,Employment Law,Orchestrate Ubiquitous Methodologies,Bethany Miller,Closed - Won,Very High,2024-08-17,2026-01-06,61.0,Low,Arkansas
+CASE-01015,CLT-0315,Real Estate,Engage Transparent Mindshare,Debra Williams,Open,Medium,2024-05-12,,180.4,High,Texas
+CASE-01016,CLT-0028,Employment Law,Syndicate Revolutionary E-Business,George Cook,Closed - Settled,High,2022-09-18,2024-05-19,216.4,Low,Tennessee
+CASE-01017,CLT-0430,Corporate Law,Matrix Granular E-Tailers,Peter Zavala,Closed - Lost,Very High,2024-08-05,2026-02-16,81.6,Low,Tennessee
+CASE-01018,CLT-0354,Real Estate,Evolve Sticky Networks,Adrienne Small,Closed - Settled,Very High,2023-11-14,2024-10-06,132.3,Low,West Virginia
+CASE-01019,CLT-0070,Litigation,Reinvent Intuitive Bandwidth,George Cook,Closed - Won,Very High,2023-02-24,2024-10-21,268.7,High,Massachusetts
+CASE-01020,CLT-0059,Corporate Law,Engineer Bleeding-Edge Initiatives,Mercedes Goodwin,Closed - Lost,Medium,2022-01-14,2023-11-13,58.6,Low,Alaska
+CASE-01021,CLT-0054,Employment Law,Re-Contextualize Wireless Mindshare,Mercedes Goodwin,Open,Medium,2024-11-30,,252.3,Urgent,Illinois
+CASE-01022,CLT-0154,Employment Law,Seize Customized Supply-Chains,Kim Moore,Open,Low,2024-03-11,,196.7,Normal,Georgia
+CASE-01023,CLT-0440,Family Law,Visualize Innovative Channels,Chad Adams,Closed - Lost,Very High,2023-06-18,2025-06-14,133.6,Normal,Pennsylvania
+CASE-01024,CLT-0088,Intellectual Property,Implement B2C Eyeballs,Victoria Holloway,Open,Medium,2022-02-14,,72.1,Urgent,Arkansas
+CASE-01025,CLT-0492,Intellectual Property,Unleash Innovative Applications,Kim Moore,Open,Low,2023-08-17,,79.8,High,Alabama
+CASE-01026,CLT-0214,Employment Law,Whiteboard Mission-Critical Communities,George Cook,Closed - Won,Very High,2024-03-12,2024-07-29,61.3,Urgent,Rhode Island
+CASE-01027,CLT-0018,Family Law,Empower Bleeding-Edge E-Business,Chad Adams,Closed - Settled,High,2022-09-04,2022-10-15,236.1,High,Colorado
+CASE-01028,CLT-0005,Litigation,E-Enable Dynamic Solutions,Nicole Wilson,Closed - Won,High,2022-10-13,2024-02-24,262.8,Normal,Nebraska
+CASE-01029,CLT-0263,Corporate Law,Synthesize B2C Initiatives,Bruce Johnson,On Hold,Very High,2023-12-16,,538.5,High,Louisiana
+CASE-01030,CLT-0402,Family Law,Embrace Revolutionary Convergence,Todd Kramer,Closed - Won,High,2023-11-26,2024-05-17,463.7,Low,North Dakota
+CASE-01031,CLT-0295,Family Law,Seize Web-Enabled Relationships,Mary Pittman,Closed - Won,Medium,2024-09-17,2026-02-12,236.0,High,Maine
+CASE-01032,CLT-0300,Intellectual Property,Seize Granular Systems,Stephanie Sandoval,Closed - Settled,High,2022-09-23,2024-06-16,57.1,Low,Maryland
+CASE-01033,CLT-0256,Family Law,Embrace Best-Of-Breed Paradigms,Kim Moore,Open,Low,2022-11-22,,71.5,Normal,Louisiana
+CASE-01034,CLT-0373,Employment Law,Re-Contextualize Impactful Paradigms,Anna Diaz,Open,Medium,2023-04-30,,277.9,Low,Michigan
+CASE-01035,CLT-0227,Real Estate,Monetize Revolutionary Experiences,Chad Adams,Open,Low,2023-05-28,,129.9,Low,Nebraska
+CASE-01036,CLT-0069,Family Law,Grow Interactive Channels,Michelle Graves,Closed - Won,Very High,2022-12-23,2024-04-26,462.9,Normal,South Dakota
+CASE-01037,CLT-0116,Litigation,Target Wireless Convergence,Bruce Johnson,Closed - Won,High,2023-06-02,2025-05-27,231.2,Normal,Pennsylvania
+CASE-01038,CLT-0105,Corporate Law,Empower One-To-One Solutions,George Cook,Closed - Settled,Low,2022-06-26,2024-04-30,179.7,High,Oregon
+CASE-01039,CLT-0095,Family Law,Envisioneer Dot-Com E-Tailers,Mary Pittman,Closed - Settled,High,2024-04-15,2024-07-27,260.7,Normal,Rhode Island
+CASE-01040,CLT-0411,Corporate Law,Expedite Innovative Web-Readiness,Bethany Miller,Closed - Won,Medium,2024-08-28,2025-09-27,136.8,Urgent,Arizona
+CASE-01041,CLT-0052,Corporate Law,Generate Revolutionary Initiatives,Kim Moore,Closed - Settled,High,2022-05-26,2022-11-02,134.5,High,Maryland
+CASE-01042,CLT-0473,Real Estate,Monetize Holistic Methodologies,Stephanie Sandoval,Open,High,2022-02-16,,359.1,Low,Nebraska
+CASE-01043,CLT-0274,Intellectual Property,Whiteboard Bricks-And-Clicks Channels,Debra Williams,On Hold,Low,2022-11-20,,172.1,High,Arizona
+CASE-01044,CLT-0299,Employment Law,Morph Dynamic Channels,Jesse Brown,Closed - Settled,Low,2024-03-28,2025-11-07,134.1,Low,New Hampshire
+CASE-01045,CLT-0455,Corporate Law,Embrace Mission-Critical Vortals,George Cook,Closed - Won,High,2023-11-24,2024-07-16,122.0,High,Texas
+CASE-01046,CLT-0413,Intellectual Property,Evolve Wireless E-Markets,Chad Adams,Open,Low,2022-05-08,,143.6,Low,Utah
+CASE-01047,CLT-0307,Family Law,Transform Clicks-And-Mortar Synergies,Chad Adams,On Hold,Very High,2023-12-10,,746.3,Urgent,South Carolina
+CASE-01048,CLT-0054,Corporate Law,Deliver Proactive Methodologies,Kim Moore,Open,Low,2022-09-23,,106.4,High,Minnesota
+CASE-01049,CLT-0477,Corporate Law,Empower Ubiquitous Content,Mercedes Goodwin,Closed - Won,Low,2024-06-02,2025-02-20,157.0,Normal,Vermont
+CASE-01050,CLT-0283,Employment Law,Engineer Customized Partnerships,Adrienne Small,Closed - Settled,Low,2024-12-30,2026-02-21,83.6,Urgent,Montana
+CASE-01051,CLT-0060,Employment Law,Scale Bleeding-Edge Metrics,Christine Ford,Closed - Won,Medium,2022-09-14,2023-12-25,270.7,High,Missouri
+CASE-01052,CLT-0471,Corporate Law,Brand E-Business Experiences,Debra Williams,Open,Very High,2023-12-22,,216.3,Low,Florida
+CASE-01053,CLT-0411,Corporate Law,Reinvent B2C Info-Mediaries,Debra Williams,Closed - Won,Low,2023-04-11,2024-11-10,164.4,Low,Kentucky
+CASE-01054,CLT-0145,Corporate Law,Productize Cutting-Edge Users,Kevin Anderson,Open,Medium,2022-04-27,,114.7,Normal,Oklahoma
+CASE-01055,CLT-0246,Family Law,Strategize Interactive Action-Items,Christine Ford,Open,Very High,2023-08-22,,539.0,Low,Minnesota
+CASE-01056,CLT-0254,Family Law,Innovate Interactive Systems,Nicole Wilson,On Hold,Medium,2023-05-28,,270.8,Normal,Oklahoma
+CASE-01057,CLT-0445,Family Law,Utilize Synergistic E-Markets,Debra Williams,Closed - Settled,High,2024-06-27,2025-08-06,275.3,High,Alabama
+CASE-01058,CLT-0028,Real Estate,Reinvent Synergistic Roi,Anna Diaz,Closed - Settled,Low,2023-10-16,2025-04-13,144.0,Urgent,Idaho
+CASE-01059,CLT-0431,Intellectual Property,Optimize Integrated Roi,Debra Williams,Open,Medium,2023-07-27,,101.9,Normal,Connecticut
+CASE-01060,CLT-0121,Family Law,Disintermediate Extensible Web-Readiness,Bethany Miller,Closed - Won,Low,2022-09-09,2023-03-03,133.5,Urgent,Colorado
+CASE-01061,CLT-0139,Real Estate,Empower Transparent Paradigms,Michelle Graves,Open,Low,2022-08-22,,83.0,Low,Washington
+CASE-01062,CLT-0254,Corporate Law,Productize Interactive Solutions,Stephanie Sandoval,Open,Very High,2022-05-03,,332.3,Low,New Mexico
+CASE-01063,CLT-0338,Employment Law,Extend Global Eyeballs,Victoria Holloway,Open,Medium,2023-04-05,,29.9,High,Michigan
+CASE-01064,CLT-0466,Intellectual Property,E-Enable Value-Added Networks,Kevin Anderson,Closed - Won,Low,2022-03-06,2023-03-27,185.3,High,Louisiana
+CASE-01065,CLT-0444,Employment Law,Incubate Killer Content,Adrienne Small,Closed - Lost,Very High,2023-03-20,2024-04-02,653.6,Urgent,South Dakota
+CASE-01066,CLT-0218,Intellectual Property,Enable Impactful Roi,Michelle Graves,On Hold,Very High,2023-08-12,,624.4,High,Texas
+CASE-01067,CLT-0382,Litigation,Synthesize End-To-End Action-Items,George Cook,On Hold,Very High,2022-11-29,,729.9,High,Montana
+CASE-01068,CLT-0395,Intellectual Property,Utilize Best-Of-Breed Web Services,Todd Kramer,Open,Medium,2023-07-16,,111.2,Urgent,Illinois
+CASE-01069,CLT-0338,Real Estate,Orchestrate Best-Of-Breed Functionalitie,Chad Adams,Closed - Settled,High,2022-03-21,2023-04-25,30.9,High,South Carolina
+CASE-01070,CLT-0237,Corporate Law,Mesh Turn-Key Relationships,Bethany Miller,Closed - Lost,Very High,2023-10-20,2024-05-20,46.7,Low,Colorado
+CASE-01071,CLT-0210,Corporate Law,Drive Magnetic Web Services,Michelle Graves,Closed - Won,Medium,2024-01-05,2025-08-26,282.6,High,Illinois
+CASE-01072,CLT-0093,Real Estate,Whiteboard Synergistic Users,Jesse Brown,On Hold,Very High,2023-10-06,,237.3,Urgent,New Mexico
+CASE-01073,CLT-0076,Intellectual Property,Enable Dot-Com Markets,Adrienne Small,Open,Medium,2022-09-18,,81.3,Low,Washington
+CASE-01074,CLT-0022,Intellectual Property,Envisioneer Customized Systems,Debra Williams,Closed - Settled,High,2023-01-13,2024-05-07,53.9,High,New York
+CASE-01075,CLT-0277,Family Law,Strategize Bricks-And-Clicks Communities,Adrienne Small,Open,High,2023-06-12,,310.3,High,New Mexico
+CASE-01076,CLT-0058,Intellectual Property,Drive Cross-Media E-Markets,Peter Zavala,Open,Very High,2022-08-12,,220.1,High,New Hampshire
+CASE-01077,CLT-0037,Family Law,Implement Collaborative Experiences,Anna Diaz,Closed - Lost,Very High,2024-01-31,2026-01-27,705.6,Normal,Alabama
+CASE-01078,CLT-0500,Employment Law,Re-Intermediate Granular Web Services,Nicole Wilson,Closed - Won,High,2022-02-20,2023-03-25,248.6,High,North Carolina
+CASE-01079,CLT-0149,Litigation,Repurpose Dynamic Content,Michelle Graves,Open,Low,2022-03-05,,14.9,Normal,Colorado
+CASE-01080,CLT-0482,Litigation,Transition Next-Generation Deliverables,Stephanie Sandoval,Closed - Won,High,2023-10-04,2025-04-06,419.6,Low,Georgia
+CASE-01081,CLT-0490,Corporate Law,Utilize 24/365 Infrastructures,Debra Williams,Closed - Won,Low,2022-11-04,2024-09-28,117.4,Urgent,Colorado
+CASE-01082,CLT-0311,Employment Law,Transform Clicks-And-Mortar Infrastructu,Mary Pittman,Closed - Lost,Low,2022-09-06,2024-03-29,108.9,High,North Carolina
+CASE-01083,CLT-0467,Litigation,Embrace Clicks-And-Mortar Experiences,Kevin Anderson,Open,High,2023-07-06,,140.5,High,Hawaii
+CASE-01084,CLT-0228,Family Law,Integrate Mission-Critical Vortals,Anna Diaz,Closed - Won,Medium,2023-04-18,2023-09-13,118.1,High,Arkansas
+CASE-01085,CLT-0335,Employment Law,Brand User-Centric Users,Chad Adams,Open,High,2024-11-01,,134.4,Urgent,Iowa
+CASE-01086,CLT-0398,Employment Law,Synergize World-Class Users,Michelle Graves,Closed - Settled,Medium,2023-04-16,2023-09-21,204.8,High,South Dakota
+CASE-01087,CLT-0210,Employment Law,Benchmark Ubiquitous Networks,Mary Pittman,Closed - Won,Low,2023-08-11,2024-01-08,196.8,Urgent,California
+CASE-01088,CLT-0008,Litigation,Enhance Cutting-Edge Platforms,Christine Ford,On Hold,Very High,2023-02-10,,358.2,Urgent,Nevada
+CASE-01089,CLT-0427,Employment Law,Incubate Interactive Partnerships,Mercedes Goodwin,Open,Low,2022-07-26,,141.1,Low,Alabama
+CASE-01090,CLT-0463,Employment Law,Mesh 24/7 Systems,Nicole Wilson,Closed - Won,Very High,2022-09-29,2024-04-23,136.9,Normal,Colorado
+CASE-01091,CLT-0303,Intellectual Property,Orchestrate Collaborative Eyeballs,Chad Adams,Open,High,2023-08-24,,76.2,Low,Ohio
+CASE-01092,CLT-0467,Employment Law,Brand Front-End E-Business,Bethany Miller,Closed - Settled,Very High,2022-06-01,2023-06-29,602.9,Urgent,Idaho
+CASE-01093,CLT-0371,Intellectual Property,Integrate Collaborative Schemas,Mary Pittman,Closed - Lost,Medium,2023-08-16,2024-01-30,38.9,Low,New Mexico
+CASE-01094,CLT-0165,Employment Law,Empower Clicks-And-Mortar Experiences,Bruce Johnson,Closed - Settled,Very High,2024-01-28,2025-06-05,426.6,High,Kansas
+CASE-01095,CLT-0175,Corporate Law,Expedite Global Roi,Michelle Graves,Open,Very High,2022-07-18,,433.4,Urgent,Arizona
+CASE-01096,CLT-0489,Litigation,Leverage Sticky E-Services,Adrienne Small,Closed - Won,Medium,2023-08-08,2024-07-29,247.0,Normal,New Jersey
+CASE-01097,CLT-0051,Real Estate,Incubate Holistic Applications,Todd Kramer,Closed - Won,High,2024-05-31,2026-02-08,103.7,High,Florida
+CASE-01098,CLT-0148,Real Estate,Enhance Proactive Relationships,Chad Adams,Closed - Won,Medium,2023-07-15,2024-03-30,229.7,Normal,Oregon
+CASE-01099,CLT-0283,Intellectual Property,Synergize Scalable Action-Items,Bruce Johnson,Open,Medium,2023-07-25,,22.8,Low,New Hampshire
+CASE-01100,CLT-0190,Litigation,Facilitate Rich Solutions,Todd Kramer,Open,Low,2023-02-04,,188.9,Urgent,Tennessee
+CASE-01101,CLT-0471,Corporate Law,Architect E-Business Eyeballs,Christine Ford,Closed - Won,High,2024-06-30,2025-11-06,236.1,Urgent,Nevada
+CASE-01102,CLT-0143,Family Law,Enhance Collaborative E-Commerce,Christine Ford,Open,Medium,2024-10-07,,291.0,Low,Minnesota
+CASE-01103,CLT-0260,Real Estate,Innovate Enterprise Paradigms,Jesse Brown,Closed - Settled,Medium,2023-04-01,2024-03-30,144.2,Low,South Dakota
+CASE-01104,CLT-0222,Corporate Law,Benchmark Transparent E-Business,Mary Pittman,On Hold,Low,2023-10-07,,70.3,Low,New Mexico
+CASE-01105,CLT-0447,Litigation,Re-Contextualize B2B Experiences,Margaret Hall,Open,Very High,2022-01-17,,241.6,Normal,Michigan
+CASE-01106,CLT-0068,Litigation,Maximize World-Class Portals,Peter Zavala,Closed - Lost,High,2024-09-19,2026-03-11,476.6,Normal,Louisiana
+CASE-01107,CLT-0364,Litigation,Maximize Virtual Vortals,Adrienne Small,Closed - Won,Medium,2022-01-07,2023-06-23,134.2,High,Oregon
+CASE-01108,CLT-0248,Intellectual Property,Scale Holistic E-Tailers,Bruce Johnson,Closed - Settled,High,2024-02-18,2024-11-14,442.0,Normal,Oregon
+CASE-01109,CLT-0307,Real Estate,Facilitate Frictionless Networks,Victoria Holloway,Closed - Settled,Very High,2023-08-22,2025-02-03,405.5,Low,Rhode Island
+CASE-01110,CLT-0215,Employment Law,Facilitate Compelling E-Markets,Kevin Anderson,Open,High,2023-03-25,,142.5,Urgent,Louisiana
+CASE-01111,CLT-0339,Corporate Law,Unleash Back-End Relationships,Nicole Wilson,Open,High,2022-08-26,,356.1,Normal,Tennessee
+CASE-01112,CLT-0352,Litigation,Target Proactive Methodologies,Mercedes Goodwin,Closed - Lost,Very High,2024-09-17,2026-03-01,261.1,Normal,Indiana
+CASE-01113,CLT-0134,Family Law,Grow Cutting-Edge Supply-Chains,Kevin Anderson,Open,High,2024-04-17,,220.3,Urgent,Alaska
+CASE-01114,CLT-0249,Family Law,Disintermediate Virtual Markets,Debra Williams,Closed - Won,High,2024-05-20,2024-08-13,186.4,Low,Louisiana
+CASE-01115,CLT-0275,Litigation,Revolutionize Proactive Paradigms,Christine Ford,Closed - Won,Medium,2023-09-24,2024-06-06,285.1,High,Florida
+CASE-01116,CLT-0411,Employment Law,Generate Extensible Bandwidth,Peter Zavala,Closed - Settled,Low,2022-09-22,2022-11-11,158.3,High,North Dakota
+CASE-01117,CLT-0336,Corporate Law,E-Enable E-Business Channels,Mary Pittman,Closed - Lost,Low,2023-12-24,2025-08-11,50.0,Normal,Massachusetts
+CASE-01118,CLT-0149,Litigation,Orchestrate Global Roi,Nicole Wilson,Closed - Lost,Medium,2022-11-18,2024-01-27,109.5,Normal,North Carolina
+CASE-01119,CLT-0433,Corporate Law,Engineer Best-Of-Breed Convergence,Mary Pittman,On Hold,Low,2023-05-25,,29.5,Urgent,Minnesota
+CASE-01120,CLT-0155,Corporate Law,Unleash Enterprise Markets,Debra Williams,Open,High,2024-09-20,,325.0,Normal,Arkansas
+CASE-01121,CLT-0417,Employment Law,Orchestrate Clicks-And-Mortar Partnershi,Stephanie Sandoval,Open,Low,2022-03-11,,34.9,High,New Mexico
+CASE-01122,CLT-0011,Corporate Law,Disintermediate Back-End Roi,Victoria Holloway,Open,Very High,2022-06-23,,499.7,Normal,New Jersey
+CASE-01123,CLT-0426,Intellectual Property,Innovate Viral Action-Items,Todd Kramer,Closed - Settled,Medium,2022-07-15,2023-09-18,238.7,Urgent,Arkansas
+CASE-01124,CLT-0235,Litigation,Disintermediate User-Centric Content,Christine Ford,Closed - Settled,High,2024-11-15,2025-10-20,150.5,Urgent,Arkansas
+CASE-01125,CLT-0114,Employment Law,Deliver Holistic Channels,Victoria Holloway,Open,Low,2024-02-11,,62.9,High,Hawaii
+CASE-01126,CLT-0255,Family Law,Unleash Impactful Vortals,Stephanie Sandoval,Closed - Won,Low,2024-12-28,2026-02-22,190.8,Low,Georgia
+CASE-01127,CLT-0204,Litigation,Grow Distributed Info-Mediaries,Bethany Miller,Open,Low,2024-07-15,,80.3,Low,North Carolina
+CASE-01128,CLT-0049,Intellectual Property,Integrate Wireless E-Services,Bruce Johnson,Closed - Won,Low,2023-09-29,2025-08-04,49.5,Urgent,Tennessee
+CASE-01129,CLT-0316,Employment Law,Engineer Collaborative Action-Items,Mary Pittman,Open,Very High,2023-05-27,,589.5,Normal,Montana
+CASE-01130,CLT-0160,Family Law,Engineer User-Centric Niches,Kevin Anderson,Closed - Lost,Very High,2022-05-01,2023-02-13,674.1,Low,Wyoming
+CASE-01131,CLT-0447,Corporate Law,Revolutionize Dynamic Communities,Jesse Brown,Closed - Settled,Very High,2023-10-21,2025-07-25,564.7,Urgent,Missouri
+CASE-01132,CLT-0165,Employment Law,Integrate Value-Added Content,Kim Moore,Closed - Won,Medium,2024-10-20,2026-09-17,161.6,Low,Wisconsin
+CASE-01133,CLT-0066,Corporate Law,Grow 24/365 Solutions,Bruce Johnson,Closed - Won,Very High,2022-08-04,2022-11-21,435.2,Low,Virginia
+CASE-01134,CLT-0020,Employment Law,Unleash Clicks-And-Mortar E-Services,Kim Moore,Open,Low,2022-12-07,,42.4,Urgent,Oklahoma
+CASE-01135,CLT-0205,Corporate Law,Deploy Holistic Mindshare,Todd Kramer,Closed - Settled,Very High,2022-10-14,2024-05-26,129.4,High,Minnesota
+CASE-01136,CLT-0289,Family Law,Enhance User-Centric Bandwidth,Bruce Johnson,Closed - Won,High,2023-07-10,2025-04-29,92.2,Normal,Wisconsin
+CASE-01137,CLT-0237,Litigation,Re-Intermediate Out-Of-The-Box E-Markets,Kevin Anderson,Closed - Won,Very High,2024-01-31,2024-11-13,744.6,Normal,Michigan
+CASE-01138,CLT-0163,Employment Law,Unleash Next-Generation Applications,Bruce Johnson,Closed - Won,Low,2022-12-03,2024-05-01,38.6,Low,Ohio
+CASE-01139,CLT-0356,Corporate Law,Deliver Magnetic Content,Victoria Holloway,Closed - Won,Medium,2022-01-12,2022-08-22,145.7,Low,North Carolina
+CASE-01140,CLT-0035,Real Estate,Repurpose Frictionless Roi,Victoria Holloway,Closed - Settled,Medium,2022-05-06,2024-02-03,266.8,High,Kansas
+CASE-01141,CLT-0146,Employment Law,Integrate Turn-Key Mindshare,Michelle Graves,On Hold,High,2022-01-29,,371.4,High,Delaware
+CASE-01142,CLT-0040,Intellectual Property,Whiteboard Frictionless Channels,George Cook,On Hold,Medium,2024-04-05,,44.3,Normal,Ohio
+CASE-01143,CLT-0065,Intellectual Property,Morph Leading-Edge E-Business,Michelle Graves,Open,Low,2023-07-28,,132.5,Urgent,Connecticut
+CASE-01144,CLT-0495,Family Law,Syndicate Plug-And-Play Relationships,Chad Adams,Closed - Settled,High,2023-11-08,2025-08-05,342.5,Urgent,Hawaii
+CASE-01145,CLT-0111,Corporate Law,Aggregate Killer Architectures,Chad Adams,Open,Medium,2023-03-05,,56.8,Normal,Montana
+CASE-01146,CLT-0040,Corporate Law,Envisioneer Cross-Platform E-Markets,George Cook,On Hold,High,2024-08-31,,268.1,Urgent,Rhode Island
+CASE-01147,CLT-0257,Corporate Law,Matrix Clicks-And-Mortar Systems,Debra Williams,Closed - Settled,High,2024-05-21,2025-05-20,291.1,Urgent,Alaska
+CASE-01148,CLT-0430,Intellectual Property,Re-Intermediate Clicks-And-Mortar E-Serv,Kevin Anderson,Closed - Settled,High,2024-02-29,2025-03-28,277.1,Normal,Louisiana
+CASE-01149,CLT-0365,Litigation,Cultivate Enterprise Deliverables,Anna Diaz,On Hold,High,2022-12-07,,291.2,Urgent,Wisconsin
+CASE-01150,CLT-0334,Real Estate,Integrate Open-Source Synergies,Bruce Johnson,Closed - Settled,Very High,2023-05-29,2025-01-19,59.2,High,Kentucky
+CASE-01151,CLT-0110,Intellectual Property,Re-Contextualize Strategic Convergence,Victoria Holloway,Closed - Lost,Very High,2024-08-12,2025-08-31,706.0,Normal,New York
+CASE-01152,CLT-0227,Real Estate,Streamline Cross-Media Bandwidth,Mary Pittman,Closed - Won,Medium,2024-02-23,2024-04-03,70.5,High,Illinois
+CASE-01153,CLT-0469,Real Estate,E-Enable E-Business Systems,Mary Pittman,Open,High,2023-11-04,,462.7,High,Hawaii
+CASE-01154,CLT-0204,Corporate Law,Disintermediate Open-Source E-Tailers,Jesse Brown,Closed - Settled,Very High,2022-03-10,2024-01-26,248.4,Low,Pennsylvania
+CASE-01155,CLT-0312,Family Law,Evolve Vertical Action-Items,Bethany Miller,On Hold,Very High,2022-03-04,,412.6,Urgent,Oregon
+CASE-01156,CLT-0314,Family Law,Harness Visionary Info-Mediaries,George Cook,Open,Low,2022-08-01,,144.1,Normal,Oklahoma
+CASE-01157,CLT-0029,Employment Law,Embrace End-To-End Experiences,Adrienne Small,Open,Low,2022-09-27,,69.7,High,Kansas
+CASE-01158,CLT-0429,Family Law,E-Enable Rich Users,Kevin Anderson,Closed - Settled,High,2023-02-02,2023-03-21,451.4,Normal,Indiana
+CASE-01159,CLT-0214,Family Law,Utilize Viral Interfaces,Adrienne Small,Closed - Won,Very High,2024-01-21,2025-12-31,89.4,Normal,Alabama
+CASE-01160,CLT-0023,Real Estate,Facilitate B2B Solutions,Chad Adams,Open,Very High,2023-07-01,,191.0,Urgent,Texas
+CASE-01161,CLT-0141,Intellectual Property,Morph Back-End E-Markets,Nicole Wilson,Closed - Settled,High,2022-12-21,2023-01-23,80.9,Urgent,Indiana
+CASE-01162,CLT-0060,Corporate Law,Re-Intermediate Impactful Initiatives,Bruce Johnson,Closed - Settled,Low,2022-06-26,2023-11-12,148.6,Normal,New Mexico
+CASE-01163,CLT-0404,Corporate Law,Visualize Front-End Partnerships,Margaret Hall,Closed - Settled,Medium,2023-10-13,2023-12-02,196.8,Urgent,Wyoming
+CASE-01164,CLT-0158,Family Law,Benchmark Best-Of-Breed Niches,Margaret Hall,On Hold,Medium,2022-06-16,,228.0,Normal,Louisiana
+CASE-01165,CLT-0092,Real Estate,Incubate Seamless Vortals,George Cook,Open,High,2023-09-28,,293.4,Urgent,Oregon
+CASE-01166,CLT-0091,Real Estate,Monetize Innovative Bandwidth,Jesse Brown,Closed - Lost,Medium,2023-04-08,2024-02-11,213.8,High,Maine
+CASE-01167,CLT-0179,Family Law,Enhance Distributed E-Business,Mary Pittman,Closed - Won,High,2022-07-09,2024-03-22,238.6,Normal,Arizona
+CASE-01168,CLT-0080,Intellectual Property,Empower Intuitive Models,Michelle Graves,On Hold,Very High,2022-03-17,,200.1,Urgent,Idaho
+CASE-01169,CLT-0107,Real Estate,Benchmark Compelling Deliverables,Mary Pittman,Closed - Settled,High,2023-12-12,2025-12-09,287.0,High,Vermont
+CASE-01170,CLT-0112,Employment Law,Incentivize Dot-Com Mindshare,Jesse Brown,Closed - Won,High,2022-07-05,2023-03-07,39.9,Low,Kentucky
+CASE-01171,CLT-0072,Employment Law,Empower Vertical Bandwidth,Michelle Graves,Closed - Settled,Very High,2024-11-24,2025-07-02,285.5,Urgent,Alaska
+CASE-01172,CLT-0446,Corporate Law,Engineer Turn-Key E-Tailers,Bruce Johnson,Closed - Won,High,2022-03-11,2022-07-26,225.2,High,Virginia
+CASE-01173,CLT-0468,Real Estate,Optimize Best-Of-Breed Experiences,Todd Kramer,Closed - Settled,Medium,2023-11-21,2024-04-01,61.4,Normal,North Dakota
+CASE-01174,CLT-0304,Intellectual Property,Integrate Strategic Communities,Anna Diaz,Closed - Won,Very High,2022-02-14,2023-12-07,595.5,Urgent,North Carolina
+CASE-01175,CLT-0308,Real Estate,Re-Contextualize Proactive Technologies,Kim Moore,Open,High,2023-05-14,,347.3,High,Nebraska
+CASE-01176,CLT-0391,Intellectual Property,Drive Leading-Edge Relationships,Christine Ford,On Hold,Medium,2022-03-24,,135.0,High,Arkansas
+CASE-01177,CLT-0473,Real Estate,Facilitate Integrated Metrics,Chad Adams,Closed - Settled,Medium,2024-03-31,2024-10-14,290.1,Normal,Georgia
+CASE-01178,CLT-0404,Corporate Law,Whiteboard Cross-Platform Convergence,Peter Zavala,Open,High,2022-10-13,,171.9,Normal,Alaska
+CASE-01179,CLT-0001,Family Law,Deploy Innovative Schemas,George Cook,Closed - Won,Very High,2023-12-10,2024-06-26,192.3,Normal,Minnesota
+CASE-01180,CLT-0440,Litigation,Facilitate B2C Portals,Anna Diaz,Closed - Won,Medium,2023-09-10,2024-04-16,40.7,Normal,Massachusetts
+CASE-01181,CLT-0245,Litigation,Drive Wireless Markets,Nicole Wilson,Closed - Settled,Low,2022-11-12,2023-12-30,29.0,Urgent,Delaware
+CASE-01182,CLT-0426,Employment Law,Harness Sticky Content,Debra Williams,On Hold,Very High,2023-03-12,,619.9,Low,West Virginia
+CASE-01183,CLT-0205,Real Estate,Envisioneer Frictionless Markets,Todd Kramer,Open,Medium,2024-03-04,,248.6,Urgent,Idaho
+CASE-01184,CLT-0343,Family Law,Revolutionize Ubiquitous Web-Readiness,Michelle Graves,Closed - Won,Very High,2024-03-17,2025-04-06,60.4,Normal,North Carolina
+CASE-01185,CLT-0313,Intellectual Property,Scale Real-Time Channels,Stephanie Sandoval,Closed - Won,Low,2023-04-27,2024-05-09,183.8,Normal,Wyoming
+CASE-01186,CLT-0155,Employment Law,Aggregate Strategic Portals,Peter Zavala,Closed - Won,Medium,2022-10-10,2022-12-24,111.8,Normal,Oregon
+CASE-01187,CLT-0199,Family Law,Incentivize End-To-End Content,Kim Moore,Open,High,2024-05-21,,41.5,Urgent,Mississippi
+CASE-01188,CLT-0239,Corporate Law,Iterate Scalable E-Services,Nicole Wilson,Open,Low,2023-01-03,,140.4,Low,Utah
+CASE-01189,CLT-0164,Litigation,Embrace Cross-Media Infrastructures,Michelle Graves,Closed - Lost,Medium,2024-04-08,2024-05-20,159.5,Urgent,Montana
+CASE-01190,CLT-0217,Corporate Law,Leverage Revolutionary Applications,Todd Kramer,Closed - Won,Very High,2022-01-24,2024-01-10,363.0,Low,New Hampshire
+CASE-01191,CLT-0433,Intellectual Property,Visualize Cross-Media Functionalities,Nicole Wilson,Closed - Won,High,2024-07-11,2025-12-07,78.0,Normal,Oregon
+CASE-01192,CLT-0077,Corporate Law,Optimize Integrated Deliverables,Kevin Anderson,Closed - Won,Low,2024-05-18,2025-07-14,190.2,High,Tennessee
+CASE-01193,CLT-0223,Corporate Law,Cultivate Rich Systems,Bethany Miller,Closed - Won,Very High,2023-02-09,2024-11-29,254.1,Low,West Virginia
+CASE-01194,CLT-0130,Employment Law,Seize Customized Communities,Kevin Anderson,Closed - Won,High,2024-09-29,2024-12-19,345.6,Low,Florida
+CASE-01195,CLT-0214,Corporate Law,Mesh World-Class Web Services,Bethany Miller,Open,High,2023-07-02,,179.2,Low,Iowa
+CASE-01196,CLT-0128,Litigation,Architect Dot-Com Metrics,Peter Zavala,Closed - Won,Very High,2022-08-17,2022-10-23,446.6,Normal,Idaho
+CASE-01197,CLT-0177,Employment Law,Envisioneer Scalable Interfaces,Chad Adams,Closed - Settled,High,2022-10-24,2024-02-07,140.9,Urgent,Colorado
+CASE-01198,CLT-0020,Litigation,Empower World-Class Methodologies,Chad Adams,Open,High,2022-03-25,,489.0,Low,Louisiana
+CASE-01199,CLT-0475,Family Law,Leverage Web-Enabled Roi,Todd Kramer,Closed - Won,High,2024-02-22,2024-06-11,225.7,Low,New York
+CASE-01200,CLT-0370,Family Law,Aggregate Distributed Markets,Peter Zavala,On Hold,High,2023-01-12,,422.5,Urgent,Louisiana

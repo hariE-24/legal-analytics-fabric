@@ -1,0 +1,501 @@
+client_id,company_name,industry,company_size,state,joined_date,is_active,churn_date,primary_contact,email,phone,referral_source,annual_revenue_est
+CLT-0001,"Brown, Jones and Phillips",Healthcare,11-50,IA,2022-08-17,0,2023-04-04,Jacqueline Santiago,vrodgers@bauer.biz,509.608.2466,Google Ads,2500000
+CLT-0002,Barnes-Rodriguez,Retail,1-10,FL,2022-07-29,1,,Michelle Martin,hartmanjesus@klein-miller.com,(559)497-6480x7451,Webinar,500000
+CLT-0003,Roberts-Martinez,Healthcare,500+,OR,2022-03-07,0,2022-09-24,David Ashley,matthew62@long-phelps.org,001-869-799-8037x45439,Webinar,50000
+CLT-0004,"Grant, Smith and Ibarra",Manufacturing,500+,NY,2023-02-12,1,,Shelby Johnson,zking@soto.biz,(804)727-4456x5533,Email Campaign,100000
+CLT-0005,"Mccarthy, Young and Palmer",Technology,11-50,KS,2024-07-08,1,,Bryan Jacobs,ucollins@duncan.com,(260)438-5169,Cold Outreach,500000
+CLT-0006,"Hawkins, Clark and Valenzuela",Healthcare,51-200,ME,2023-11-28,1,,Miss Cassandra Cox MD,bryan92@williams-jimenez.info,+1-371-987-0700x518,LinkedIn,50000
+CLT-0007,Hughes and Sons,Finance,500+,FL,2024-02-18,0,2025-07-25,Christine Harrison,ystevens@bridges.org,001-794-941-4685x62960,Referral,50000
+CLT-0008,Herring PLC,Real Estate,1-10,CO,2024-07-29,1,,Robert Brown,pamela92@henderson-taylor.com,7056479052,Webinar,250000
+CLT-0009,Johnson Group,Manufacturing,1-10,KS,2024-01-11,1,,Luis Chapman,tammy77@santos.com,001-914-523-9132x33384,LinkedIn,2500000
+CLT-0010,"Vasquez, Thomas and Torres",Technology,11-50,NC,2023-04-12,1,,Julie Fowler,mccarthyfelicia@mitchell.biz,299-402-6326x20128,Conference,50000
+CLT-0011,"Ponce, Irwin and Keith",Manufacturing,51-200,MN,2024-02-18,1,,Daniel Williamson,fallen@anderson.com,585.929.1930,Google Ads,250000
+CLT-0012,Guzman-Brown,Manufacturing,1-10,IL,2023-12-29,0,2024-08-11,Jonathan Carter,billyfritz@garcia-miller.info,649-249-6475,Webinar,2500000
+CLT-0013,Evans Inc,Healthcare,11-50,AK,2022-12-17,1,,Michaela Foley,vhorn@perez.biz,+1-353-524-1790x0876,Email Campaign,500000
+CLT-0014,Brown-Larson,Manufacturing,500+,TX,2023-07-07,1,,Travis Marquez,glawrence@lopez-graham.info,3639220867,Google Ads,2500000
+CLT-0015,King-Allen,Technology,11-50,NC,2023-10-27,1,,Sandy Cohen,fieldslindsay@sullivan.com,427.311.2675x40898,Conference,50000
+CLT-0016,Stevenson-Ellis,Technology,11-50,VT,2023-10-09,1,,Andrea Higgins,alan55@contreras-smith.info,001-756-710-1041x8733,Webinar,2500000
+CLT-0017,Myers-Kelly,Real Estate,201-500,MP,2023-10-07,0,2024-09-16,Christian Sloan,robertmunoz@martinez-martinez.com,8818649842,Google Ads,250000
+CLT-0018,"Pitts, Love and Roberts",Retail,500+,MH,2022-10-13,1,,Joseph Gonzalez,zwilliams@barker.biz,587.947.4548x18267,Referral,2500000
+CLT-0019,"Thompson, Jones and Hall",Real Estate,51-200,MO,2024-05-27,1,,Lance Floyd,mark33@medina.com,621-917-9314x33328,Google Ads,100000
+CLT-0020,"Dawson, Flores and Quinn",Technology,1-10,AK,2024-11-09,1,,Cory Rose,uramirez@spencer.com,4295166881,Google Ads,2500000
+CLT-0021,"Hayes, Edwards and Miller",Real Estate,500+,MP,2022-11-24,1,,Joyce Pena,galvanlauren@mclaughlin.com,331-803-9517x799,LinkedIn,500000
+CLT-0022,"Spencer, Peterson and Martinez",Real Estate,500+,CT,2024-02-21,1,,Gina Ruiz,hortonshannon@huang-yang.com,(719)253-1702x68676,Referral,1000000
+CLT-0023,Jenkins-Bell,Technology,500+,TX,2022-01-24,1,,Joshua Hodges,ivasquez@fleming.com,444-312-0806x2083,Conference,250000
+CLT-0024,"Mitchell, Hawkins and White",Healthcare,201-500,GU,2023-11-28,0,2024-10-05,Taylor Austin,comptonchristina@gardner.com,(346)422-3965x47804,LinkedIn,2500000
+CLT-0025,"Brown, Harris and Garcia",Healthcare,500+,IA,2023-06-24,1,,Jessica Davis,velazquezjeremy@rodriguez.biz,504-979-8063x441,LinkedIn,2500000
+CLT-0026,Porter-Larsen,Retail,500+,AL,2023-09-04,1,,Gabriel Schwartz,lewisrobert@graves.com,001-334-387-6835x002,Google Ads,100000
+CLT-0027,Jones and Sons,Retail,500+,NV,2024-02-05,1,,Dr. Kenneth Bradford DVM,olewis@richardson-williams.com,455-822-1871x9863,LinkedIn,1000000
+CLT-0028,"Cortez, Bell and Murphy",Technology,51-200,NE,2023-10-26,1,,Mike Davis II,ukane@walsh.com,001-653-977-3034x852,Conference,250000
+CLT-0029,"Lara, Lyons and Guerrero",Retail,1-10,ND,2023-05-06,0,2024-10-26,Shawn Martinez,wukevin@ellison-miller.com,001-222-955-4931x52949,LinkedIn,2500000
+CLT-0030,Hampton-Hopkins,Retail,11-50,ND,2024-09-22,1,,Emily Jenkins,franklinanna@burns.com,439-255-6276x409,Google Ads,2500000
+CLT-0031,Jones-Stewart,Healthcare,51-200,AK,2024-08-31,1,,Mark Schwartz,wilsonmelanie@powell.net,(297)598-8410x442,Webinar,1000000
+CLT-0032,Patel-Bray,Retail,11-50,KS,2024-05-16,1,,Patrick Taylor,xking@mejia-decker.com,564-753-9123x12185,Cold Outreach,250000
+CLT-0033,"Johnson, Gilbert and Henderson",Manufacturing,51-200,OR,2024-03-28,1,,Sophia Lucas,amandaharris@robinson.com,433.711.6295x9877,Email Campaign,1000000
+CLT-0034,"Myers, Dixon and Wall",Technology,51-200,WY,2024-07-13,0,2025-02-03,Alyssa Barker,dale54@baldwin.com,426-655-3416x4420,LinkedIn,1000000
+CLT-0035,"Roberts, Green and Cardenas",Technology,1-10,PA,2023-04-17,1,,Mr. David Calhoun Jr.,ulawrence@bray-cook.com,627.543.1323x751,Cold Outreach,2500000
+CLT-0036,"Thompson, Mathis and Marsh",Technology,51-200,FL,2022-05-01,1,,Julie Clayton,tyler55@holloway.biz,841-847-0745,LinkedIn,1000000
+CLT-0037,Maxwell PLC,Real Estate,11-50,NM,2023-05-03,1,,Crystal Melendez MD,russell68@ray-navarro.info,001-419-916-3847,Webinar,100000
+CLT-0038,Stevens-Smith,Real Estate,201-500,IA,2024-08-26,1,,Lorraine Evans,owensjared@drake.net,917.309.6630x00095,Google Ads,50000
+CLT-0039,"Sullivan, Ortega and Tate",Finance,201-500,CT,2022-07-18,1,,Susan Williams,victorgriffin@burns.com,642.202.0666x71851,Email Campaign,500000
+CLT-0040,"Decker, Nelson and Moore",Manufacturing,1-10,DC,2022-04-21,1,,Jessica Meza,ashleyknapp@lam-torres.biz,629-324-0864x90320,LinkedIn,500000
+CLT-0041,Lowe-Gonzalez,Technology,11-50,NE,2023-11-26,1,,Richard Lester,megan96@tyler.com,480.377.7676,Google Ads,100000
+CLT-0042,Norton LLC,Finance,201-500,OK,2024-07-07,0,2025-01-06,David Arnold,christianmicheal@yang.com,+1-940-291-0890x73751,Google Ads,50000
+CLT-0043,"Ali, Nichols and Barrett",Retail,1-10,FM,2024-06-26,1,,Shawn Peterson,daniel06@watts.com,(436)785-2515x42218,LinkedIn,2500000
+CLT-0044,"Campbell, Padilla and Morris",Healthcare,11-50,TN,2022-01-31,1,,Kathryn Estrada,scottbarrett@pierce.com,+1-711-504-2967,Email Campaign,500000
+CLT-0045,Allen Ltd,Technology,11-50,DC,2024-09-12,0,2025-07-04,Lynn Dixon,mherrera@cook.info,+1-842-765-3921x8804,Email Campaign,50000
+CLT-0046,Watson Group,Real Estate,51-200,CT,2024-03-10,1,,Timothy Erickson,dylanrobertson@price-medina.org,001-334-277-3673,Email Campaign,2500000
+CLT-0047,Miller Inc,Healthcare,1-10,MO,2024-09-23,0,2025-05-22,Raymond Dunn,jerrysanchez@moore.org,9864212934,Webinar,2500000
+CLT-0048,Bell-Baker,Technology,1-10,MN,2022-05-05,1,,Kathy Mcclain,maurice46@burns-hernandez.com,+1-432-873-7760x442,Webinar,500000
+CLT-0049,"Bishop, Clark and Schmidt",Retail,11-50,IN,2024-10-26,1,,Daniel Hopkins,gonzalezjonathan@jacobson-williams.biz,578.930.9891x9067,LinkedIn,1000000
+CLT-0050,Smith Ltd,Technology,500+,WV,2022-06-14,1,,Matthew Kemp,mdalton@james-hernandez.biz,001-804-920-2158x57615,LinkedIn,2500000
+CLT-0051,"Davis, Lee and Thompson",Retail,11-50,VT,2023-04-27,1,,Julie Garcia,uolson@martin.biz,001-591-349-4961,Webinar,1000000
+CLT-0052,Scott and Sons,Real Estate,500+,MT,2022-03-23,1,,Taylor Brown,lmontoya@chapman-richardson.com,001-292-267-1974x267,Webinar,1000000
+CLT-0053,Kirby Ltd,Healthcare,51-200,VT,2023-10-10,1,,Jeremy Gray Jr.,pbryan@mullins.com,9286680581,Google Ads,250000
+CLT-0054,Larson-Mccullough,Finance,201-500,IA,2024-03-21,0,2025-05-15,Joshua Steele,amy72@wright-rodriguez.info,825-950-9470,Referral,50000
+CLT-0055,Nichols Inc,Retail,1-10,WA,2022-01-20,1,,Clayton Briggs,hamiltonlaura@taylor.net,+1-850-366-7598x9681,LinkedIn,1000000
+CLT-0056,"Matthews, Campbell and Martinez",Healthcare,51-200,PR,2023-03-13,1,,Miranda Jenkins,howardamy@escobar-brown.biz,248-614-2660,LinkedIn,100000
+CLT-0057,Farley-Mendoza,Real Estate,500+,IA,2024-01-27,1,,Todd Adams,ivargas@stewart-wallace.info,+1-247-907-6114x6230,Cold Outreach,250000
+CLT-0058,"Thomas, Wagner and Clarke",Retail,51-200,MO,2024-12-19,0,2026-05-11,Madison Manning,melissablair@harper-sanchez.com,(209)965-4175x970,Cold Outreach,50000
+CLT-0059,Williams-Wong,Technology,500+,NV,2022-10-03,1,,Melissa Crosby,cassandra37@smith.com,(298)222-9181,Google Ads,250000
+CLT-0060,Morris-Harper,Manufacturing,51-200,NH,2023-08-01,1,,Sarah Perry,seth81@hammond-warren.com,001-916-728-7299,Google Ads,2500000
+CLT-0061,Dixon-Miller,Finance,1-10,NM,2023-06-25,1,,Brandon King,alexandrawalsh@terrell.biz,976-275-3420x9996,LinkedIn,2500000
+CLT-0062,Bryan Group,Technology,1-10,IN,2024-05-17,1,,Michael Stone,dustinmurray@martinez-white.com,+1-270-738-5135x95563,Referral,100000
+CLT-0063,"Flynn, Powell and Craig",Retail,201-500,IN,2023-06-21,0,2024-05-02,Juan Wall,william44@brown.com,599.406.6691x94127,Webinar,50000
+CLT-0064,"Horn, Woodard and Knapp",Manufacturing,11-50,WI,2022-08-18,0,2024-02-11,Kevin Rogers,harrismonica@wells-morris.com,001-962-346-3712x2115,Webinar,50000
+CLT-0065,Brooks Ltd,Healthcare,201-500,OR,2024-01-27,1,,Isabella Davis,melissamanning@romero.com,+1-470-545-5968x6772,Google Ads,50000
+CLT-0066,"White, Ortega and Johnson",Technology,51-200,KS,2023-09-24,1,,Cory Crawford,dwolfe@green.com,6659874247,Google Ads,2500000
+CLT-0067,"Mcpherson, Mitchell and Allen",Finance,500+,NE,2023-05-27,1,,Sarah Ramirez,judy99@martinez.org,001-532-295-3516x29318,Conference,500000
+CLT-0068,Wilson-Daniels,Healthcare,11-50,GU,2022-11-13,1,,Vanessa Harris,efox@burns-stark.com,530-599-8382,Conference,100000
+CLT-0069,Lewis Inc,Finance,201-500,ID,2024-04-24,0,2025-08-04,Dustin Scott,alyssapierce@hull-salinas.com,782.262.4400x42547,Conference,2500000
+CLT-0070,"Jackson, Carter and Hubbard",Manufacturing,1-10,MA,2023-05-24,1,,Chad Shelton,andrewsalex@thornton.org,001-453-523-8792x6259,Email Campaign,50000
+CLT-0071,Parks Inc,Real Estate,51-200,OH,2024-08-21,1,,Donna Parks,brodriguez@johnson.com,+1-563-884-5219,Referral,100000
+CLT-0072,Kent LLC,Real Estate,51-200,OR,2023-04-02,0,2023-10-07,Shelly Cummings,lrogers@dorsey-bradshaw.com,(979)561-9488,Referral,50000
+CLT-0073,Hall Inc,Retail,201-500,MD,2023-07-26,1,,Erica Ortega,heatherparsons@griffin.org,(403)821-8806x6430,Cold Outreach,1000000
+CLT-0074,Mckenzie-Knight,Technology,51-200,RI,2023-11-10,1,,Heather Nguyen,amanda76@flynn.com,628-751-0766x87547,Google Ads,1000000
+CLT-0075,Elliott LLC,Real Estate,51-200,MN,2023-06-28,0,2024-07-27,Melissa Owens,maxwellmatthew@freeman-reynolds.com,(969)768-0667x562,Cold Outreach,250000
+CLT-0076,Garcia-Vasquez,Retail,1-10,KS,2024-06-12,1,,Christopher Harrison,isaachunt@holmes-clark.com,(801)382-7491x90660,Email Campaign,1000000
+CLT-0077,Cannon-Johnson,Manufacturing,201-500,AZ,2023-01-25,1,,George Howard,mayersharon@larson.com,001-679-878-1332x4814,LinkedIn,1000000
+CLT-0078,"Schneider, Kim and Nguyen",Technology,51-200,MO,2023-02-08,1,,Diana Nichols,virginia32@rodriguez-torres.info,(410)480-7771x24709,Webinar,250000
+CLT-0079,Hernandez PLC,Finance,500+,AK,2022-09-13,1,,Christopher Henry,lisa06@mccarthy-gray.com,+1-267-789-7896x89295,Referral,2500000
+CLT-0080,Cook-Maldonado,Manufacturing,51-200,NY,2024-04-16,1,,Elijah Mccarthy,fbray@dominguez.com,001-279-569-0367x996,Webinar,100000
+CLT-0081,Hernandez-Green,Real Estate,11-50,MT,2023-01-28,1,,Mike Leach,paul52@riggs-santana.com,(712)756-9751x59799,Webinar,1000000
+CLT-0082,"Kim, Ortiz and Newman",Technology,51-200,FL,2023-09-09,1,,Paige Bond,davidlopez@long.biz,3937470587,Referral,100000
+CLT-0083,Curry-Jimenez,Retail,51-200,ID,2024-05-30,1,,Michele Hernandez,dylanvalentine@alvarez.biz,001-233-298-2498x87952,Email Campaign,500000
+CLT-0084,Perez LLC,Retail,201-500,NV,2024-06-24,1,,Jennifer Bond,rtate@cook.biz,814-718-9319x849,Conference,2500000
+CLT-0085,"Smith, Odom and Robinson",Finance,500+,VA,2022-12-14,1,,Mary Warren,caseycline@james-smith.com,650-638-3528x64654,Cold Outreach,2500000
+CLT-0086,Martinez PLC,Healthcare,51-200,NE,2023-11-18,0,2025-06-17,Jessica Grimes,josephwest@jarvis.com,(981)489-2329x1314,Google Ads,100000
+CLT-0087,"Mann, Spence and Stokes",Real Estate,500+,SC,2022-10-29,0,2023-06-01,Samuel Taylor,bchapman@davis.com,001-559-827-3526,Conference,50000
+CLT-0088,Graham Ltd,Manufacturing,500+,MI,2024-07-21,1,,Craig Brewer,sarah06@hernandez.com,(570)489-4162x531,Google Ads,2500000
+CLT-0089,Estrada-Harris,Healthcare,11-50,NE,2024-02-26,1,,Nicole Brown,williamshaley@soto-lee.com,(683)851-9933x7750,Cold Outreach,2500000
+CLT-0090,Silva Ltd,Technology,201-500,MP,2022-01-12,1,,Mark Tyler,morrownancy@garrett.com,(996)231-8790,Google Ads,100000
+CLT-0091,Jones Ltd,Retail,11-50,ME,2024-11-26,1,,Matthew Pham IV,valexander@bender-cherry.com,9609213254,Conference,50000
+CLT-0092,Campbell-Rangel,Manufacturing,500+,FL,2024-07-23,0,2025-06-15,Janet Thomas,mary04@cross.com,699.444.7656x195,Webinar,1000000
+CLT-0093,Brock Group,Real Estate,500+,RI,2023-10-12,1,,Michael Guzman,blewis@jenkins.net,954.768.8049x620,Conference,2500000
+CLT-0094,Hernandez-Davis,Retail,201-500,SD,2024-10-30,1,,Nicholas Ramsey,allisonpugh@murphy.com,(333)625-4264,Google Ads,2500000
+CLT-0095,"Thompson, Stewart and Martin",Healthcare,51-200,GA,2024-08-30,1,,Jacob Crane,nthomas@chen.com,755-263-5516x73670,Conference,1000000
+CLT-0096,Harding LLC,Finance,201-500,MO,2024-09-19,1,,Amber Stevens,wsalinas@armstrong-smith.org,+1-693-556-9394,LinkedIn,2500000
+CLT-0097,Green PLC,Finance,51-200,CO,2023-08-09,1,,Lawrence Anderson,andersonkaren@patel-petersen.com,238-674-6165x867,Webinar,50000
+CLT-0098,Jackson LLC,Manufacturing,11-50,VI,2022-10-11,0,2023-07-24,Angela Carpenter,corey36@torres.com,398.895.0158x1113,Cold Outreach,100000
+CLT-0099,"Clark, Brown and Lawrence",Finance,500+,WI,2022-05-12,1,,Danny Perkins,ndavenport@scott.info,374-949-4939,Email Campaign,500000
+CLT-0100,Palmer-Martinez,Real Estate,500+,PR,2022-05-08,0,2023-03-09,Rebecca Martin,brian50@cruz.com,(572)581-7183x362,Cold Outreach,50000
+CLT-0101,Ramirez Group,Finance,51-200,MI,2024-02-19,1,,David Hartman,fieldsdeborah@walker-fields.net,924-526-8051x86770,Conference,500000
+CLT-0102,"Coleman, Clark and White",Manufacturing,500+,CT,2024-05-08,1,,Jessica Mcdowell,moorecraig@white.com,300.739.9541,Conference,1000000
+CLT-0103,Joyce-Reynolds,Finance,201-500,MI,2023-03-28,1,,Aaron Moore,arnoldkayla@smith.com,+1-683-598-7943x809,Email Campaign,50000
+CLT-0104,Bradley-Williams,Manufacturing,201-500,TX,2024-03-07,1,,Mr. Gregory Robertson,brobertson@jones-allen.net,447.766.8190x4923,Cold Outreach,100000
+CLT-0105,Barber-Curtis,Retail,500+,NM,2024-08-15,1,,Shannon Valdez,owest@thornton-blake.com,+1-829-511-8124,LinkedIn,500000
+CLT-0106,Reyes-Ayers,Healthcare,201-500,PR,2022-02-25,0,2022-12-31,Stephanie Curtis,hayers@hatfield.com,627.606.1227,Google Ads,50000
+CLT-0107,Morales-Carroll,Healthcare,201-500,RI,2023-06-17,1,,John Adams,dsnow@price-gonzalez.com,384.916.7921,Referral,250000
+CLT-0108,James-Cox,Real Estate,51-200,IL,2024-02-16,1,,Jason Bell,riggschristopher@hansen-vincent.com,7683381425,Conference,50000
+CLT-0109,Bush-Wilson,Technology,51-200,UT,2024-08-21,0,2025-08-22,Michael Miller,rebecca93@lewis.com,+1-397-408-6328x5986,Google Ads,2500000
+CLT-0110,"Lara, King and Douglas",Manufacturing,1-10,MH,2022-05-21,1,,Austin Barron,tylerlevine@ferrell-moreno.com,(627)264-2873,Conference,50000
+CLT-0111,Andrews-Williams,Retail,11-50,CA,2023-05-22,0,2023-08-30,Lauren Pena,dawsontyler@jefferson.com,+1-394-764-4081x04533,Google Ads,100000
+CLT-0112,Diaz and Sons,Retail,11-50,OR,2024-08-27,1,,Robert Randall,lindsay14@wood.com,001-717-841-4122x40262,Email Campaign,2500000
+CLT-0113,"Powell, Walker and Zimmerman",Healthcare,500+,ID,2023-06-09,1,,Patrick Baldwin,christinecole@fox.org,7369284400,Webinar,2500000
+CLT-0114,Wagner Group,Healthcare,51-200,IN,2022-08-23,1,,Casey Booth,carlmartin@hernandez.biz,448-232-9609x5812,LinkedIn,1000000
+CLT-0115,Price-Hernandez,Retail,201-500,NC,2022-02-22,1,,Gregory Dean,christopher83@jones.com,643.628.7159x22984,Email Campaign,2500000
+CLT-0116,Torres PLC,Manufacturing,11-50,WI,2023-02-11,0,2024-04-29,Thomas Johnson,bishopbrian@robinson-lindsey.com,782-760-3332,LinkedIn,2500000
+CLT-0117,Church-Moore,Retail,1-10,DE,2023-09-10,1,,Michael Ray,michael20@mccullough-collins.net,708-991-1254x101,Conference,1000000
+CLT-0118,Velez-Weeks,Real Estate,51-200,NY,2022-03-26,1,,Ashley Wright,smithsean@brady-gonzalez.com,(537)593-0252,LinkedIn,1000000
+CLT-0119,Acevedo-Green,Real Estate,1-10,MH,2023-11-30,0,2024-09-30,Justin Green,rharrison@gregory-lopez.biz,444.749.6718x15087,Email Campaign,250000
+CLT-0120,"Park, Reynolds and Johnson",Real Estate,11-50,IA,2024-07-30,1,,Christian Robinson,gregory05@foster.com,001-530-468-8067x3701,Cold Outreach,1000000
+CLT-0121,Garrett Group,Retail,201-500,SD,2023-07-08,1,,Steven Morales,orrnicholas@gutierrez.com,+1-400-722-3081,Email Campaign,500000
+CLT-0122,Mckee-Snow,Healthcare,1-10,AS,2023-07-04,1,,Tara Scott,gary79@davis.net,994-613-7884x0474,Referral,500000
+CLT-0123,Barton-Sanford,Retail,500+,PW,2023-05-15,1,,Jacob Garcia,ashleymoreno@anderson.com,448.569.7121,Cold Outreach,500000
+CLT-0124,"Hernandez, Hardy and Evans",Finance,11-50,ND,2023-11-20,0,2025-04-28,Ronald Shaw,gregory33@hanson.com,001-581-981-6927x022,Email Campaign,100000
+CLT-0125,"Jenkins, Weber and Wilson",Finance,51-200,NJ,2023-12-28,1,,James Jacobs MD,fulleremily@carroll.com,001-840-324-5596x998,Webinar,2500000
+CLT-0126,"James, Fuentes and Smith",Retail,11-50,ND,2023-07-20,1,,Wendy James,patriciaoliver@rich.com,001-202-917-3131x3307,LinkedIn,100000
+CLT-0127,Smith PLC,Healthcare,201-500,KY,2024-04-12,1,,Gerald Ramirez,david82@hicks.com,(267)966-7499x4724,Cold Outreach,2500000
+CLT-0128,Pacheco-Brewer,Technology,1-10,UT,2024-10-02,1,,Erik Davenport,ysmith@davis.com,001-394-726-1817x456,Referral,100000
+CLT-0129,Brown Group,Finance,500+,NY,2024-04-08,1,,Michael Mcclain,wilsonstephen@moore.com,(823)387-1788x04539,Referral,500000
+CLT-0130,Fritz Group,Manufacturing,500+,MT,2024-12-23,1,,Danielle Pierce,greenjamie@parsons.com,847.584.9056,Referral,250000
+CLT-0131,"Arnold, Hall and Moran",Finance,11-50,WI,2024-07-18,1,,Joseph Kane,grace86@ray.biz,(843)518-1630x751,LinkedIn,2500000
+CLT-0132,Martin-Williams,Manufacturing,500+,WI,2023-01-30,1,,Kara Randolph,charlesjohns@french.com,001-978-316-6296x00867,Conference,2500000
+CLT-0133,Tyler Group,Real Estate,51-200,MN,2023-01-15,0,2024-04-27,Tina Blanchard,millerashley@king-rice.com,001-514-897-6405x051,Cold Outreach,1000000
+CLT-0134,"Bailey, Brewer and Craig",Technology,11-50,NE,2024-12-10,1,,Jose Logan,leedavid@smith-rodriguez.net,(710)204-4190x07240,Referral,100000
+CLT-0135,"Jenkins, Carpenter and Gutierrez",Manufacturing,500+,NJ,2024-01-10,0,2024-04-16,Jeffery Brown,aliciagrant@le.com,363-851-0804x57398,Google Ads,250000
+CLT-0136,Odom-Mason,Retail,51-200,MI,2022-04-04,1,,Barry Schwartz,xwebster@mclean.com,+1-667-467-7885x59715,Cold Outreach,100000
+CLT-0137,Bailey-Aguilar,Retail,51-200,NC,2024-10-02,0,2025-01-06,Anthony Sanchez,mirandafoley@hernandez.com,855-244-2760,Email Campaign,500000
+CLT-0138,"Chan, Burnett and Rocha",Technology,51-200,SC,2024-06-21,1,,Jason Bradford,egutierrez@harper.com,001-305-996-1500x83006,Conference,500000
+CLT-0139,Jimenez-Pearson,Real Estate,201-500,VT,2022-08-22,1,,Eric Harper,desiree88@gray.biz,(512)422-5181x550,LinkedIn,1000000
+CLT-0140,Ferguson-Smith,Retail,51-200,NY,2022-04-20,0,2023-09-07,Ashley Thomas,austinhamilton@schmidt.info,603.515.8950,LinkedIn,100000
+CLT-0141,Robinson-Freeman,Real Estate,500+,FL,2022-08-31,1,,Claire Huynh,ramirezjessica@mccoy.biz,367-947-1203,Webinar,1000000
+CLT-0142,Castillo-Hunt,Real Estate,201-500,NE,2023-04-08,1,,Carolyn Clark,bishopjustin@anderson.com,(389)838-0381,Email Campaign,250000
+CLT-0143,Gutierrez PLC,Retail,1-10,OR,2024-05-28,1,,Joy Cross,brandi24@harrison-carson.net,001-759-840-9430x0846,Webinar,2500000
+CLT-0144,"Griffin, Fowler and Fox",Healthcare,11-50,DC,2022-07-23,1,,Amanda Montoya,wileykathryn@hamilton.com,001-487-847-0998x61647,Referral,2500000
+CLT-0145,"Douglas, Maxwell and Hartman",Retail,1-10,WA,2022-06-16,0,2022-12-11,Katherine Morales,ehernandez@cooper.com,243.680.9724x8346,Google Ads,50000
+CLT-0146,Carson-Mitchell,Retail,201-500,PR,2024-04-16,1,,Mr. Thomas Miles,george50@chavez.org,001-653-212-4664x84231,Referral,50000
+CLT-0147,Carroll PLC,Finance,201-500,AR,2023-04-20,1,,Mitchell Torres,sheilarosario@cummings.com,545-964-4652x928,LinkedIn,2500000
+CLT-0148,"Wilson, Anderson and Clark",Manufacturing,500+,LA,2023-04-24,1,,Kimberly Hoover,scott06@williams.com,257-707-4678x401,Cold Outreach,100000
+CLT-0149,"Mosley, Grimes and Rice",Manufacturing,11-50,KS,2024-05-20,0,2024-12-11,Nathaniel Gibbs,ldawson@brown.com,6778980012,Referral,100000
+CLT-0150,Brown-Spence,Finance,500+,KS,2022-05-27,0,2023-10-04,Melissa Little,treyes@davidson-crawford.com,4779823048,Cold Outreach,1000000
+CLT-0151,"Butler, Maldonado and Hall",Real Estate,51-200,HI,2023-08-15,1,,Joel Krueger,hroach@stark-myers.com,(292)567-4873x163,Cold Outreach,500000
+CLT-0152,Martinez PLC,Real Estate,201-500,AL,2023-07-12,1,,Jessica Jennings,vickie87@walters.biz,788-634-9978x172,LinkedIn,1000000
+CLT-0153,"Cross, Bowman and Marquez",Manufacturing,51-200,CA,2022-03-23,1,,Victor Lopez,leslie88@shea.com,376.885.9188x50594,Webinar,250000
+CLT-0154,"Wagner, Myers and Stein",Manufacturing,500+,IN,2022-02-22,0,2023-09-27,Donna Stafford,wwilliams@peters.com,+1-256-325-5573,Webinar,50000
+CLT-0155,Hartman PLC,Healthcare,201-500,MA,2023-07-06,1,,Debra Chapman,laurenbarrett@brown-wilson.biz,(641)719-3367x356,Webinar,2500000
+CLT-0156,Sullivan-Ellis,Healthcare,500+,AS,2024-06-24,1,,Brian Chavez MD,gregory23@peterson.com,+1-259-997-6363,Email Campaign,2500000
+CLT-0157,Nelson and Sons,Real Estate,51-200,ME,2024-10-04,1,,Keith Gross,whoward@rowe.info,399-276-2187x86086,Email Campaign,250000
+CLT-0158,Davies Inc,Healthcare,51-200,AK,2023-10-20,1,,Randall Padilla,robin28@lowery.com,(481)951-2030,Email Campaign,2500000
+CLT-0159,"Harris, Huang and Wu",Real Estate,500+,HI,2024-10-11,1,,Anthony Davis,sharper@castillo-bauer.com,+1-353-559-6317,LinkedIn,500000
+CLT-0160,White-Burton,Finance,1-10,WY,2022-06-30,1,,Timothy Soto,rebeccalong@baldwin.org,2325638450,Conference,500000
+CLT-0161,Heath and Sons,Technology,500+,MA,2024-11-19,1,,Anthony Ramirez,jamie13@williams-salas.com,8637377257,Email Campaign,500000
+CLT-0162,Shaw and Sons,Retail,201-500,IA,2022-04-22,0,2023-01-22,Sabrina Lucas,qmiller@lambert.biz,(480)941-3046x6839,Cold Outreach,500000
+CLT-0163,Norris PLC,Healthcare,51-200,GA,2022-04-16,0,2023-04-22,Pamela Velasquez,sheila40@davis.org,571.715.2917,Email Campaign,2500000
+CLT-0164,Cunningham-Barron,Manufacturing,500+,TX,2024-09-19,0,2026-04-30,David Dyer Jr.,robert31@haynes-green.com,001-562-281-8797x147,Conference,100000
+CLT-0165,Pacheco and Sons,Technology,500+,MT,2022-11-21,1,,Christine Brown,gblake@brown-fleming.info,(999)554-6730x79579,Email Campaign,50000
+CLT-0166,"Williams, Dawson and Williams",Technology,201-500,WI,2023-04-06,1,,Teresa Holmes,kimjoseph@wong.com,(388)492-8939,LinkedIn,2500000
+CLT-0167,Henderson-Taylor,Manufacturing,51-200,PW,2022-11-12,1,,Chad Underwood,mario08@esparza-sanchez.info,(550)982-7163,Webinar,2500000
+CLT-0168,Marquez PLC,Real Estate,201-500,TX,2023-07-14,1,,Savannah Huffman,brianhayes@webb-green.com,+1-750-353-8287x357,Google Ads,500000
+CLT-0169,"Mendez, Kane and Nelson",Retail,500+,NY,2022-10-24,1,,Donald Adkins,fcurry@johnson-perkins.com,(303)568-7571x04067,Cold Outreach,100000
+CLT-0170,Long-Gibson,Real Estate,51-200,CA,2022-05-23,1,,David Fry,michaelbarnes@hamilton.org,(897)267-7989x576,Conference,1000000
+CLT-0171,"Hill, Nelson and Lewis",Finance,51-200,VA,2023-07-02,1,,Michael Hill,greentraci@lawson.com,551-709-3142,Conference,1000000
+CLT-0172,"James, Jenkins and Sawyer",Real Estate,500+,DC,2024-09-29,1,,Kelsey Harrison,leemicheal@price-white.info,6758584421,Email Campaign,250000
+CLT-0173,Mcdonald LLC,Retail,201-500,ME,2023-11-12,1,,Derrick Lamb,morgangail@hernandez.com,803.672.7946,Email Campaign,250000
+CLT-0174,Hanson-Wilson,Healthcare,500+,OR,2023-01-22,1,,Angela Romero,ortizkatie@hardy.info,(777)214-8667x29203,Email Campaign,100000
+CLT-0175,Livingston-Hawkins,Real Estate,201-500,TN,2024-04-21,0,2025-08-05,Sonya Pierce,murphyjohn@holmes.com,738.234.9423x6567,Email Campaign,2500000
+CLT-0176,Velez-Lane,Technology,11-50,ND,2022-11-08,1,,Kathleen Gomez,grios@mueller-rice.com,(541)537-0411,Webinar,1000000
+CLT-0177,Jackson LLC,Real Estate,1-10,MA,2023-11-11,1,,Rachael Navarro,hesscheryl@ellis.com,(497)638-7145x66701,Webinar,500000
+CLT-0178,Pace-Miller,Real Estate,11-50,WA,2022-02-01,1,,Patricia Andrade,lindsey99@williams.com,911-672-7350x5122,LinkedIn,500000
+CLT-0179,"Gardner, Cisneros and Adams",Manufacturing,201-500,CT,2023-06-27,1,,Anthony White,murphybrandy@nguyen-mercer.com,(285)602-8717x5103,Cold Outreach,50000
+CLT-0180,Jones LLC,Retail,201-500,KS,2023-11-04,1,,Thomas Malone,vwelch@jimenez-white.info,001-692-329-8170x14165,Referral,2500000
+CLT-0181,Atkinson-Savage,Technology,500+,AZ,2024-09-26,1,,Shawn Kramer,gutierrezkristen@castro-bentley.com,+1-543-503-3885x8798,LinkedIn,100000
+CLT-0182,Caldwell Group,Manufacturing,1-10,VI,2023-08-12,1,,Scott Harris,chandlerlauren@barker.biz,001-907-866-9710x63403,Email Campaign,50000
+CLT-0183,"Robinson, Thomas and Webb",Manufacturing,51-200,GU,2022-07-25,1,,Joseph Chambers DDS,edward13@davenport.com,001-416-755-3479x039,LinkedIn,50000
+CLT-0184,Henry and Sons,Finance,51-200,MA,2023-10-27,1,,Jeremy West,burnettamanda@thompson.info,972.953.1311x7010,Referral,500000
+CLT-0185,Graves-Roberts,Real Estate,500+,OR,2022-10-26,1,,David Rice,ashlee75@fitzpatrick-barber.biz,965.430.1692x862,Cold Outreach,100000
+CLT-0186,Williams Inc,Real Estate,500+,ND,2022-12-15,0,2024-01-21,Rebecca Palmer,hernandezashley@oliver.com,357.225.1802,Cold Outreach,100000
+CLT-0187,Franklin LLC,Healthcare,11-50,LA,2024-10-16,1,,Shannon Coleman,megan92@daniels.biz,+1-765-743-5021,Email Campaign,2500000
+CLT-0188,Kerr and Sons,Manufacturing,1-10,VI,2023-06-05,1,,James Green,joshua50@gross-patel.org,+1-337-203-0977x364,Conference,500000
+CLT-0189,Solomon-Pope,Healthcare,1-10,AS,2023-08-13,1,,Justin Jensen,tyronecook@diaz.info,2892654454,Email Campaign,250000
+CLT-0190,"Powell, Davis and King",Real Estate,51-200,MD,2023-09-05,1,,Jamie Williams,abryant@sampson.info,+1-821-805-9163x747,Email Campaign,250000
+CLT-0191,"Davenport, Moore and Robertson",Real Estate,1-10,DC,2023-02-12,1,,Michael Solomon,matthew69@buckley.com,+1-792-399-6907x47606,Google Ads,500000
+CLT-0192,Strong-Stevens,Manufacturing,51-200,SD,2024-01-06,1,,Elizabeth Johnson,derek29@kelly.com,6848617670,LinkedIn,2500000
+CLT-0193,"Patel, Newman and Trujillo",Retail,1-10,VI,2024-03-21,1,,Anthony Hernandez,trevorfernandez@martinez.net,(347)642-4013,Webinar,2500000
+CLT-0194,"Schmidt, Riley and Friedman",Finance,11-50,NE,2024-10-14,1,,Michele Walters,john18@hines.info,001-243-384-1703,Webinar,250000
+CLT-0195,"Morton, Johnson and Bryant",Retail,51-200,KS,2023-03-25,1,,Stacey Hughes,elizabeth52@cooper-sims.com,001-831-279-1106,Cold Outreach,2500000
+CLT-0196,Craig LLC,Manufacturing,1-10,KS,2022-10-08,1,,Dr. Benjamin Pratt,gibsonjamie@rodgers.info,2789547531,Referral,500000
+CLT-0197,Lee and Sons,Manufacturing,11-50,OK,2022-03-10,1,,Jared Morgan,christina66@mitchell.org,+1-289-207-2157x23255,LinkedIn,250000
+CLT-0198,Mathews-Mendez,Healthcare,11-50,MT,2023-11-01,1,,Seth Wright,aimee32@gray.com,001-335-356-6693x6927,Google Ads,1000000
+CLT-0199,Meyer LLC,Finance,11-50,AR,2024-01-20,1,,Amber Watson,qsparks@bates-white.biz,001-691-367-5976x08978,Referral,500000
+CLT-0200,Carson-Davis,Finance,1-10,VT,2023-08-28,1,,Elizabeth Saunders,wangdenise@lane.com,(253)495-1639x8284,Email Campaign,50000
+CLT-0201,Fuller and Sons,Healthcare,201-500,VT,2022-10-16,1,,Jessica Wagner,jason61@diaz-harrell.org,001-948-565-0922x82868,Conference,1000000
+CLT-0202,Garcia PLC,Technology,51-200,WI,2024-01-20,0,2024-11-07,Maureen Wiley,daniel28@frederick-blake.info,550-402-7449,Webinar,50000
+CLT-0203,Ramirez Inc,Manufacturing,51-200,NV,2024-07-20,1,,Jeffrey Salazar,rmarquez@hodge.com,(525)759-9979x3227,Webinar,500000
+CLT-0204,Clayton PLC,Real Estate,1-10,NE,2024-01-31,0,2024-08-27,Douglas Graham,xgordon@smith.com,+1-922-466-4952x757,Webinar,1000000
+CLT-0205,"Lamb, Bartlett and Benitez",Healthcare,1-10,MO,2023-11-03,1,,Keith Jackson,fhawkins@hansen-wood.biz,(990)776-2590,Cold Outreach,500000
+CLT-0206,"Davis, Martinez and Shepherd",Technology,11-50,WV,2023-09-11,1,,Leon Henderson,kmyers@obrien.com,406.428.1507,LinkedIn,50000
+CLT-0207,Holmes-Lowe,Technology,1-10,IN,2023-09-16,1,,Karen Jordan,anna55@byrd.com,465.923.5557x957,Google Ads,1000000
+CLT-0208,Beasley and Sons,Finance,500+,PW,2022-10-05,1,,Jerome Bird DVM,millermichelle@coleman.com,243.337.5881x12073,Email Campaign,1000000
+CLT-0209,Warren and Sons,Manufacturing,1-10,GA,2022-11-13,1,,John Dominguez,parkerjeanette@wall.biz,001-456-458-1411x976,Conference,500000
+CLT-0210,Adams-Terry,Finance,1-10,IA,2024-04-15,1,,John Pope,masonzachary@patel-stewart.info,001-980-627-8163x4114,Cold Outreach,250000
+CLT-0211,Porter-Powell,Healthcare,51-200,ME,2023-03-21,1,,Justin Schroeder,dana71@stephens-coleman.com,288-262-7813x7215,LinkedIn,2500000
+CLT-0212,Rubio Inc,Manufacturing,51-200,LA,2024-01-23,1,,Michael Morris,rhall@anderson-martin.net,762-918-3840x2042,LinkedIn,500000
+CLT-0213,Bradley LLC,Real Estate,1-10,WY,2023-07-20,0,2023-12-19,Devin Scott,michaelgriffin@choi-nelson.com,919.519.4788x7907,Cold Outreach,100000
+CLT-0214,Johnson-Stevens,Healthcare,11-50,MH,2022-02-13,0,2022-10-31,Justin Brown,shieldsdavid@cardenas-ryan.net,954-278-9352x8348,Conference,1000000
+CLT-0215,Rice-Nguyen,Retail,11-50,NJ,2023-02-25,0,2024-06-20,Ann Murphy,cdecker@lopez.net,661-306-4853x00868,Webinar,100000
+CLT-0216,Morales-Barber,Healthcare,500+,RI,2023-04-23,1,,Alicia Martin,ynunez@griffin.com,314.261.8225,LinkedIn,250000
+CLT-0217,"Stewart, Nguyen and Price",Retail,51-200,UT,2022-10-24,1,,Casey Perez,ywoods@thomas.net,339-291-7294,Conference,100000
+CLT-0218,Brown-Burke,Technology,11-50,TX,2022-08-14,1,,Ashley Garcia,mmartin@gibson.net,(558)563-5486x71915,LinkedIn,250000
+CLT-0219,Flores-Spencer,Technology,11-50,FM,2023-05-03,1,,Steven Cunningham,amber67@guerra-rose.com,7755281884,Referral,50000
+CLT-0220,Acosta-Townsend,Retail,1-10,VA,2022-09-17,1,,Victor Boyd,cweaver@evans-miller.net,931.238.8820,Cold Outreach,50000
+CLT-0221,Rios Ltd,Finance,500+,KS,2024-09-02,1,,Daniel Gomez,perezjacob@arnold.com,(262)769-2167,Webinar,50000
+CLT-0222,Paul-Mccann,Retail,1-10,CA,2024-07-14,1,,Monique Zimmerman,ehernandez@martinez.com,838-803-1822x74359,Cold Outreach,2500000
+CLT-0223,"Dunn, Barnes and Merritt",Manufacturing,1-10,CT,2024-12-03,1,,Matthew Jensen,russell51@schmidt.com,490.752.9168x89587,LinkedIn,500000
+CLT-0224,"King, Reynolds and Porter",Technology,201-500,MT,2024-04-02,1,,Julie Walker,tracey29@thompson.org,(772)384-7640x34776,Cold Outreach,500000
+CLT-0225,Rogers-Carney,Finance,500+,AL,2022-05-31,1,,Christine Perry,shirley19@taylor-dunn.com,001-912-851-0695x40489,Google Ads,50000
+CLT-0226,"Stevens, Walton and Gardner",Manufacturing,500+,ND,2022-09-16,1,,Leah Parker,audrey79@barr.com,+1-481-317-0332x2631,Webinar,2500000
+CLT-0227,Robinson Inc,Retail,500+,VI,2023-10-28,1,,Lauren Christensen,hallstacey@palmer.info,660.656.5983x6213,Referral,500000
+CLT-0228,Sullivan PLC,Technology,1-10,MS,2024-11-01,1,,Judy Winters,lewissamantha@willis-jones.info,487.412.7399x82015,Conference,2500000
+CLT-0229,Kennedy-White,Healthcare,201-500,NJ,2023-03-17,1,,Kimberly Walter,mshields@tucker.com,+1-775-916-2770x786,Referral,500000
+CLT-0230,"Adkins, Allen and Vasquez",Technology,51-200,AL,2024-03-27,1,,Bruce Campbell,joseph50@abbott.com,001-581-743-4827x174,Email Campaign,250000
+CLT-0231,Miller-Love,Healthcare,201-500,ME,2023-06-07,1,,Calvin Dudley,derek84@sullivan.com,417.870.2267,LinkedIn,50000
+CLT-0232,Lewis LLC,Manufacturing,51-200,KY,2022-06-24,0,2022-11-10,Cynthia Lewis,courtneymorales@shelton.com,(616)355-0968,Conference,100000
+CLT-0233,Hernandez-Rollins,Retail,500+,CO,2022-05-03,1,,Mary King,samantha10@greer-reeves.com,5809467731,Referral,2500000
+CLT-0234,"Curtis, Jimenez and Wade",Manufacturing,201-500,OK,2022-09-08,1,,Brian Weaver,brian65@landry-ibarra.org,727.415.9528x8502,Conference,2500000
+CLT-0235,"Mendoza, Padilla and West",Retail,51-200,NM,2022-04-16,1,,Sarah Holder,richard71@lawson.com,+1-302-416-8366x503,Referral,50000
+CLT-0236,Carr PLC,Real Estate,11-50,FM,2024-11-05,0,2026-01-05,Richard White,chloejensen@williams-richardson.com,(589)421-3912x466,Conference,50000
+CLT-0237,"Horn, Palmer and Hicks",Finance,1-10,RI,2023-12-19,1,,Shelby Hanna,jeffery59@brown.com,462.888.9736x903,Conference,250000
+CLT-0238,Daniels Inc,Retail,500+,KY,2023-04-09,1,,Michael Savage,walterangela@cohen-owens.com,+1-681-944-1940x4758,Webinar,2500000
+CLT-0239,Carr LLC,Manufacturing,51-200,MT,2022-02-23,1,,David Rojas,jonathanhess@thompson.com,534.767.0155,LinkedIn,100000
+CLT-0240,"Hanson, Anderson and Walter",Finance,51-200,VT,2023-07-14,1,,Sara Torres,jamestracy@hodge-jackson.biz,570.552.0897,Referral,50000
+CLT-0241,"Camacho, Morse and English",Retail,201-500,MP,2023-01-07,1,,Lydia Love,summer72@harris.com,489.722.3197,LinkedIn,100000
+CLT-0242,White-Harper,Healthcare,201-500,OH,2022-03-04,0,2023-02-28,Patricia Mathews,clayton49@velez.info,896-304-6235x4288,Email Campaign,500000
+CLT-0243,"Jarvis, Hernandez and Roberts",Manufacturing,51-200,WY,2023-11-30,0,2024-08-05,Monica Miller,colleenmiller@lawrence.org,912.873.5410,Conference,1000000
+CLT-0244,Wood and Sons,Healthcare,11-50,MA,2022-06-23,1,,Brenda Frye,fday@burgess.com,889-410-1098x253,Conference,1000000
+CLT-0245,"Jones, Martinez and Clark",Finance,201-500,MD,2022-04-12,1,,Melissa Murphy,lbrown@allison.com,+1-804-627-8785x229,Cold Outreach,500000
+CLT-0246,Acosta-York,Real Estate,51-200,NC,2024-09-21,1,,Alyssa Sparks,montoyaemily@henderson-barajas.info,689-883-7014,Google Ads,1000000
+CLT-0247,Stone-Rice,Technology,51-200,AS,2022-08-22,1,,John Vargas,bill66@frederick-ruiz.com,899.663.2820,Cold Outreach,2500000
+CLT-0248,Alvarez Ltd,Finance,1-10,PA,2024-09-23,1,,Brandy Fernandez,brownhector@barron.com,001-554-431-0392x18272,Google Ads,500000
+CLT-0249,Riddle-Martin,Healthcare,11-50,NE,2022-04-23,0,2022-12-23,Alyssa Wall,marynovak@smith-ellis.com,(278)820-0477x37771,Conference,250000
+CLT-0250,Flores-Lynch,Technology,201-500,ID,2023-08-16,1,,Craig Salazar MD,brittany66@armstrong-barnes.com,909-397-2414x610,Cold Outreach,500000
+CLT-0251,Rowland Group,Manufacturing,11-50,NV,2022-12-26,0,2023-12-23,George Higgins,williamjackson@rivera.com,+1-318-778-8427,Webinar,1000000
+CLT-0252,Martinez-Ellison,Manufacturing,1-10,DE,2023-12-27,0,2025-06-10,Cynthia Grant,ricardo58@page.com,5405172251,Email Campaign,50000
+CLT-0253,"Page, Peters and Moore",Finance,500+,WI,2024-07-30,1,,Derek Bailey,mmoore@brown.com,281.635.6367,Email Campaign,1000000
+CLT-0254,Carroll LLC,Real Estate,51-200,NV,2024-04-08,1,,Veronica Yoder,melissa10@anderson.com,001-945-543-0827x580,LinkedIn,500000
+CLT-0255,Hood Group,Healthcare,500+,CO,2022-02-12,1,,Vanessa Mcdowell,villanuevalauren@fisher.com,+1-524-911-9718x0782,Email Campaign,2500000
+CLT-0256,"Hernandez, Rhodes and Mendoza",Technology,11-50,PW,2024-01-12,0,2025-06-17,Michelle Weber,obecker@hanson-garcia.com,210-935-4430,Email Campaign,1000000
+CLT-0257,Arnold-Ramos,Real Estate,51-200,TX,2024-03-31,1,,Rebecca Harris,johnsonsusan@garza.info,436.830.9218x519,Cold Outreach,250000
+CLT-0258,"Mcdaniel, Campos and Cook",Healthcare,1-10,FM,2023-03-30,1,,Brian Campos,iandrade@bowen-roach.com,001-430-544-6657x049,Webinar,2500000
+CLT-0259,"Duran, Cline and Murillo",Healthcare,51-200,SC,2022-08-22,1,,Nicole Guzman,sextonbryan@brady-hernandez.biz,(503)206-6149x641,Referral,2500000
+CLT-0260,Garcia PLC,Healthcare,51-200,OH,2022-10-30,1,,Jeffery Mcbride,parsonsjohn@mitchell.com,816-321-7136x19850,Google Ads,100000
+CLT-0261,"Rhodes, Tate and Hammond",Manufacturing,1-10,IN,2022-11-10,1,,Caleb Kim,rosebailey@stewart.com,+1-758-653-7255x415,Google Ads,2500000
+CLT-0262,Parker-Lee,Retail,500+,FM,2024-10-08,1,,Jared Berg,marysutton@black.com,+1-593-841-5414,Email Campaign,2500000
+CLT-0263,Johnson PLC,Manufacturing,51-200,VT,2023-10-24,1,,Donna Barker,angela74@sexton.info,+1-685-317-7262x895,Google Ads,500000
+CLT-0264,Kelly-Hodges,Manufacturing,51-200,PW,2022-05-20,1,,John Oconnor,dianathompson@cabrera.net,+1-918-284-8934x8334,Conference,250000
+CLT-0265,Baker-Graham,Technology,51-200,ND,2022-04-26,1,,Anna Ochoa,rodrigueztracy@davis-lee.info,667.388.9352x4707,Email Campaign,500000
+CLT-0266,Richardson-Martin,Finance,1-10,CA,2022-03-19,0,2023-08-16,Steve Novak,rcarr@bonilla.biz,659.472.2879x031,Cold Outreach,50000
+CLT-0267,Walker Group,Retail,500+,ID,2024-11-04,1,,Christopher Preston,youngjames@mata-hall.com,657.712.1228x828,Conference,2500000
+CLT-0268,Yates Ltd,Retail,11-50,CO,2022-03-26,1,,Gregory Cruz,sarah74@george.com,6736757769,Referral,1000000
+CLT-0269,Cole-Mendez,Technology,201-500,MN,2024-09-01,1,,Sandra Moran,jamie78@curtis-clark.info,922-996-1336x5626,LinkedIn,250000
+CLT-0270,Jones LLC,Healthcare,1-10,VA,2022-06-22,1,,Michael Burgess,joy87@cameron-marquez.info,494-494-6370,Google Ads,2500000
+CLT-0271,George Inc,Retail,500+,CA,2024-06-15,1,,Karen Hill,cainjeffrey@williams.com,+1-442-761-9166x38616,Webinar,100000
+CLT-0272,Whitehead-Martin,Finance,201-500,MA,2024-01-16,1,,Jason Ashley,jilljackson@arnold.com,(285)425-2915,Email Campaign,250000
+CLT-0273,Johnson Group,Manufacturing,51-200,AS,2022-04-18,1,,Chad Avila,kevin06@cordova.biz,(978)635-3820x969,LinkedIn,250000
+CLT-0274,Love Ltd,Real Estate,51-200,PR,2022-07-13,1,,Justin Cox,smithchristopher@thomas.com,693.289.8719x77222,Referral,2500000
+CLT-0275,Cruz LLC,Retail,11-50,WV,2022-11-04,1,,Andrew Campbell,jessicaking@brown.com,958.863.1684,Referral,250000
+CLT-0276,"Washington, Woods and Shaw",Technology,51-200,NE,2024-03-13,0,2025-06-08,Justin Watkins,jeffery53@ayers.com,(266)946-4399x6696,Webinar,500000
+CLT-0277,Edwards-Walton,Manufacturing,500+,NM,2023-11-04,1,,Bryan Davis,scottjoseph@rodriguez-hutchinson.com,(481)855-6443x800,LinkedIn,2500000
+CLT-0278,Ross-Brown,Technology,51-200,IA,2024-05-17,1,,Jeffrey Roberts,rfloyd@costa.org,327.901.2678x96328,Referral,100000
+CLT-0279,"Horne, Mcneil and Johnson",Real Estate,11-50,PA,2023-03-15,1,,Caroline Dawson,jeffrey84@burton.info,+1-600-747-5838x4859,Google Ads,100000
+CLT-0280,"Madden, Meyer and Cooley",Technology,500+,AR,2022-11-14,0,2024-04-19,Shane Butler,melodyliu@hamilton.com,766-664-7310x8991,Conference,1000000
+CLT-0281,Kelly PLC,Retail,11-50,PW,2024-12-14,0,2025-09-02,Willie Hogan,normananthony@boyd.net,946.982.8583,Webinar,500000
+CLT-0282,Gutierrez-Jefferson,Manufacturing,500+,CO,2022-11-12,0,2024-04-10,Christopher Lambert,robertwilson@williams.com,(536)998-0432x7227,Conference,100000
+CLT-0283,Washington LLC,Manufacturing,11-50,TN,2024-06-15,0,2025-03-18,Laura Frost,sarahramos@williams-montgomery.net,663-362-4821x4437,Email Campaign,1000000
+CLT-0284,Patterson Group,Real Estate,11-50,VI,2023-08-07,1,,Christine Knight,ediaz@clements.biz,(710)811-3898x047,Webinar,100000
+CLT-0285,Blackwell Ltd,Real Estate,11-50,PA,2023-09-26,1,,Joshua White,laura90@walker.com,001-777-513-3755x0061,Referral,2500000
+CLT-0286,Bailey-Bennett,Finance,201-500,IA,2024-06-21,1,,Adam Dawson,bdominguez@simpson-miller.com,961-909-2504,Webinar,1000000
+CLT-0287,Sosa-Davis,Healthcare,500+,DE,2024-05-07,1,,Glenda Adkins,gbates@washington.com,+1-629-982-3639x4019,Google Ads,250000
+CLT-0288,Vazquez-Brown,Finance,500+,NV,2022-04-17,1,,Gina Powers,brittanygiles@branch-moreno.info,728-912-5337x3583,LinkedIn,2500000
+CLT-0289,Moore Group,Finance,1-10,CT,2024-11-22,1,,Christine Russell,xhickman@harvey.com,(554)677-7005x2098,Conference,100000
+CLT-0290,"Williams, Morgan and Roberts",Retail,11-50,CT,2023-07-13,1,,Kristen Johnson,richard41@vega-taylor.com,(252)818-6165x71527,Conference,500000
+CLT-0291,Simmons LLC,Healthcare,201-500,AZ,2022-07-07,1,,Traci Hinton,rickysaunders@martinez.com,+1-717-373-1291x52213,Referral,50000
+CLT-0292,"Mccullough, Fischer and Morris",Finance,11-50,PA,2024-04-29,0,2025-04-11,Jasmine Cuevas,richard04@peters.net,+1-562-502-0831x2206,Email Campaign,50000
+CLT-0293,Wood Group,Finance,1-10,AK,2024-02-07,1,,Kimberly Foster,gsmith@fox.com,722.299.5516,Conference,2500000
+CLT-0294,Nguyen Group,Healthcare,1-10,TX,2023-11-18,1,,Lisa Diaz,gregory40@dickson.net,362.486.6739x0891,Referral,500000
+CLT-0295,"Schmitt, Walker and Robinson",Real Estate,201-500,CA,2022-10-12,1,,Nancy Hunter,faulknerangela@molina-gillespie.net,292.935.2142x02843,Webinar,50000
+CLT-0296,Wood and Sons,Healthcare,500+,MS,2022-06-12,0,2022-12-29,Kyle Robinson,cbuck@smith-osborne.org,275.960.7639x708,Cold Outreach,1000000
+CLT-0297,"Lindsey, Thompson and Malone",Finance,11-50,NJ,2024-12-16,1,,Richard Tanner,brendagarner@rodgers.com,458.283.9268,Referral,50000
+CLT-0298,"Martin, Nguyen and Dorsey",Manufacturing,500+,NM,2022-04-08,1,,Steven Malone,kristin50@moore-frazier.com,725-653-5792,Email Campaign,50000
+CLT-0299,Le-Haney,Real Estate,500+,AR,2022-08-16,1,,Michelle Dickson,acostamichael@smith.info,(750)374-6516x543,Webinar,50000
+CLT-0300,"Johnson, Martin and West",Manufacturing,11-50,ID,2024-11-21,1,,Amy Landry,leejames@mcgee.org,+1-477-540-1145,Referral,500000
+CLT-0301,"Hart, Kaiser and Miller",Healthcare,500+,TN,2022-01-04,1,,Hannah Huber,owhite@wang.biz,+1-318-932-2146x6896,Email Campaign,100000
+CLT-0302,"Mcdaniel, Bentley and Hernandez",Finance,1-10,PA,2022-06-25,1,,Christopher Long,alisha35@riley.org,576-220-4015x261,Webinar,1000000
+CLT-0303,Burnett-Gonzales,Retail,500+,WY,2024-11-05,1,,Lauren Green,richardsonbradley@shaw.org,7572443334,LinkedIn,500000
+CLT-0304,"Green, Simmons and Sanders",Finance,51-200,WA,2024-08-20,0,2025-06-04,Willie Schmitt,smithnicole@martinez-peterson.org,001-785-202-0121x29334,Cold Outreach,50000
+CLT-0305,"Lane, Austin and Murphy",Finance,11-50,NE,2024-01-02,1,,John Copeland,oconnorkevin@phelps.com,(886)536-3923,Cold Outreach,2500000
+CLT-0306,Cervantes-Campbell,Manufacturing,51-200,PA,2022-08-01,1,,Robert Mckee,esnyder@cook.com,001-752-407-7207x8005,Google Ads,50000
+CLT-0307,"Leach, Smith and Russo",Manufacturing,11-50,ND,2023-12-23,1,,Steven Gay,gbarnes@mitchell.org,679-375-8427x184,Conference,2500000
+CLT-0308,Oneill-Griffin,Real Estate,11-50,PR,2024-08-09,1,,Daniel Mccann,snowjonathon@garrett.org,(313)364-5367x77896,Conference,100000
+CLT-0309,Scott-Jones,Real Estate,1-10,PR,2022-05-10,1,,Nathan Warner,joseph03@lopez.com,(529)744-0435x769,Referral,100000
+CLT-0310,"Parrish, Salazar and Barton",Technology,51-200,MO,2022-03-31,1,,Kelly Young,williamsnicholas@baker.info,(904)996-4953,Referral,1000000
+CLT-0311,"Beltran, Foster and King",Retail,201-500,AK,2024-03-26,1,,Mr. Richard Smith,lindseyholder@wong.com,001-531-532-9566x186,Referral,50000
+CLT-0312,Cross-Morris,Technology,51-200,WI,2023-01-27,1,,Kevin Christian,jennifer29@calderon-roberts.com,451-212-1263x9356,Referral,50000
+CLT-0313,Anderson-Mercado,Real Estate,201-500,FM,2024-01-24,1,,James Case,kristenkelly@wilson-martin.com,001-321-903-3011x0072,Email Campaign,250000
+CLT-0314,Walker and Sons,Real Estate,51-200,NE,2023-01-18,1,,Jessica Ford,dgarcia@watkins-wagner.org,+1-608-271-3633x48795,Conference,1000000
+CLT-0315,"Gardner, Hunter and Sullivan",Manufacturing,201-500,AL,2023-07-01,1,,Robert Bell,duanegarcia@glass-stewart.com,001-755-849-9084,LinkedIn,500000
+CLT-0316,Montgomery PLC,Finance,1-10,NY,2023-01-05,1,,Anthony Carter,eedwards@kim.com,(482)890-1171x40138,LinkedIn,250000
+CLT-0317,Jones LLC,Retail,201-500,WI,2023-08-29,1,,Charles Lee,kevingilmore@grant-williams.com,+1-670-373-7262x04033,Google Ads,2500000
+CLT-0318,Jackson-Perry,Technology,51-200,MS,2024-06-28,1,,Danielle Powell,caitlinmartinez@whitaker.com,776-714-0750x6764,Webinar,500000
+CLT-0319,"Berry, Mcdonald and Patterson",Technology,1-10,OK,2023-07-17,1,,David Lewis,jacksonmelissa@moon.com,251.308.8564,Cold Outreach,2500000
+CLT-0320,Kelley LLC,Manufacturing,11-50,LA,2024-04-11,1,,Justin Sims,zrhodes@mcgee.com,633-206-6750x252,LinkedIn,100000
+CLT-0321,Alvarez-Lewis,Healthcare,51-200,TX,2024-06-16,0,2024-10-18,Joshua Miller,emilyjones@thompson.info,001-445-696-3683,Referral,500000
+CLT-0322,Tucker Ltd,Manufacturing,201-500,TN,2022-03-08,1,,Steven Gill,davidgonzalez@baker-harris.com,839.832.0020x4693,Referral,250000
+CLT-0323,"Allen, Flores and Martinez",Retail,11-50,WY,2024-06-28,1,,Vickie Smith,boydpatty@moreno.com,+1-546-701-8531x7072,Webinar,250000
+CLT-0324,"Zamora, Ramirez and Miller",Finance,11-50,CT,2024-03-26,1,,James Little,garciajennifer@mcknight.com,900-991-6151x5297,LinkedIn,50000
+CLT-0325,"Lewis, Ruiz and Reyes",Real Estate,500+,MT,2023-01-17,1,,Michael Brown,vford@smith.com,697-750-2990x78637,LinkedIn,250000
+CLT-0326,Smith-Preston,Healthcare,500+,WV,2023-06-18,1,,Dr. Thomas Mitchell,pamelamatthews@anderson-wilkins.com,337.804.7124x8923,Referral,2500000
+CLT-0327,Blair Inc,Technology,201-500,NH,2024-10-02,0,2025-03-10,Pamela Brown,yolandaburnett@warren.info,+1-234-272-5723x6525,Google Ads,2500000
+CLT-0328,Smith LLC,Manufacturing,51-200,WY,2024-06-30,1,,Sherri Acosta,nicholasthomas@carter.com,001-708-804-5858x74784,Cold Outreach,250000
+CLT-0329,Mercado-Williams,Finance,51-200,VT,2022-05-13,1,,Courtney Joseph,collinsedward@edwards.net,+1-287-665-5513x975,Conference,100000
+CLT-0330,Reid Group,Retail,11-50,MA,2022-12-23,1,,Vanessa Montgomery,alexandermichael@ford-harrison.net,+1-517-913-2273x99563,LinkedIn,100000
+CLT-0331,Callahan-Beltran,Real Estate,1-10,PR,2022-10-12,1,,Larry Thomas,grantgordon@moore.org,6528605340,Referral,1000000
+CLT-0332,Wilson and Sons,Retail,11-50,CO,2024-01-26,1,,Michael Meyer,kenneth04@brooks.biz,254-640-0365,Webinar,50000
+CLT-0333,Hooper PLC,Manufacturing,201-500,SD,2022-05-15,1,,Kelli Keller,colleendonovan@hudson.net,476.410.2025x70369,Webinar,500000
+CLT-0334,Armstrong LLC,Technology,11-50,MT,2024-04-18,1,,Lisa Carroll,bschneider@wong.com,997.895.6078x8997,Referral,2500000
+CLT-0335,"Wells, Reeves and Sherman",Manufacturing,500+,IA,2022-06-01,1,,Lauren Ali,robertgilbert@haynes.com,687.595.6587,Referral,100000
+CLT-0336,"Santana, Richmond and Edwards",Healthcare,201-500,KS,2023-01-08,1,,Audrey Herrera,joshua37@fleming.net,522.863.6992,Webinar,50000
+CLT-0337,Horn-Burns,Finance,11-50,UT,2022-09-12,1,,Anne Ali,nicoleyoung@salazar-palmer.com,654.818.8490x4265,Google Ads,250000
+CLT-0338,Mcdowell-Robertson,Retail,51-200,VI,2023-04-07,1,,Jessica Stein MD,candicedelgado@scott.com,538-210-1477x7396,Conference,50000
+CLT-0339,Graham Ltd,Retail,51-200,SD,2023-05-29,0,2024-12-28,Jessica Williams,christopher82@harvey-davis.net,(538)638-6622x88120,Google Ads,2500000
+CLT-0340,"Franklin, Hawkins and Jones",Technology,500+,NH,2023-09-13,1,,Sara Smith DVM,chelseaclark@ortiz.biz,(759)605-2545x8395,Cold Outreach,100000
+CLT-0341,Berger-Wiley,Manufacturing,500+,CO,2022-11-12,0,2023-12-26,Kevin Beard,andrewespinoza@parker-murphy.com,6129872318,Referral,1000000
+CLT-0342,"Flores, Griffin and Hunt",Technology,1-10,CA,2022-03-26,1,,Emily Hines,lcombs@wood.biz,464-679-6573x006,LinkedIn,2500000
+CLT-0343,Reed Group,Retail,201-500,HI,2023-06-27,1,,Anthony Melendez,sandovalgloria@melendez-acevedo.com,+1-907-581-4921x90681,Webinar,2500000
+CLT-0344,"Bell, Griffith and Gutierrez",Manufacturing,500+,AR,2022-03-04,1,,Erica Osborne,alicia46@taylor.com,710.713.3701,Referral,2500000
+CLT-0345,Chan-Ball,Manufacturing,201-500,GA,2023-09-11,1,,Matthew Mitchell,derricktaylor@smith-rush.com,763-603-0866,Referral,500000
+CLT-0346,"Irwin, Simpson and Valentine",Healthcare,201-500,VT,2022-05-30,1,,Austin Lopez,harmonrobert@dunn.com,001-367-396-4179,Email Campaign,500000
+CLT-0347,Bailey LLC,Healthcare,51-200,AS,2024-08-09,0,2025-09-13,John Salinas,diana73@bradley.com,+1-744-437-2553x740,Conference,2500000
+CLT-0348,Shelton LLC,Finance,201-500,VA,2023-10-16,1,,Patricia Thomas,debra97@woods.com,(321)363-9243x4440,Google Ads,250000
+CLT-0349,Smith-Griffith,Finance,11-50,KS,2024-11-20,1,,Gene Edwards,christine82@johnson.com,684-224-9207x729,Email Campaign,50000
+CLT-0350,Sanchez Group,Healthcare,1-10,OR,2023-07-02,1,,Alexandria Pena,kevinperkins@young-maddox.info,+1-476-673-6522x4038,LinkedIn,250000
+CLT-0351,"Steele, Henderson and Perez",Real Estate,11-50,GA,2024-02-26,1,,Samantha Evans,vpope@ochoa-garcia.com,001-249-949-3632x76757,Conference,100000
+CLT-0352,Hernandez and Sons,Manufacturing,51-200,IL,2023-11-02,1,,Mark Boyle,bruce91@carroll.biz,409.710.2893x509,Google Ads,100000
+CLT-0353,Johnson-Gallegos,Real Estate,201-500,AZ,2024-10-17,1,,Victoria Barnett,tcooper@moore.com,4279088998,Referral,500000
+CLT-0354,Salas Inc,Retail,201-500,MH,2022-02-17,0,2022-12-05,Nancy Johnson,vflores@lee.biz,+1-269-626-5195x796,Google Ads,100000
+CLT-0355,Peters-Moses,Real Estate,500+,VI,2023-12-24,0,2024-08-14,Michael Harris,qcortez@wilkerson.com,670-882-3730x1812,Conference,2500000
+CLT-0356,Walker-Brooks,Technology,1-10,NY,2024-08-21,1,,Dr. Rachel Moore,zachary75@davis.net,5462546137,Email Campaign,100000
+CLT-0357,Martin-Delgado,Real Estate,51-200,AS,2023-06-26,1,,Jeremiah Parker,mlewis@barnes.biz,001-865-443-5626,LinkedIn,500000
+CLT-0358,Morrison-Nichols,Healthcare,51-200,KS,2022-04-15,1,,Dr. Katie Lam,daytonya@jacobs.com,(348)803-4314x37682,Webinar,250000
+CLT-0359,Johnson and Sons,Real Estate,500+,DC,2022-05-31,1,,Brian Richardson,keithwhite@james.biz,001-412-533-5374x9671,Referral,1000000
+CLT-0360,Tanner and Sons,Real Estate,51-200,HI,2022-09-01,0,2023-01-18,Carolyn Mccoy,michellefigueroa@spencer.net,469.630.8668x9879,Conference,250000
+CLT-0361,Pearson LLC,Healthcare,500+,WI,2024-01-19,1,,Chloe Alvarez,williamskristen@griffith.biz,5989124478,Webinar,500000
+CLT-0362,Orozco-Campbell,Healthcare,51-200,NM,2024-10-21,0,2025-02-07,Nicholas Myers,aturner@smith.info,+1-204-917-9524x27032,Conference,500000
+CLT-0363,"Schmidt, Erickson and Mcdonald",Retail,500+,FM,2024-11-29,1,,James Small,jefferysmith@anderson-hanna.info,001-589-964-7189,Google Ads,250000
+CLT-0364,"Smith, Moody and Watson",Retail,51-200,HI,2023-10-15,0,2025-06-03,Victoria Hernandez,smithraymond@adams-thomas.info,315-566-9960,Webinar,250000
+CLT-0365,Terry and Sons,Retail,201-500,VT,2024-11-04,1,,Brandon Davis,starkmatthew@scott.com,001-469-387-5447,Cold Outreach,1000000
+CLT-0366,"Richardson, Alvarez and Jones",Technology,51-200,MT,2023-09-06,1,,Maria Hudson,gregorymorgan@jones.info,(473)683-9658x417,Referral,2500000
+CLT-0367,Hobbs Group,Retail,51-200,IL,2022-08-13,1,,Melissa Lozano,jamie53@oconnor.net,(623)759-4657x83074,Conference,2500000
+CLT-0368,Watson-Garcia,Finance,500+,FL,2022-02-24,1,,Timothy Phillips,larsenholly@nelson.org,484.802.7402,Webinar,100000
+CLT-0369,"Hill, Hale and Moore",Healthcare,500+,WY,2022-04-16,1,,Alan Moses,ujohnson@cervantes-anderson.org,644-677-9553x62346,Cold Outreach,2500000
+CLT-0370,Fuller Group,Healthcare,1-10,UT,2024-02-18,0,2025-05-01,Daniel Wood,nicholasmoreno@wolf.com,618.699.5345x7928,Webinar,2500000
+CLT-0371,Blair-Cox,Finance,201-500,NM,2022-08-14,0,2023-06-25,Leslie Wright,tcontreras@romero.com,001-941-853-1954x6608,Google Ads,500000
+CLT-0372,Sanders-Martin,Retail,201-500,GA,2023-02-22,1,,Krystal Torres,jackflores@rodriguez-douglas.com,789.988.5777x72977,Conference,2500000
+CLT-0373,Ward-Wilson,Retail,11-50,ME,2022-05-08,1,,Randy Sexton,estradajeffrey@erickson.com,3886874557,Webinar,250000
+CLT-0374,Roberts LLC,Finance,11-50,KY,2024-09-06,1,,James Sullivan,blakevargas@smith.com,431.476.8390x484,Email Campaign,1000000
+CLT-0375,"Little, Reed and Aguilar",Manufacturing,51-200,CO,2023-12-03,1,,Elizabeth Roberts,cooktammy@giles.biz,+1-936-518-7411x2135,Webinar,500000
+CLT-0376,Jones-Kemp,Finance,500+,SD,2023-01-29,1,,Willie Dean,barnesnathan@haley.com,001-272-398-3963x82877,Referral,100000
+CLT-0377,Haynes-Keller,Manufacturing,11-50,WY,2023-09-02,1,,Lisa Flynn,brandonjohnson@hale.info,001-878-823-7397x4148,Cold Outreach,2500000
+CLT-0378,Morales Inc,Finance,500+,ME,2024-09-28,1,,Jennifer Medina,john52@murray-rivera.com,001-531-740-5298x05158,Conference,2500000
+CLT-0379,Hill-Morris,Retail,500+,NH,2023-07-15,1,,Heather Hansen,jessemartinez@haney.com,001-626-766-4548x836,Email Campaign,500000
+CLT-0380,"Hampton, Wells and Moore",Healthcare,51-200,VI,2023-12-08,1,,Devon Mcdonald,acarrillo@stewart-holder.com,5245471445,LinkedIn,250000
+CLT-0381,Lee PLC,Real Estate,51-200,MI,2022-06-11,1,,Randy Davis,dpotts@mills.biz,903.709.5649,Cold Outreach,500000
+CLT-0382,"Myers, Reyes and Navarro",Finance,500+,MI,2023-03-15,0,2024-03-14,Lindsey Daniel,tmercado@berg.info,+1-830-889-3650x9452,Cold Outreach,250000
+CLT-0383,Davidson and Sons,Retail,11-50,AK,2022-10-09,0,2024-01-21,Johnny Norton,valerieroberson@klein-barron.biz,+1-822-943-6225,Google Ads,50000
+CLT-0384,Lewis Ltd,Healthcare,1-10,DE,2024-12-23,1,,Michael Huber,qholland@williams.com,415-858-7817x395,LinkedIn,500000
+CLT-0385,Gray and Sons,Technology,11-50,AZ,2023-11-08,1,,Diana Rivas,pjackson@butler.org,+1-300-882-1489x52788,LinkedIn,1000000
+CLT-0386,Garrett-Parker,Real Estate,201-500,FL,2022-11-20,1,,Dennis Anderson,thomaswright@ramirez-petersen.com,245.310.1074x541,Cold Outreach,100000
+CLT-0387,"Peterson, Gregory and Tucker",Manufacturing,1-10,NM,2023-08-12,1,,Larry Lucas,phillipsjohn@turner.com,941-889-4338x3189,Conference,50000
+CLT-0388,"Merritt, Kelly and Salas",Manufacturing,1-10,ID,2023-04-21,1,,Craig Perez,olsondaniel@graham-lloyd.com,429.363.5233,Google Ads,500000
+CLT-0389,Reed-Lewis,Technology,201-500,KS,2022-12-27,1,,Timothy Martinez,dodsonjennifer@cooley-bailey.com,914-924-0363x399,Conference,500000
+CLT-0390,Kelly and Sons,Finance,1-10,AS,2023-01-17,1,,Richard Munoz,gardnerkelly@hawkins-foster.com,001-700-620-0489x0822,LinkedIn,250000
+CLT-0391,"Foster, Rodriguez and Craig",Finance,51-200,CO,2022-08-08,1,,Michelle Atkins,matthewmurphy@anderson.com,848-724-4800,Email Campaign,2500000
+CLT-0392,Hardy-Marshall,Healthcare,500+,MH,2024-12-09,1,,Tiffany Smith,georgejames@ortiz.com,249.872.6949x1948,Email Campaign,250000
+CLT-0393,"Smith, Ferguson and Deleon",Finance,11-50,OK,2023-01-30,1,,Deborah Wilson,dkramer@moore.info,757.859.1902,Cold Outreach,500000
+CLT-0394,"Hicks, Buchanan and Mcdonald",Technology,51-200,TN,2023-06-11,1,,Stephanie Yang,carrie88@roberts.info,(450)777-8007x07088,Conference,250000
+CLT-0395,Hayes and Sons,Manufacturing,201-500,FM,2023-01-31,0,2024-07-12,Kent Peterson,katherinemartinez@conrad.com,(663)544-5476x18305,Conference,500000
+CLT-0396,Parker Group,Real Estate,1-10,AL,2024-11-21,1,,Jesse Stevens,johnsonmadeline@jennings.info,882-701-3549x55786,Google Ads,100000
+CLT-0397,Chase PLC,Healthcare,1-10,AS,2024-09-04,1,,Maria Johnson,sjones@rosales-daniel.com,(982)727-0692x878,Referral,500000
+CLT-0398,Jimenez-Doyle,Finance,51-200,ND,2023-04-28,1,,Jennifer Young,wilkinsangela@perkins-lewis.org,553.420.3886,Referral,1000000
+CLT-0399,"Johnson, Wright and Braun",Finance,11-50,CA,2022-01-24,1,,Paul Martin,ryan52@alexander-robinson.com,(450)922-4084,LinkedIn,2500000
+CLT-0400,Perry-Webb,Healthcare,201-500,PA,2022-08-31,1,,Jared Gill,williamsmichael@donovan-armstrong.info,001-868-537-3325,Cold Outreach,1000000
+CLT-0401,"Walker, Taylor and Marsh",Manufacturing,51-200,AK,2023-09-29,1,,Raymond Owen,timothy45@melton.org,(979)207-0293x243,Referral,1000000
+CLT-0402,"Lawrence, Barnes and Robinson",Real Estate,11-50,CA,2023-03-29,0,2023-09-03,Christopher Clark,michael47@contreras-green.info,001-570-365-7641x468,Email Campaign,2500000
+CLT-0403,Smith-Ramsey,Retail,201-500,PR,2024-02-05,1,,Ashley Hernandez,billyjordan@davis.com,891-249-1305,Conference,1000000
+CLT-0404,"Dawson, Shaw and Anderson",Manufacturing,500+,PR,2023-03-24,1,,Michael Glass,karenswanson@wall.com,+1-907-609-0465x0608,Conference,50000
+CLT-0405,"Ramirez, Mcmillan and Thomas",Manufacturing,51-200,CO,2024-12-12,1,,Edward Moreno,csmith@taylor.com,(724)348-4331x7689,LinkedIn,1000000
+CLT-0406,"Chandler, Martin and Harper",Retail,11-50,GA,2022-08-18,0,2023-08-23,Tamara Jones,qhammond@king.com,592.386.9643,Webinar,1000000
+CLT-0407,Roberts-Salas,Retail,201-500,AL,2022-11-03,0,2024-04-13,Reginald Barnett,hparker@long-spencer.biz,254.536.0501x22077,LinkedIn,2500000
+CLT-0408,"Ferguson, Barber and Carey",Real Estate,1-10,GA,2023-02-25,1,,James Maldonado DDS,colin59@harris.com,001-681-659-5824,Webinar,500000
+CLT-0409,Miller-Atkins,Retail,201-500,NV,2022-04-24,1,,Lisa Pace,hornecarolyn@berry.com,9709046464,Email Campaign,1000000
+CLT-0410,Smith and Sons,Manufacturing,51-200,TX,2022-04-29,1,,Jacqueline Walsh,catherine00@noble.info,(767)623-8484,Cold Outreach,50000
+CLT-0411,Ortega-Patel,Technology,11-50,FM,2024-03-21,1,,Hannah Barker,erikdaniels@brown.com,886-314-1587,Webinar,50000
+CLT-0412,Jordan Inc,Manufacturing,1-10,MS,2022-04-03,1,,Katie Terry,twashington@gray-baker.com,+1-801-377-1667,Webinar,50000
+CLT-0413,"Morris, Yoder and Wolfe",Real Estate,1-10,TX,2022-05-22,1,,Kevin Barnes,tperez@moore.com,796.971.8929x08992,Referral,500000
+CLT-0414,Grant-Anderson,Manufacturing,201-500,MS,2023-01-04,1,,James Fuller,alexa69@shelton.org,441-874-7040,Referral,500000
+CLT-0415,Johnson-Jimenez,Real Estate,201-500,VI,2024-07-07,1,,Sherri Haynes,bfranco@maldonado.com,+1-247-904-0610x7431,LinkedIn,2500000
+CLT-0416,Baker-Taylor,Finance,1-10,MH,2022-09-30,1,,Darren Jones,edward75@wright.info,+1-930-591-2547x05444,Google Ads,1000000
+CLT-0417,Cross and Sons,Manufacturing,11-50,ID,2024-03-15,1,,Michelle Cole,garciathomas@hurst.com,001-266-599-1124,Conference,50000
+CLT-0418,Thomas Group,Real Estate,500+,MP,2022-02-16,1,,Ian Grimes,angela70@jordan-massey.net,(740)673-0534x96447,Email Campaign,1000000
+CLT-0419,Ryan-Maldonado,Healthcare,201-500,IA,2024-02-16,1,,Nancy Wilson,chasejordan@cochran-taylor.org,4252044638,Referral,100000
+CLT-0420,Anderson-Williams,Manufacturing,1-10,CT,2023-07-19,0,2025-01-07,Jake Frazier,joshua02@heath.com,800.804.8168x840,LinkedIn,2500000
+CLT-0421,"Patterson, Murphy and Martinez",Technology,11-50,TX,2024-05-08,1,,Kevin Miller,jeffrey91@huynh-padilla.biz,+1-550-382-2047x61864,Google Ads,50000
+CLT-0422,"Martin, Walton and Moore",Real Estate,500+,WV,2022-07-26,1,,Katie Scott,hbaker@frazier-horton.com,451.299.1970,Cold Outreach,2500000
+CLT-0423,"Davis, Hicks and Ewing",Technology,201-500,MT,2022-04-10,1,,Elizabeth Guzman,dennis95@sanders-wade.biz,530-574-4158x625,Email Campaign,100000
+CLT-0424,"Spencer, Wright and Smith",Technology,11-50,KS,2023-03-21,1,,George Young,michaellopez@miller-sawyer.com,259-533-4022x93238,Webinar,250000
+CLT-0425,Russo Group,Manufacturing,500+,KY,2023-04-25,1,,Christopher Rivera,christophergonzalez@flynn.com,001-305-378-9310x9205,Referral,1000000
+CLT-0426,"Alvarez, Pugh and Castro",Healthcare,500+,WY,2023-10-19,1,,Ryan Sanchez,nicole29@cooke.org,435-727-3096,Google Ads,500000
+CLT-0427,"Robertson, Ferrell and Parker",Retail,500+,WY,2023-09-08,1,,Brett Adams,michaelhicks@jensen.net,877-260-0960,Cold Outreach,100000
+CLT-0428,"Beasley, Hunt and Allison",Technology,51-200,SD,2024-05-24,1,,Kevin Martin,adamsmark@mueller.com,+1-311-395-6533x17023,Cold Outreach,2500000
+CLT-0429,Schwartz-Hoffman,Finance,201-500,WI,2024-02-20,1,,Carlos Mosley,paul76@callahan.com,001-465-890-1542x742,Email Campaign,100000
+CLT-0430,Campbell and Sons,Retail,201-500,SC,2023-09-07,1,,Lori Hodge,andersoncourtney@white.info,901.939.0093,Google Ads,100000
+CLT-0431,Frank-Mccoy,Healthcare,201-500,WY,2023-09-08,1,,Ronald Hoffman,aeaton@jones.net,(668)752-5517x94006,LinkedIn,1000000
+CLT-0432,Mathews Inc,Retail,500+,MO,2024-04-25,1,,Judy Fitzgerald,rmorris@hale.net,807.474.1117x612,Google Ads,500000
+CLT-0433,Potter-Olson,Finance,1-10,GA,2023-05-13,1,,Melissa Jones,tyang@mitchell.org,2784940652,Email Campaign,250000
+CLT-0434,"Berry, Gates and Graves",Healthcare,1-10,ME,2022-07-09,1,,Mrs. Margaret Ward MD,lmoran@hernandez.com,582.813.7188x59147,Referral,500000
+CLT-0435,Fowler PLC,Healthcare,500+,OH,2022-03-22,1,,Mary Kelley,scottkim@foster.com,442.755.1489,Cold Outreach,2500000
+CLT-0436,"Smith, Larson and Sherman",Finance,51-200,MI,2023-03-21,1,,Matthew Cross,scott21@giles-cole.biz,957.210.2059,LinkedIn,100000
+CLT-0437,Rhodes-Jacobs,Technology,201-500,NJ,2023-01-25,1,,Donna Wilkerson,lindamartinez@hernandez.com,(428)776-4364,Google Ads,2500000
+CLT-0438,Jones-Smith,Healthcare,500+,OK,2023-02-23,1,,Marissa Hill,munoztheresa@nielsen-stout.info,(451)823-3945x098,Referral,250000
+CLT-0439,Bowen-White,Manufacturing,51-200,ME,2024-02-19,1,,Amy Hunter,anthonyvazquez@robinson.com,+1-947-970-2847x92358,Referral,250000
+CLT-0440,"Sanchez, Wilson and Jensen",Real Estate,201-500,KS,2024-01-07,1,,Carol Howard,rachelthompson@smith.biz,290.822.9018x7934,LinkedIn,2500000
+CLT-0441,Conrad-Bird,Finance,11-50,MH,2024-08-19,1,,Adrienne Francis,michael31@walker.com,+1-964-940-0340x56587,Referral,250000
+CLT-0442,Melton-Nelson,Healthcare,11-50,WY,2024-04-27,0,2025-10-11,David Hinton,unguyen@james.biz,+1-513-368-5207x602,LinkedIn,250000
+CLT-0443,"Smith, Barry and Kelly",Healthcare,51-200,MT,2024-05-05,1,,Cheryl Kelley,zphillips@mcgee-zimmerman.com,5368279874,Google Ads,500000
+CLT-0444,"Cook, Bowen and Benson",Manufacturing,51-200,DE,2023-05-19,1,,Norma Schmidt,usims@richardson.com,439.640.2206,Referral,500000
+CLT-0445,Turner Inc,Manufacturing,51-200,PR,2024-10-01,1,,Kellie Davis,briannahill@jackson.com,001-757-584-2181,Google Ads,100000
+CLT-0446,"Gardner, Blanchard and Haynes",Retail,1-10,MO,2024-09-27,0,2026-03-26,Alan Hernandez,shellyking@nielsen.org,(746)973-2019,Webinar,50000
+CLT-0447,"Pearson, Lopez and Horne",Manufacturing,1-10,NM,2022-06-02,1,,Gregory Kennedy,bescobar@nguyen.com,(944)505-3349,Conference,50000
+CLT-0448,Austin Ltd,Healthcare,1-10,MA,2024-04-24,0,2025-06-10,Jason Wilson,ingramzachary@parrish.com,939.773.2081,Cold Outreach,100000
+CLT-0449,Hill-Wood,Finance,1-10,UT,2022-01-19,0,2022-12-08,Jenna Johnson,john46@hendricks.org,422.851.6596x8082,Webinar,2500000
+CLT-0450,Reed Ltd,Technology,1-10,NH,2024-09-16,1,,Denise Campbell,sanderskim@vazquez-robbins.com,610.598.2840,Webinar,1000000
+CLT-0451,Hess and Sons,Manufacturing,51-200,NM,2024-04-22,0,2025-04-18,Jason Sullivan,zcole@wilson.info,+1-746-746-2812,Webinar,250000
+CLT-0452,Nguyen PLC,Manufacturing,201-500,NY,2022-02-05,1,,Peter Rice,vwilliams@escobar-evans.biz,001-491-610-2627x264,Conference,100000
+CLT-0453,"Allen, Williams and Torres",Retail,11-50,GA,2022-08-08,1,,Kevin Bass,susansims@king-young.com,+1-962-350-4185x95881,Google Ads,100000
+CLT-0454,Herrera-Calhoun,Finance,51-200,CO,2024-12-14,1,,Lynn Smith,jason62@york.com,391-913-4952x640,Conference,500000
+CLT-0455,Osborn-White,Real Estate,201-500,GA,2022-06-11,1,,Kristen Wyatt,crystal87@hayes.net,4514291473,Webinar,100000
+CLT-0456,"Shields, Lambert and Fox",Technology,1-10,WA,2023-04-08,1,,Marie Fowler,holmestina@castro-ellis.com,001-843-401-4577x293,LinkedIn,500000
+CLT-0457,"Lindsey, Sanders and Sparks",Real Estate,1-10,OR,2024-02-16,1,,Sandra Le,lopezjennifer@logan-palmer.com,401.728.2903,Cold Outreach,50000
+CLT-0458,Johnson-Davis,Real Estate,51-200,OR,2022-12-17,0,2024-05-22,Yolanda Bell,pamela14@smith.net,+1-738-368-7251x21677,Webinar,50000
+CLT-0459,"Knight, Butler and Banks",Healthcare,11-50,CA,2024-12-17,1,,Michelle Pena,bakergerald@kim.com,+1-862-205-3570x37100,Conference,2500000
+CLT-0460,Stevens-Wright,Technology,51-200,WA,2024-08-31,1,,Tim Johnson,sharipeters@roman-bright.org,001-362-536-0507x95582,Webinar,1000000
+CLT-0461,"Smith, Lee and Burgess",Finance,1-10,NC,2022-03-09,0,2023-08-16,Mitchell Thomas,erin85@mcdowell.info,(910)278-4404x7932,Google Ads,1000000
+CLT-0462,Meyer Ltd,Manufacturing,201-500,MT,2022-10-23,1,,Daniel Cabrera,robert85@dorsey.org,2978514869,LinkedIn,250000
+CLT-0463,"Aguirre, Allen and Murphy",Retail,201-500,IN,2022-11-29,1,,Sarah Lawson,jonathanrollins@douglas-smith.info,427-814-2227,Cold Outreach,1000000
+CLT-0464,Lawrence PLC,Manufacturing,11-50,MS,2023-11-11,1,,Amanda Villanueva,raymondmichael@cohen.com,563-847-6088x56272,Conference,2500000
+CLT-0465,Garcia Inc,Finance,1-10,VI,2022-06-10,1,,Mr. Andrew Stevens,matthew53@lopez.com,001-797-251-1912,LinkedIn,500000
+CLT-0466,Raymond Inc,Finance,500+,TX,2023-04-21,1,,Caitlin Gay,alejandromartin@white-williams.com,(601)569-2192x430,Conference,1000000
+CLT-0467,Bradley-Durham,Finance,1-10,CA,2024-03-23,1,,Paul Henry,leeamanda@turner-burton.net,001-748-620-8562x863,Cold Outreach,250000
+CLT-0468,"Curtis, Meadows and Daniel",Finance,500+,LA,2024-07-11,1,,Danielle Parker,hmay@banks.com,8355135096,Email Campaign,500000
+CLT-0469,Hopkins and Sons,Manufacturing,201-500,AL,2023-01-16,1,,Heather Moore,michael57@mooney.com,9235835971,LinkedIn,1000000
+CLT-0470,Silva Ltd,Manufacturing,1-10,OK,2023-08-28,1,,Lawrence Simmons,alexandriahernandez@frank.com,295.722.2636x32247,LinkedIn,250000
+CLT-0471,"Russell, Weiss and Miranda",Manufacturing,11-50,UT,2022-11-12,1,,Angela Moore,karen82@spencer-ray.biz,(367)554-1010x1760,Cold Outreach,500000
+CLT-0472,"Price, Montoya and Eaton",Technology,1-10,FL,2023-10-11,1,,Ricardo Stewart,foleyvictoria@lawrence.info,+1-295-903-6731,Referral,500000
+CLT-0473,Harris-Jackson,Technology,11-50,CT,2024-01-08,1,,Christina Heath,andersonmegan@weaver.net,+1-803-640-2914,LinkedIn,100000
+CLT-0474,Graves-Villarreal,Retail,500+,WY,2024-06-01,1,,Adrienne Farrell,youngchristopher@walsh-wood.biz,6913765931,Email Campaign,50000
+CLT-0475,Choi-Perry,Technology,500+,NE,2022-02-23,0,2023-03-03,Joseph Mckenzie,williamsashley@petersen.com,001-646-270-6258x45856,Webinar,250000
+CLT-0476,Cooper-Arroyo,Real Estate,1-10,LA,2024-02-28,0,2024-12-25,David Hale,ndean@garcia.org,220-404-9092,Cold Outreach,1000000
+CLT-0477,Grant LLC,Healthcare,201-500,NH,2023-05-13,1,,Anthony Adams,james54@garcia.com,+1-813-391-8761x8365,Google Ads,100000
+CLT-0478,Robinson-Murray,Real Estate,11-50,AK,2023-07-05,1,,Alyssa Shaw,amanda93@davis.info,(413)929-1733x4885,LinkedIn,100000
+CLT-0479,"Davis, Cole and Lee",Finance,201-500,MS,2024-06-09,1,,Rachel Manning,richardramos@mcmillan.com,001-294-371-2017x31038,Conference,50000
+CLT-0480,Kim-Roberson,Healthcare,201-500,CO,2024-01-10,1,,Kara Garcia,phuang@perez-vaughn.com,963.921.2660x2092,Webinar,1000000
+CLT-0481,Kim-Alexander,Healthcare,51-200,AS,2023-02-05,1,,Tiffany Washington,seanedwards@rios.org,309-477-8509,LinkedIn,500000
+CLT-0482,Tapia-Robinson,Real Estate,51-200,CA,2023-11-12,1,,Carlos Hernandez,ryanfox@bowers-sosa.com,001-969-968-8889,Email Campaign,250000
+CLT-0483,Krueger and Sons,Manufacturing,500+,OH,2024-05-31,1,,Jeremy Ford,xharrison@mosley.info,498-997-7976x302,Google Ads,250000
+CLT-0484,Vaughn-Weber,Manufacturing,11-50,CA,2023-10-19,1,,Michael Best,beth85@henderson-hays.org,+1-241-681-2384x815,Email Campaign,250000
+CLT-0485,Martinez Inc,Finance,51-200,MA,2022-12-30,1,,Shannon Russell,tmcguire@sawyer.com,327.559.5270x123,Cold Outreach,2500000
+CLT-0486,Gray-Meyer,Healthcare,51-200,NM,2024-10-02,1,,Alexis Morgan,nfisher@burke-davis.com,728.425.6521x13924,Email Campaign,250000
+CLT-0487,"Yu, Mccall and Lewis",Retail,11-50,NY,2024-03-15,1,,Julia Owens,shannon68@vargas-gonzalez.biz,+1-553-791-9128x06848,Webinar,1000000
+CLT-0488,"Bruce, Douglas and Carter",Retail,1-10,CT,2023-01-04,1,,Breanna Smith,aguilarsusan@aguilar.info,001-579-660-0689x5723,Cold Outreach,500000
+CLT-0489,Smith-Howell,Finance,1-10,ME,2023-03-06,1,,Caitlin Keith,warrenwendy@juarez-crosby.com,239.492.2860,Conference,500000
+CLT-0490,"Smith, Estrada and Griffin",Healthcare,51-200,VI,2024-10-19,0,2025-06-21,Gabrielle Simmons,grahamjennifer@velasquez-clark.info,487-768-5621x764,Cold Outreach,100000
+CLT-0491,Benson-Hendricks,Technology,201-500,TX,2024-05-16,1,,Judith Diaz,jefferykrueger@mathews.com,(518)416-6220x72277,Webinar,500000
+CLT-0492,"Guerrero, Flores and Gardner",Manufacturing,201-500,SC,2024-03-31,1,,Alan Simon,smay@pittman-may.net,691.766.7783,Webinar,50000
+CLT-0493,Franklin-Flores,Retail,500+,FM,2024-01-07,1,,Noah Jenkins,billy22@martinez-greer.com,+1-202-739-5912x777,Cold Outreach,50000
+CLT-0494,Smith-Farrell,Manufacturing,51-200,AS,2022-08-12,1,,Molly Johnson,hesparza@cruz.org,+1-963-748-2461x74195,Google Ads,2500000
+CLT-0495,"Potter, Spencer and Calderon",Manufacturing,201-500,SD,2022-04-01,1,,Danielle Meyer,ibowman@mcdonald.com,587.908.0287x9400,Conference,250000
+CLT-0496,Davis-Reyes,Finance,11-50,AR,2024-05-31,0,2024-10-18,Alexis Perez,jessica09@smith-wells.com,915.896.4943x68011,Webinar,2500000
+CLT-0497,Ramirez-Adams,Manufacturing,500+,NE,2024-11-28,1,,Debbie Wilkinson,gbaker@carr.com,2198217599,Google Ads,500000
+CLT-0498,Henderson-Garcia,Manufacturing,500+,TN,2024-02-06,1,,Christopher Martin,william71@smith.org,816.337.2051,Cold Outreach,1000000
+CLT-0499,Stephens Inc,Technology,201-500,OR,2022-11-05,1,,Kara Perez,whardy@davis.org,(590)661-2056,LinkedIn,250000
+CLT-0500,Paul-Johnson,Technology,1-10,TN,2024-05-01,1,,Brooke Steele,sarah17@vega-reid.org,980.716.5828x6361,Conference,2500000
